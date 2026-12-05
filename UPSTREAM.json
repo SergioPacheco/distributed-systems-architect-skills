@@ -25,7 +25,32 @@
         "disaster-recovery-architecture-planning",
         "zero-downtime-deployment-architecture",
         "architecture-fitness-function-design",
-        "strangler-fig-migration-pattern"
+        "strangler-fig-migration-pattern",
+        "api-gateway-design",
+        "api-versioning-strategy",
+        "architecture-review-board-prep",
+        "backward-compatibility-strategy",
+        "batch-processing-pipeline-design",
+        "build-vs-buy-decision-framework",
+        "caching-layer-architecture",
+        "cqrs-pattern-application",
+        "data-lake-vs-warehouse-architecture-choice",
+        "database-per-service-design",
+        "grpc-vs-rest-vs-graphql-decision",
+        "hexagonal-architecture-design",
+        "layered-architecture-design",
+        "legacy-integration-adapter-design",
+        "microservices-decomposition",
+        "monolith-to-microservices-migration-plan",
+        "multi-region-deployment-architecture",
+        "multi-tenant-architecture-design",
+        "plugin-and-extension-architecture",
+        "rate-limiting-strategy-design",
+        "serverless-architecture-fit-assessment",
+        "service-mesh-evaluation",
+        "system-context-diagram-authoring",
+        "technology-radar-evaluation",
+        "vendor-lock-in-risk-assessment"
       ]
     },
     {
@@ -53,7 +78,8 @@
       "skills": [
         "systematic-debugging",
         "verification-before-completion",
-        "receiving-code-review"
+        "receiving-code-review",
+        "test-driven-development"
       ]
     }
   ],
@@ -470,6 +496,370 @@
       "source": "obra/superpowers",
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "sha256": "091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438"
+    },
+    {
+      "path": "skills/api-gateway-design/README.md",
+      "source_path": "skills/api-gateway-design/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "0b4bd07304dae6cd0bf1bc63cdd38a7b0a945ebfa60a28ccac8773050d084fcc"
+    },
+    {
+      "path": "skills/api-gateway-design/SKILL.md",
+      "source_path": "skills/api-gateway-design/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "e5627cea42e8b2c85b11defb03fc0717996bb311cb89fcc79046f45ff47b0138"
+    },
+    {
+      "path": "skills/api-versioning-strategy/README.md",
+      "source_path": "skills/api-versioning-strategy/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "0d018759c695335dd56e470d4356468842ec99b5bd83c403042b48623a13521b"
+    },
+    {
+      "path": "skills/api-versioning-strategy/SKILL.md",
+      "source_path": "skills/api-versioning-strategy/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "fa54ad6c44be06aaaa54305926c7bf908598190abd9d4ec7d17f69863ad8cc47"
+    },
+    {
+      "path": "skills/architecture-review-board-prep/README.md",
+      "source_path": "skills/architecture-review-board-prep/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "7121b73344c98e7110c8fe0be25641d60c6d87becff9b9a0e7456091bc2aa03f"
+    },
+    {
+      "path": "skills/architecture-review-board-prep/SKILL.md",
+      "source_path": "skills/architecture-review-board-prep/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "3e3d069ff565a1e2097c29c2288a851eb1e2d49d7b9f664c1f232e22b6af8b46"
+    },
+    {
+      "path": "skills/backward-compatibility-strategy/README.md",
+      "source_path": "skills/backward-compatibility-strategy/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "2108d794cd16a14392260d6e3c25d3c8d20f6b459925aa88923fdae33cc38fd7"
+    },
+    {
+      "path": "skills/backward-compatibility-strategy/SKILL.md",
+      "source_path": "skills/backward-compatibility-strategy/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "698b04c9ba743b088ccccf26a569b26b6c2d7a61651d563f855cb8681ac0fcaf"
+    },
+    {
+      "path": "skills/batch-processing-pipeline-design/README.md",
+      "source_path": "skills/batch-processing-pipeline-design/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "971ed3dda272b4b1434fa4ee0a06d30c9ebf6ea5e0a042ec2bc7b3e15977f9da"
+    },
+    {
+      "path": "skills/batch-processing-pipeline-design/SKILL.md",
+      "source_path": "skills/batch-processing-pipeline-design/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "c4ab674aa8e3a2aa707daea3f62f04952c3e387476e161f0fac0139c7aacf04e"
+    },
+    {
+      "path": "skills/build-vs-buy-decision-framework/README.md",
+      "source_path": "skills/build-vs-buy-decision-framework/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "09e51f38eb5b590bc6635bbd39084aca7f6225855757b8817e27ff1201f40407"
+    },
+    {
+      "path": "skills/build-vs-buy-decision-framework/SKILL.md",
+      "source_path": "skills/build-vs-buy-decision-framework/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "b42f823c0e1ddb5210b594535e30269d3c3d5001d6afd4a6b3306da17c55a402"
+    },
+    {
+      "path": "skills/caching-layer-architecture/README.md",
+      "source_path": "skills/caching-layer-architecture/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "09e30f270698fd1c42b7275cb399b14101f45a442686faa89bfc5d579b4e5803"
+    },
+    {
+      "path": "skills/caching-layer-architecture/SKILL.md",
+      "source_path": "skills/caching-layer-architecture/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "fadfe2b9c54ffa11c5851b6d6de2be1448c05528dfcb67d4e717c1c61acb17d7"
+    },
+    {
+      "path": "skills/cqrs-pattern-application/README.md",
+      "source_path": "skills/cqrs-pattern-application/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "b6b34900fe6a4d6520ff67379a15523738a4426cb5b13a04673c9384b8ed6608"
+    },
+    {
+      "path": "skills/cqrs-pattern-application/SKILL.md",
+      "source_path": "skills/cqrs-pattern-application/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "901cc6f700aef2afb33ca10540287de71b5c0cc9d5c255fe4cabdcdf115f40f5"
+    },
+    {
+      "path": "skills/data-lake-vs-warehouse-architecture-choice/README.md",
+      "source_path": "skills/data-lake-vs-warehouse-architecture-choice/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "fda11d623e53ed2ee920787e29208aafbdd35540e594d47b3e812694c4da138c"
+    },
+    {
+      "path": "skills/data-lake-vs-warehouse-architecture-choice/SKILL.md",
+      "source_path": "skills/data-lake-vs-warehouse-architecture-choice/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "d049c584ccd38e3d73fc4506889b21084390af76ae2cb2d604ce12bbe737c26f"
+    },
+    {
+      "path": "skills/database-per-service-design/README.md",
+      "source_path": "skills/database-per-service-design/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "d0bc1cc009cd7eb16d5642278c34aa245532f57714706fc90c80f86413822f45"
+    },
+    {
+      "path": "skills/database-per-service-design/SKILL.md",
+      "source_path": "skills/database-per-service-design/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "b70e037b50482a4589373846bc98b2cda949624f1ff3083f97ccfa8c2da92e3b"
+    },
+    {
+      "path": "skills/grpc-vs-rest-vs-graphql-decision/README.md",
+      "source_path": "skills/grpc-vs-rest-vs-graphql-decision/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "be2a89e17ecf8acfbbb1e39188b97473f63fde6719277bed8b59c6dc0c97476d"
+    },
+    {
+      "path": "skills/grpc-vs-rest-vs-graphql-decision/SKILL.md",
+      "source_path": "skills/grpc-vs-rest-vs-graphql-decision/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "1e7386f9bb5db17bbc8a282e287ac4a4814ec0a781a0ff37a64d9df5ff5bc374"
+    },
+    {
+      "path": "skills/hexagonal-architecture-design/README.md",
+      "source_path": "skills/hexagonal-architecture-design/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "7734411c1400931febc2f84790e56949746e3f7df598999ed8e43f8470a6a2d9"
+    },
+    {
+      "path": "skills/hexagonal-architecture-design/SKILL.md",
+      "source_path": "skills/hexagonal-architecture-design/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "83524cd57a81196cb340730bde196ef060befe0cd5848eb63ed862ad47cf23cd"
+    },
+    {
+      "path": "skills/layered-architecture-design/README.md",
+      "source_path": "skills/layered-architecture-design/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "7d894211270496d47be1610bec251f686b09a3429232aee1d95b7f8ced7f0a20"
+    },
+    {
+      "path": "skills/layered-architecture-design/SKILL.md",
+      "source_path": "skills/layered-architecture-design/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "664cb94d71dccfb2724b462a4bb279a953b4e58edfac885854781ed5449fb76b"
+    },
+    {
+      "path": "skills/legacy-integration-adapter-design/README.md",
+      "source_path": "skills/legacy-integration-adapter-design/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "599692d5cae96b880a47c2b91ab54161eca44f523f384ce9e3dfdd17bcd6694e"
+    },
+    {
+      "path": "skills/legacy-integration-adapter-design/SKILL.md",
+      "source_path": "skills/legacy-integration-adapter-design/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "5999d6d8f17e2998b9bbc601d9d32779282075e9ff1f4242ab19d13d77a39ce1"
+    },
+    {
+      "path": "skills/microservices-decomposition/README.md",
+      "source_path": "skills/microservices-decomposition/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "0c5deb8d074450f170db9e06735b2535da8e3e10b96e289350a158970e9d2a68"
+    },
+    {
+      "path": "skills/microservices-decomposition/SKILL.md",
+      "source_path": "skills/microservices-decomposition/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "fac93e41aebb39c2ef5887fc9a3e7c536aa925d241a228d089e0394ff7147b08"
+    },
+    {
+      "path": "skills/monolith-to-microservices-migration-plan/README.md",
+      "source_path": "skills/monolith-to-microservices-migration-plan/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "d03d2fb1399711844436153a0bf2b300533e24d72814040caccef08d460b4cb6"
+    },
+    {
+      "path": "skills/monolith-to-microservices-migration-plan/SKILL.md",
+      "source_path": "skills/monolith-to-microservices-migration-plan/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "9fdf2e344a24d55d1ac51f14f3affbb3170038d4ef167406016bf9e8a216c151"
+    },
+    {
+      "path": "skills/multi-region-deployment-architecture/README.md",
+      "source_path": "skills/multi-region-deployment-architecture/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "3a3ebd8722525ad33bede84dbd326d15cb8eca0e076320ec8fd888e1564bb845"
+    },
+    {
+      "path": "skills/multi-region-deployment-architecture/SKILL.md",
+      "source_path": "skills/multi-region-deployment-architecture/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "cbd3e1516738ac3829bfac8371c4b9adbe160407f790f250fb2d6160ae9ba69c"
+    },
+    {
+      "path": "skills/multi-tenant-architecture-design/README.md",
+      "source_path": "skills/multi-tenant-architecture-design/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "a8268c1b71415d6ead65598f3e65bf864d70592439d0f0f362e4d33410107eec"
+    },
+    {
+      "path": "skills/multi-tenant-architecture-design/SKILL.md",
+      "source_path": "skills/multi-tenant-architecture-design/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "061a424ae60bec13d93fdd680a4d706f8d5011ea2ec5797e8a546f755cf0a7ed"
+    },
+    {
+      "path": "skills/plugin-and-extension-architecture/README.md",
+      "source_path": "skills/plugin-and-extension-architecture/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "83eed14cd99897f7f0b63f7e725cdcbbbf523b4319f54cb208e5201405b01c29"
+    },
+    {
+      "path": "skills/plugin-and-extension-architecture/SKILL.md",
+      "source_path": "skills/plugin-and-extension-architecture/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "aaae0689c993ed2de086fd1b15f3c36052f8c934051b94737db7e76febeefa18"
+    },
+    {
+      "path": "skills/rate-limiting-strategy-design/README.md",
+      "source_path": "skills/rate-limiting-strategy-design/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "264aae9c5e12fbdb2ee3f8261f4a4741e47c52f4e872f9b798a60b0dce12323a"
+    },
+    {
+      "path": "skills/rate-limiting-strategy-design/SKILL.md",
+      "source_path": "skills/rate-limiting-strategy-design/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "ee3086c6b6901b7f96377a255e9d7a3cb43367a29d2e048acde6c879da9c4ea7"
+    },
+    {
+      "path": "skills/serverless-architecture-fit-assessment/README.md",
+      "source_path": "skills/serverless-architecture-fit-assessment/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "bb4d151829c98644e3b0d71b4b058e57daf8baf69cffce0cdf3997adb96080c6"
+    },
+    {
+      "path": "skills/serverless-architecture-fit-assessment/SKILL.md",
+      "source_path": "skills/serverless-architecture-fit-assessment/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "a257fa1154e7117c302f8341a981ccaf0bd53f04cdcba11855ff2a2ae3893882"
+    },
+    {
+      "path": "skills/service-mesh-evaluation/README.md",
+      "source_path": "skills/service-mesh-evaluation/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "cb533f3f4b913ee53ed99d7e1cbb6f8a0c7ca8e01fa8a387f7b48b8efa2c492f"
+    },
+    {
+      "path": "skills/service-mesh-evaluation/SKILL.md",
+      "source_path": "skills/service-mesh-evaluation/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "fd12ef1a545110a4b94f6b3bc4caa32304c49b37b99347c9cc0f44f2bdf92763"
+    },
+    {
+      "path": "skills/system-context-diagram-authoring/README.md",
+      "source_path": "skills/system-context-diagram-authoring/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "ba864ef4060fb902f6a80e63d70e6629d0bcf94d93513bcbe64d0c1f41a2b83b"
+    },
+    {
+      "path": "skills/system-context-diagram-authoring/SKILL.md",
+      "source_path": "skills/system-context-diagram-authoring/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "054f63a9946497938eb53af4be8ca22359d2732cec12e60e23d726c9bdaa3aab"
+    },
+    {
+      "path": "skills/technology-radar-evaluation/README.md",
+      "source_path": "skills/technology-radar-evaluation/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "22e786a871764a001549fb6d630c1cd78aa1cc98ee9a3df2a48959220b71846e"
+    },
+    {
+      "path": "skills/technology-radar-evaluation/SKILL.md",
+      "source_path": "skills/technology-radar-evaluation/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "499ae013e5f1c641b6eeeb731d29319083be1a735059f1e289c2f7bb610a4a49"
+    },
+    {
+      "path": "skills/vendor-lock-in-risk-assessment/README.md",
+      "source_path": "skills/vendor-lock-in-risk-assessment/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "821115e1e06f0d306b07eee1d58aa1e0b481b419acc008c37bc834e920dc36ca"
+    },
+    {
+      "path": "skills/vendor-lock-in-risk-assessment/SKILL.md",
+      "source_path": "skills/vendor-lock-in-risk-assessment/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "37fa25fcb158abb34e39706a1a7029460217ae9a98850233b960af20eb323323"
+    },
+    {
+      "path": "skills/test-driven-development/writing-good-tests.md",
+      "source_path": "skills/test-driven-development/writing-good-tests.md",
+      "source": "obra/superpowers",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "sha256": "51471c853306ff92ca8bb41dcaea05f31c0e46b03651f8f3c99754b7172f4ae1"
+    },
+    {
+      "path": "skills/test-driven-development/SKILL.md",
+      "source_path": "skills/test-driven-development/SKILL.md",
+      "source": "obra/superpowers",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "sha256": "64b03fce4aee5a97a93160cea8111f3ba13a17b7c001db4bd5836d67fd10705d"
     }
   ]
 }

@@ -2,7 +2,7 @@
 
 ## Does this collection contain everything an architect needs?
 
-No. It contains 34 selected instruction packages, not a complete architecture profession curriculum. Requirements vary by organization, industry, scale, and responsibility. A present skill means guidance exists; it does not mean that guidance has been behaviorally validated or is sufficient for a particular project.
+No. It contains 60 selected instruction packages, not a complete architecture profession curriculum. Requirements vary by organization, industry, scale, and responsibility. A present skill means guidance exists; it does not mean that guidance has been behaviorally validated or is sufficient for a particular project.
 
 The assessment below is a curator's qualitative judgment based on the current catalog. It is not a certification or numerical completeness score.
 
@@ -33,3 +33,7 @@ The assessment below is a curator's qualitative judgment based on the current ca
 ## What this update changes
 
 The role description, ten-step workflow, case template, and this gap assessment explain how to use existing skills. They do not add skills, install anything in Kiro, close the gaps above, or demonstrate production suitability.
+
+## Implementation progress
+
+See [implementation status](IMPLEMENTATION-STATUS.md), [initial audit](INITIAL-AUDIT.md), and [capability baseline](CAPABILITY-BASELINE.md). The inventory increased; coverage is still partial.

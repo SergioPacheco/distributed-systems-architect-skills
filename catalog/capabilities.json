@@ -1,0 +1,342 @@
+{
+  "schema_version": 1,
+  "baseline_commit": "a6067f1c9edc90b24acae08b081e50deb48a7492",
+  "capabilities": [
+    {
+      "id": "CAP-01",
+      "title": "Business problem and stakeholder alignment",
+      "priority": "P0",
+      "status": "partial",
+      "expected_output": "Problem brief and decision ownership",
+      "skills": [
+        "architecture-principles",
+        "architecture-decision-framework",
+        "build-vs-buy-decision-framework"
+      ],
+      "candidate_gaps": [
+        "discover-architecture-problem",
+        "align-architecture-stakeholders"
+      ],
+      "owner": "unassigned",
+      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
+      "evaluation_cases": []
+    },
+    {
+      "id": "CAP-02",
+      "title": "Evidence-led current-state discovery",
+      "priority": "P0",
+      "status": "partial",
+      "expected_output": "Current-state model and uncertainty log",
+      "skills": [
+        "codebase-architecture",
+        "system-context-diagram-authoring",
+        "c4-model-diagramming",
+        "sequence-diagram-authoring",
+        "systematic-debugging"
+      ],
+      "candidate_gaps": [
+        "investigate-current-architecture"
+      ],
+      "owner": "unassigned",
+      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
+      "evaluation_cases": []
+    },
+    {
+      "id": "CAP-03",
+      "title": "Quality requirements and constraints",
+      "priority": "P0",
+      "status": "partial",
+      "expected_output": "Quality scenarios and requirement-to-verification matrix",
+      "skills": [
+        "nfr-to-architecture-mapping",
+        "capacity-planning-and-scaling-model"
+      ],
+      "candidate_gaps": [
+        "elicit-quality-scenarios"
+      ],
+      "owner": "unassigned",
+      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
+      "evaluation_cases": []
+    },
+    {
+      "id": "CAP-04",
+      "title": "Domain and responsibility boundaries",
+      "priority": "P0",
+      "status": "partial",
+      "expected_output": "Domain map and ownership boundaries",
+      "skills": [
+        "domain-driven-design-context-mapping",
+        "microservices-decomposition",
+        "codebase-architecture",
+        "hexagonal-architecture-design",
+        "layered-architecture-design",
+        "database-per-service-design",
+        "plugin-and-extension-architecture"
+      ],
+      "candidate_gaps": [
+        "assess-boundary-and-team-alignment"
+      ],
+      "owner": "unassigned",
+      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
+      "evaluation_cases": []
+    },
+    {
+      "id": "CAP-05",
+      "title": "Options and architectural decisions",
+      "priority": "P0",
+      "status": "partial",
+      "expected_output": "Options matrix and agreed ADR",
+      "skills": [
+        "architecture-decision-framework",
+        "architecture-decision-record-authoring",
+        "architecture-review-board-prep",
+        "serverless-architecture-fit-assessment",
+        "service-mesh-evaluation",
+        "grpc-vs-rest-vs-graphql-decision"
+      ],
+      "candidate_gaps": [
+        "facilitate-architecture-decision"
+      ],
+      "owner": "unassigned",
+      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
+      "evaluation_cases": []
+    },
+    {
+      "id": "CAP-06",
+      "title": "Distributed correctness and failure semantics",
+      "priority": "P0",
+      "status": "partial",
+      "expected_output": "Failure/concurrency matrix and recovery contract",
+      "skills": [
+        "async-messaging-architecture",
+        "event-driven-architecture-design",
+        "scalability-distributed-systems",
+        "idempotency-design-for-apis",
+        "circuit-breaker-pattern-design",
+        "saga-pattern-for-distributed-transactions",
+        "data-consistency-model-selection",
+        "cqrs-pattern-application",
+        "batch-processing-pipeline-design",
+        "rate-limiting-strategy-design"
+      ],
+      "candidate_gaps": [
+        "design-reliable-event-publication",
+        "design-worker-recovery",
+        "assess-event-ordering-and-replay"
+      ],
+      "owner": "unassigned",
+      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
+      "evaluation_cases": []
+    },
+    {
+      "id": "CAP-07",
+      "title": "Data and contract evolution",
+      "priority": "P1",
+      "status": "partial",
+      "expected_output": "Data lifecycle and compatibility plan",
+      "skills": [
+        "database-intelligence",
+        "api-domain-architecture",
+        "api-versioning-strategy",
+        "backward-compatibility-strategy",
+        "data-lake-vs-warehouse-architecture-choice",
+        "database-per-service-design",
+        "legacy-integration-adapter-design",
+        "multi-tenant-architecture-design",
+        "caching-layer-architecture"
+      ],
+      "candidate_gaps": [
+        "plan-data-migration-and-reconciliation",
+        "evolve-api-and-event-contracts"
+      ],
+      "owner": "unassigned",
+      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
+      "evaluation_cases": []
+    },
+    {
+      "id": "CAP-08",
+      "title": "Security and data protection",
+      "priority": "P0",
+      "status": "partial",
+      "expected_output": "Threat model and control evidence",
+      "skills": [
+        "security-by-design",
+        "security-architecture-review",
+        "api-gateway-design",
+        "multi-tenant-architecture-design"
+      ],
+      "candidate_gaps": [
+        "conduct-architecture-threat-model",
+        "assess-data-exposure"
+      ],
+      "owner": "unassigned",
+      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
+      "evaluation_cases": []
+    },
+    {
+      "id": "CAP-09",
+      "title": "Risk experiments and validation",
+      "priority": "P0",
+      "status": "partial",
+      "expected_output": "Hypothesis, representative experiment and actual result",
+      "skills": [
+        "architecture-review",
+        "architecture-fitness-function-design",
+        "verification-before-completion",
+        "capacity-planning-and-scaling-model",
+        "test-driven-development"
+      ],
+      "candidate_gaps": [
+        "validate-architecture-hypotheses"
+      ],
+      "owner": "unassigned",
+      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
+      "evaluation_cases": []
+    },
+    {
+      "id": "CAP-10",
+      "title": "Deployment topology and capacity",
+      "priority": "P1",
+      "status": "partial",
+      "expected_output": "Runtime topology and capacity model",
+      "skills": [
+        "production-engineering",
+        "high-availability-architecture-design",
+        "multi-region-deployment-architecture",
+        "capacity-planning-and-scaling-model",
+        "serverless-architecture-fit-assessment",
+        "service-mesh-evaluation",
+        "api-gateway-design"
+      ],
+      "candidate_gaps": [
+        "design-deployment-and-connectivity"
+      ],
+      "owner": "unassigned",
+      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
+      "evaluation_cases": []
+    },
+    {
+      "id": "CAP-11",
+      "title": "Implementation and migration",
+      "priority": "P1",
+      "status": "partial",
+      "expected_output": "Staged delivery and rollback plan",
+      "skills": [
+        "strangler-fig-migration-pattern",
+        "monolith-to-microservices-migration-plan",
+        "zero-downtime-deployment-architecture",
+        "backward-compatibility-strategy",
+        "legacy-integration-adapter-design",
+        "architecture-fitness-function-design",
+        "receiving-code-review",
+        "test-driven-development"
+      ],
+      "candidate_gaps": [
+        "guide-architecture-implementation",
+        "verify-java-architecture-rules"
+      ],
+      "owner": "unassigned",
+      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
+      "evaluation_cases": []
+    },
+    {
+      "id": "CAP-12",
+      "title": "Operations and outcome review",
+      "priority": "P0",
+      "status": "partial",
+      "expected_output": "SLOs, runbooks, recovery drills and outcome review",
+      "skills": [
+        "production-engineering",
+        "observability-architecture-design",
+        "disaster-recovery-architecture-planning",
+        "systematic-debugging",
+        "verification-before-completion",
+        "high-availability-architecture-design"
+      ],
+      "candidate_gaps": [
+        "review-architecture-outcomes",
+        "learn-from-production-incidents"
+      ],
+      "owner": "unassigned",
+      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
+      "evaluation_cases": []
+    },
+    {
+      "id": "CAP-13",
+      "title": "Cost, vendors and technical evolution",
+      "priority": "P1",
+      "status": "partial",
+      "expected_output": "Cost model, exit strategy and evolution roadmap",
+      "skills": [
+        "cost-aware-architecture-design",
+        "build-vs-buy-decision-framework",
+        "vendor-lock-in-risk-assessment",
+        "technology-radar-evaluation"
+      ],
+      "candidate_gaps": [
+        "prioritize-architecture-debt"
+      ],
+      "owner": "unassigned",
+      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
+      "evaluation_cases": []
+    },
+    {
+      "id": "CAP-14",
+      "title": "Communication and governance",
+      "priority": "P1",
+      "status": "partial",
+      "expected_output": "Stakeholder presentation and exception records",
+      "skills": [
+        "architecture-review-board-prep",
+        "context-engineering",
+        "architecture-review",
+        "architecture-decision-record-authoring"
+      ],
+      "candidate_gaps": [
+        "communicate-architecture",
+        "manage-architecture-exceptions"
+      ],
+      "owner": "unassigned",
+      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
+      "evaluation_cases": []
+    },
+    {
+      "id": "CAP-15",
+      "title": "Cross-system and organizational coordination",
+      "priority": "P2",
+      "status": "partial",
+      "expected_output": "Solution dependency and capability roadmap",
+      "skills": [
+        "domain-driven-design-context-mapping",
+        "system-context-diagram-authoring",
+        "api-domain-architecture",
+        "legacy-integration-adapter-design"
+      ],
+      "candidate_gaps": [
+        "map-business-capabilities",
+        "coordinate-cross-system-solution"
+      ],
+      "owner": "unassigned",
+      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
+      "evaluation_cases": []
+    },
+    {
+      "id": "CAP-16",
+      "title": "AI system architecture",
+      "priority": "P1",
+      "status": "partial",
+      "expected_output": "Evaluation protocol and operational controls",
+      "skills": [
+        "ai-system-architecture",
+        "security-by-design",
+        "cost-aware-architecture-design"
+      ],
+      "candidate_gaps": [
+        "evaluate-ai-system-quality"
+      ],
+      "owner": "unassigned",
+      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
+      "evaluation_cases": []
+    }
+  ]
+}

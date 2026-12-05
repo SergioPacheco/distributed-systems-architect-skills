@@ -1,0 +1,1918 @@
+{
+  "schema_version": 1,
+  "reference_detection": "Backtick names and explicit superpowers: references; candidates are navigation references, not a complete dependency graph. External list is curated and incomplete.",
+  "skills": [
+    {
+      "name": "ai-system-architecture",
+      "path": "skills/ai-system-architecture/SKILL.md",
+      "description": "How to architect AI/LLM PRODUCTS, not just call a model. Use when building agents, RAG, memory hierarchies, tool calling, MCP, model routing, prompt caching, guardrails, evaluation, sandboxing, human-in-the-loop, AI observability.",
+      "capabilities": [
+        "CAP-16"
+      ],
+      "source": "imadnan4/architect-skills",
+      "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [
+        "when_to_use"
+      ],
+      "characters": 5341,
+      "sections": [
+        "Golden rule",
+        "AI pipeline & components",
+        "Agent loop: Planner \u2192 Executor \u2192 Critic",
+        "Memory hierarchy (never store everything)",
+        "Context engineering",
+        "RAG & retrieval",
+        "Tools, MCP, routing",
+        "Cost, caching, evaluation",
+        "Guardrails, durability, safety",
+        "Architecture decision tree",
+        "Anti-patterns",
+        "Architecture prompts"
+      ]
+    },
+    {
+      "name": "api-domain-architecture",
+      "path": "skills/api-domain-architecture/SKILL.md",
+      "description": "How to design APIs around BUSINESS DOMAINS, not database tables. Use when designing REST/GraphQL/gRPC/WebSocket endpoints, commands vs resources, auth, validation, idempotency, pagination, versioning, error contracts, caching, rate limits.",
+      "capabilities": [
+        "CAP-07",
+        "CAP-15"
+      ],
+      "source": "imadnan4/architect-skills",
+      "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [
+        "when_to_use"
+      ],
+      "characters": 4761,
+      "sections": [
+        "Design order",
+        "Domain first",
+        "Resources vs commands",
+        "Layered responsibilities",
+        "Request lifecycle",
+        "AuthN vs AuthZ",
+        "Protocol choice",
+        "Critical rules",
+        "API checklist",
+        "Architecture decision tree",
+        "Anti-patterns",
+        "Architecture prompts"
+      ]
+    },
+    {
+      "name": "api-gateway-design",
+      "path": "skills/api-gateway-design/SKILL.md",
+      "description": "Designs the single entry point that fronts a set of backend services \u2014 routing, authn/authz, rate limiting, request aggregation, and protocol translation \u2014 so clients don't need to know service topology. Use when multiple client types (web, mobile, partner) each need a different shape of the same backend, or when cross-cutting concerns are being duplicated across every service.",
+      "capabilities": [
+        "CAP-08",
+        "CAP-10"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "api-versioning-strategy",
+        "circuit-breaker-pattern-design",
+        "high-availability-architecture-design",
+        "monolith-to-microservices-migration-plan",
+        "observability-architecture-design",
+        "rate-limiting-strategy-design",
+        "service-mesh-evaluation",
+        "zero-downtime-deployment-architecture"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 10286,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "api-versioning-strategy",
+      "path": "skills/api-versioning-strategy/SKILL.md",
+      "description": "Chooses a versioning scheme (URI path, custom header, or media-type/content-negotiation) and a deprecation policy for an API, so evolving the contract doesn't break existing consumers on release day. Use when adding a breaking change to a public or partner-facing API, when multiple client versions must be supported simultaneously, or when a team has no documented rule for when a change requires a new version.",
+      "capabilities": [
+        "CAP-07"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "backward-compatibility-strategy",
+        "grpc-vs-rest-vs-graphql-decision",
+        "idempotency-design-for-apis"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 10461,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "architecture-decision-framework",
+      "path": "skills/architecture-decision-framework/SKILL.md",
+      "description": "How to decide architecture and technology from REQUIREMENTS, not trends. Use when choosing between modular monolith vs microservices, SQL vs NoSQL, serverless vs containers, queues vs workflows, or evaluating trade-offs and operational complexity.",
+      "capabilities": [
+        "CAP-01",
+        "CAP-05"
+      ],
+      "source": "imadnan4/architect-skills",
+      "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [
+        "when_to_use"
+      ],
+      "characters": 5008,
+      "sections": [
+        "Decision order (never reverse)",
+        "Questions before every decision",
+        "The five constraints",
+        "Engineering trade-offs (every recommendation must include)",
+        "Start small (default)",
+        "Modular monolith first",
+        "Extract services only when\u2026",
+        "Microservice checklist",
+        "Choice shortcuts",
+        "Cost & operational awareness",
+        "Architecture review (pre-implementation)",
+        "Architecture decision tree",
+        "Anti-patterns",
+        "Architecture prompts"
+      ]
+    },
+    {
+      "name": "architecture-decision-record-authoring",
+      "path": "skills/architecture-decision-record-authoring/SKILL.md",
+      "description": "Guides writing a clear, durable Architecture Decision Record (ADR) that captures context, options considered, and rationale. Use when a team is about to make, or has just made, a consequential technical decision that future engineers will need to understand without re-litigating it.",
+      "capabilities": [
+        "CAP-05",
+        "CAP-14"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 6995,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Status",
+        "Context",
+        "Options Considered",
+        "Decision",
+        "Consequences",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "architecture-fitness-function-design",
+      "path": "skills/architecture-fitness-function-design/SKILL.md",
+      "description": "Encodes architectural rules \u2014 layering, coupling limits, latency budgets, dependency direction \u2014 as automated tests that run in CI, so architecture erosion is caught the moment it happens instead of discovered months later in a review. Use when a team has documented architectural rules that keep getting silently violated, or when preparing to protect a migration's target shape.",
+      "capabilities": [
+        "CAP-09",
+        "CAP-11"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "architecture-decision-record-authoring",
+        "hexagonal-architecture-design",
+        "monolith-to-microservices-migration-plan",
+        "strangler-fig-migration-pattern"
+      ],
+      "external_skill_references": [
+        "technical-debt-tracking"
+      ],
+      "extra_frontmatter_fields": [],
+      "characters": 7471,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "architecture-principles",
+      "path": "skills/architecture-principles/SKILL.md",
+      "description": "Core engineering mindset for ANY system design or coding task. Use when about to write or scaffold code, choose a stack, or make an architecture decision \u2014 enforces a requirements-first thinking pipeline, golden rules, engineering laws, and mandatory pre-build questions.",
+      "capabilities": [
+        "CAP-01"
+      ],
+      "source": "imadnan4/architect-skills",
+      "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [
+        "when_to_use"
+      ],
+      "characters": 4402,
+      "sections": [
+        "First principle",
+        "Required thinking pipeline",
+        "Engineering laws",
+        "Before every project (mandatory questions)",
+        "Required artifacts (project discovery)",
+        "Golden rule",
+        "Technology selection rule",
+        "Anti-pattern \u2014 blind selection",
+        "Engineering mindset (ask yourself)",
+        "Success criteria",
+        "Architecture decision tree (master)"
+      ]
+    },
+    {
+      "name": "architecture-review",
+      "path": "skills/architecture-review/SKILL.md",
+      "description": "Mandatory PRE-MERGE architecture review. Use before approving or merging any code \u2014 run the review dimensions and merge scorecard to challenge design, catch coupling/security/scalability/cost issues, and verify production readiness.",
+      "capabilities": [
+        "CAP-09",
+        "CAP-14"
+      ],
+      "source": "imadnan4/architect-skills",
+      "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [
+        "when_to_use"
+      ],
+      "characters": 5551,
+      "sections": [
+        "Primary rule & thinking loop",
+        "Review dimensions (run before merge)",
+        "Staff & principal questions",
+        "Merge scorecard",
+        "Final review",
+        "Architecture decision tree",
+        "Anti-patterns",
+        "Architecture prompts"
+      ]
+    },
+    {
+      "name": "architecture-review-board-prep",
+      "path": "skills/architecture-review-board-prep/SKILL.md",
+      "description": "Packages a proposed design into the artifacts an architecture review board (ARB) needs to make a fast, informed decision \u2014 problem statement, options considered, diagrams, risk assessment, and open questions. Use before presenting a significant design to a review board, steering committee, or cross-team architecture forum.",
+      "capabilities": [
+        "CAP-05",
+        "CAP-14"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "architecture-decision-record-authoring",
+        "c4-model-diagramming",
+        "cost-aware-architecture-design",
+        "nfr-to-architecture-mapping",
+        "security-architecture-review",
+        "service-mesh-evaluation",
+        "system-context-diagram-authoring"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 7021,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "async-messaging-architecture",
+      "path": "skills/async-messaging-architecture/SKILL.md",
+      "description": "Designs producer/consumer messaging systems (Kafka, RabbitMQ, SQS) with an explicit delivery guarantee, ordering scope, and backpressure mechanism, rather than defaulting to 'exactly-once' or 'FIFO' without checking whether the broker and consumer logic actually provide it. Use when introducing a queue or stream between services, when consumers are falling behind or duplicating work, or when a design review can't answer 'what happens if this message is delivered twice, out of order, or the consumer is slower than the producer.'",
+      "capabilities": [
+        "CAP-06"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "backward-compatibility-strategy",
+        "circuit-breaker-pattern-design",
+        "idempotency-design-for-apis",
+        "observability-architecture-design",
+        "saga-pattern-for-distributed-transactions"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 11602,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "backward-compatibility-strategy",
+      "path": "skills/backward-compatibility-strategy/SKILL.md",
+      "description": "Designs API contract and data schema changes so old clients, consumers, and readers keep working unmodified while new ones roll out \u2014 using additive-only changes, dual-write/dual-read windows, and compatibility-mode enforcement in CI, rather than coordinating a flag-day cutover across every consumer. Use when changing a shared API contract, a database schema touched by multiple services, or an event schema with independently-deployed consumers.",
+      "capabilities": [
+        "CAP-07",
+        "CAP-11"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "api-versioning-strategy"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 11502,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "batch-processing-pipeline-design",
+      "path": "skills/batch-processing-pipeline-design/SKILL.md",
+      "description": "Architects batch data/job pipelines with checkpointing, idempotent reprocessing, and failure isolation so a partial failure doesn't corrupt output or force a full rerun from scratch. Use when designing nightly ETL jobs, bulk reporting, large-scale data migrations, or any workload processed in scheduled chunks rather than in real time.",
+      "capabilities": [
+        "CAP-06"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "capacity-planning-and-scaling-model",
+        "idempotency-design-for-apis"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 7412,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "build-vs-buy-decision-framework",
+      "path": "skills/build-vs-buy-decision-framework/SKILL.md",
+      "description": "Scores build-vs-buy options against total cost, control, time-to-market, and differentiation value, producing a structured, defensible recommendation instead of a gut call. Use when a team is deciding whether to build a capability in-house (auth, search, payments, notifications) or adopt a vendor/OSS solution.",
+      "capabilities": [
+        "CAP-01",
+        "CAP-13"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "architecture-decision-record-authoring",
+        "technology-radar-evaluation",
+        "vendor-lock-in-risk-assessment"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 7098,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "c4-model-diagramming",
+      "path": "skills/c4-model-diagramming/SKILL.md",
+      "description": "Produces Context, Container, Component, and Code diagrams at the right zoom level for the audience \u2014 using the C4 model's four-level hierarchy so every diagram answers one clear question instead of trying to show everything at once. Use when documenting a system's structure for onboarding, an ADR, or an architecture review.",
+      "capabilities": [
+        "CAP-02"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "architecture-review-board-prep",
+        "system-context-diagram-authoring"
+      ],
+      "external_skill_references": [
+        "architecture-diagram-maintenance-workflow"
+      ],
+      "extra_frontmatter_fields": [],
+      "characters": 7128,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "caching-layer-architecture",
+      "path": "skills/caching-layer-architecture/SKILL.md",
+      "description": "Designs multi-tier caching (client, CDN, application, database) with an explicit invalidation strategy per tier, so caches speed the system up without serving stale or inconsistent data. Use when latency or database load is a problem, or when an existing cache is causing subtle staleness bugs.",
+      "capabilities": [
+        "CAP-07"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "circuit-breaker-pattern-design",
+        "data-consistency-model-selection"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 7804,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "capacity-planning-and-scaling-model",
+      "path": "skills/capacity-planning-and-scaling-model/SKILL.md",
+      "description": "Models expected load growth and translates it into concrete scaling triggers, resource headroom targets, and a scaling plan per tier, so capacity decisions are made from data instead of reacting to an outage. Use when planning for a known growth event, or when a system's current headroom is unknown.",
+      "capabilities": [
+        "CAP-03",
+        "CAP-09",
+        "CAP-10"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "cost-aware-architecture-design"
+      ],
+      "external_skill_references": [
+        "autoscaling-policy-design",
+        "capacity-testing-and-headroom-planning",
+        "resource-contention-diagnosis"
+      ],
+      "extra_frontmatter_fields": [],
+      "characters": 7603,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "circuit-breaker-pattern-design",
+      "path": "skills/circuit-breaker-pattern-design/SKILL.md",
+      "description": "Protects callers from cascading failures by wrapping calls to unreliable dependencies in a trip/half-open/reset circuit breaker, so one failing downstream service degrades gracefully instead of exhausting caller resources and taking down the whole system. Use when a service calls another service or third-party API that can fail or slow down.",
+      "capabilities": [
+        "CAP-06"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [
+        "chaos-engineering-experiment-design"
+      ],
+      "extra_frontmatter_fields": [],
+      "characters": 8404,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "codebase-architecture",
+      "path": "skills/codebase-architecture/SKILL.md",
+      "description": "How to organize CODE by business domain, not framework. Use when structuring folders/modules, monorepos, layered dependencies, module independence, code hygiene, detecting architecture smells, and refactoring.",
+      "capabilities": [
+        "CAP-02",
+        "CAP-04"
+      ],
+      "source": "imadnan4/architect-skills",
+      "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [
+        "when_to_use"
+      ],
+      "characters": 5100,
+      "sections": [
+        "Golden rule",
+        "Domain-driven organization & layout",
+        "Layered dependencies (point inward)",
+        "Module design rules",
+        "Code hygiene",
+        "Architecture smells (stop & refactor)",
+        "Architecture checklist (before a module)",
+        "Architecture decision tree",
+        "Anti-patterns",
+        "Architecture prompts"
+      ]
+    },
+    {
+      "name": "context-engineering",
+      "path": "skills/context-engineering/SKILL.md",
+      "description": "How to structure a repository so AI coding agents perform well. Use when setting up AGENTS.md/CLAUDE.md/.cursor rules, architecture docs, ADRs, context budgets, feature workflows, and reducing architecture drift.",
+      "capabilities": [
+        "CAP-14"
+      ],
+      "source": "imadnan4/architect-skills",
+      "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [
+        "when_to_use"
+      ],
+      "characters": 5078,
+      "sections": [
+        "Repository memory",
+        "Standard layout",
+        "Agent instruction files",
+        "Architecture folder & index",
+        "ADRs",
+        "Knowledge & context layers",
+        "Workflows",
+        "Living docs & drift",
+        "Review & health",
+        "Architecture decision tree",
+        "Anti-patterns",
+        "Architecture prompts"
+      ]
+    },
+    {
+      "name": "cost-aware-architecture-design",
+      "path": "skills/cost-aware-architecture-design/SKILL.md",
+      "description": "Evaluates and designs architecture with cloud cost as a first-class constraint alongside latency, availability, and scalability \u2014 modeling cost-per-unit-of-work up front instead of discovering the bill after launch. Use when designing a new system, choosing between architectural options with different cost profiles, or responding to an unexplained cost spike.",
+      "capabilities": [
+        "CAP-13",
+        "CAP-16"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "architecture-review-board-prep",
+        "circuit-breaker-pattern-design",
+        "nfr-to-architecture-mapping",
+        "rate-limiting-strategy-design"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 7952,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "cqrs-pattern-application",
+      "path": "skills/cqrs-pattern-application/SKILL.md",
+      "description": "Splits a service's write model from its read model so each can be scaled, denormalized, and evolved independently, instead of one schema serving both. Use when read and write workloads have very different shapes, when a single normalized schema can't serve all query patterns efficiently, or when read scaling is being bottlenecked by write-model locking.",
+      "capabilities": [
+        "CAP-06"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "data-consistency-model-selection",
+        "event-driven-architecture-design",
+        "microservices-decomposition",
+        "observability-architecture-design"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 9656,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "data-consistency-model-selection",
+      "path": "skills/data-consistency-model-selection/SKILL.md",
+      "description": "Chooses the right consistency model (strong, eventual, causal, read-your-writes) per use case instead of defaulting to one model everywhere, weighing correctness needs against latency and availability. Use when designing distributed data access, caching, or replication where the CAP/PACELC trade-off actually matters to the business outcome.",
+      "capabilities": [
+        "CAP-06"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "caching-layer-architecture",
+        "cqrs-pattern-application",
+        "multi-region-deployment-architecture"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 8507,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "data-lake-vs-warehouse-architecture-choice",
+      "path": "skills/data-lake-vs-warehouse-architecture-choice/SKILL.md",
+      "description": "Decides between (or how to combine) a data lake and a data warehouse based on data shape, query patterns, schema stability, and consumer needs, instead of defaulting to whichever pattern is currently trendy. Use when designing analytical/reporting infrastructure or when an existing lake or warehouse is being misused for the other's job.",
+      "capabilities": [
+        "CAP-07"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "cost-aware-architecture-design"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 8884,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "database-intelligence",
+      "path": "skills/database-intelligence/SKILL.md",
+      "description": "How to select and model databases from DATA, not hype. Use when choosing PostgreSQL, MySQL, MongoDB, DynamoDB, Redis, ClickHouse, Elasticsearch, or vector DBs; data modeling, normalization, indexing, migrations, multi-tenancy, backups.",
+      "capabilities": [
+        "CAP-07"
+      ],
+      "source": "imadnan4/architect-skills",
+      "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [
+        "when_to_use"
+      ],
+      "characters": 5181,
+      "sections": [
+        "Selection pipeline",
+        "Step 1 \u2014 entities",
+        "Step 2 \u2014 relationships",
+        "Step 3 \u2014 consistency",
+        "Database categories",
+        "Default stack",
+        "Modeling rules",
+        "Multi-tenancy & backups",
+        "Review checklist",
+        "Architecture decision tree",
+        "Anti-patterns",
+        "Architecture prompts"
+      ]
+    },
+    {
+      "name": "database-per-service-design",
+      "path": "skills/database-per-service-design/SKILL.md",
+      "description": "Designs data ownership so each service owns its own schema/database exclusively, with all cross-service data access going through APIs or events instead of shared tables. Use when decomposing a monolith's shared database, when two services are coupled through direct table access, or when one service's schema migration is blocked by another team's queries against its tables.",
+      "capabilities": [
+        "CAP-04",
+        "CAP-07"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "cqrs-pattern-application",
+        "data-consistency-model-selection",
+        "data-lake-vs-warehouse-architecture-choice",
+        "domain-driven-design-context-mapping",
+        "microservices-decomposition",
+        "monolith-to-microservices-migration-plan",
+        "saga-pattern-for-distributed-transactions"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 9930,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "disaster-recovery-architecture-planning",
+      "path": "skills/disaster-recovery-architecture-planning/SKILL.md",
+      "description": "Defines per-tier RTO/RPO targets and designs the backup, replication, and failover architecture needed to actually meet them when a whole region, data store, or environment is lost \u2014 not just a single node. Use when a system has never had its recovery time quantified, after a near-miss outage, or as a compliance requirement (SOC 2, ISO 27001, banking regulation).",
+      "capabilities": [
+        "CAP-12"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "cost-aware-architecture-design",
+        "data-consistency-model-selection",
+        "high-availability-architecture-design",
+        "multi-region-deployment-architecture",
+        "zero-downtime-deployment-architecture"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 9923,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "domain-driven-design-context-mapping",
+      "path": "skills/domain-driven-design-context-mapping/SKILL.md",
+      "description": "Maps bounded contexts and the relationships between them (upstream/downstream, shared kernel, anti-corruption layer, conformist) so teams agree on where one model's meaning ends and another's begins. Use before drawing service boundaries, when the same term means different things in different parts of the org, or when integration between two teams keeps breaking because their models silently diverge.",
+      "capabilities": [
+        "CAP-04",
+        "CAP-15"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "event-driven-architecture-design",
+        "microservices-decomposition"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 9739,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "event-driven-architecture-design",
+      "path": "skills/event-driven-architecture-design/SKILL.md",
+      "description": "Designs systems where services communicate via published events rather than direct calls, covering event schema design, choreography vs. orchestration, delivery guarantees, and broker topology. Use when decoupling services temporally, fanning out one business fact to many consumers, or replacing brittle synchronous call chains with asynchronous event flows.",
+      "capabilities": [
+        "CAP-06"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "api-versioning-strategy",
+        "backward-compatibility-strategy",
+        "data-consistency-model-selection",
+        "idempotency-design-for-apis",
+        "observability-architecture-design",
+        "saga-pattern-for-distributed-transactions"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 9885,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "grpc-vs-rest-vs-graphql-decision",
+      "path": "skills/grpc-vs-rest-vs-graphql-decision/SKILL.md",
+      "description": "Picks the right API style \u2014 gRPC, REST, or GraphQL \u2014 per use case based on latency needs, client diversity, payload shape flexibility, and team/tooling maturity, instead of defaulting to whichever style is currently fashionable. Use when designing a new API or when an existing API style is causing friction for its actual consumers.",
+      "capabilities": [
+        "CAP-05"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "api-gateway-design",
+        "api-versioning-strategy"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 8725,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "hexagonal-architecture-design",
+      "path": "skills/hexagonal-architecture-design/SKILL.md",
+      "description": "Isolates business logic behind ports (interfaces) and adapters (implementations) so the domain stays independent of frameworks, databases, and UI technology. Use when you need the core logic testable without a database or when you expect to swap a driving/driven technology (e.g., REST to gRPC, Postgres to DynamoDB) without touching business rules.",
+      "capabilities": [
+        "CAP-04"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 7083,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "high-availability-architecture-design",
+      "path": "skills/high-availability-architecture-design/SKILL.md",
+      "description": "Designs a system to keep serving traffic correctly through routine failures (node crashes, AZ outages, dependency timeouts) by eliminating single points of failure and automating failover. Use when defining an uptime SLO and the redundancy architecture needed to hit it, or when reviewing a design for hidden SPOFs.",
+      "capabilities": [
+        "CAP-10",
+        "CAP-12"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "architecture-decision-record-authoring",
+        "capacity-planning-and-scaling-model",
+        "circuit-breaker-pattern-design",
+        "data-consistency-model-selection",
+        "disaster-recovery-architecture-planning",
+        "multi-region-deployment-architecture"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 9932,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "idempotency-design-for-apis",
+      "path": "skills/idempotency-design-for-apis/SKILL.md",
+      "description": "Designs APIs and message handlers so retries and duplicate deliveries produce the same result instead of duplicate side effects, using idempotency keys and a dedup store where operations aren't naturally idempotent. Use when a client-facing write endpoint, payment flow, or message consumer must be safe under at-least-once delivery.",
+      "capabilities": [
+        "CAP-06"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "api-versioning-strategy",
+        "async-messaging-architecture",
+        "saga-pattern-for-distributed-transactions"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 10789,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "layered-architecture-design",
+      "path": "skills/layered-architecture-design/SKILL.md",
+      "description": "Structures a system into presentation, application, domain, and infrastructure layers with a strict, enforceable dependency direction. Use when a codebase is becoming tangled \u2014 UI code touching SQL, business rules scattered across controllers \u2014 and needs a clear separation of concerns before it grows further.",
+      "capabilities": [
+        "CAP-04"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "architecture-fitness-function-design"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 6907,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "legacy-integration-adapter-design",
+      "path": "skills/legacy-integration-adapter-design/SKILL.md",
+      "description": "Designs anti-corruption adapters that translate between a new system's clean domain model and a legacy system's constraints, protocols, and data quirks \u2014 so legacy debt doesn't leak into new code. Use when a new service or system must integrate with a legacy system it doesn't control and shouldn't be shaped by.",
+      "capabilities": [
+        "CAP-07",
+        "CAP-11",
+        "CAP-15"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "hexagonal-architecture-design",
+        "strangler-fig-migration-pattern"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 8974,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "microservices-decomposition",
+      "path": "skills/microservices-decomposition/SKILL.md",
+      "description": "Splits a monolith or greenfield system into microservices along bounded-context and data-ownership lines rather than arbitrary technical layers. Use when a team is designing service boundaries for a new system or extracting services from an existing monolith and needs a defensible, not-guessed, decomposition.",
+      "capabilities": [
+        "CAP-04"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "api-versioning-strategy",
+        "database-per-service-design",
+        "domain-driven-design-context-mapping",
+        "grpc-vs-rest-vs-graphql-decision",
+        "saga-pattern-for-distributed-transactions"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 7256,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "monolith-to-microservices-migration-plan",
+      "path": "skills/monolith-to-microservices-migration-plan/SKILL.md",
+      "description": "Sequences an incremental, low-risk migration from a monolith to services, with concrete milestones, rollback points, and a strangler-based cutover order. Use when leadership has approved decomposing a monolith and the team needs an executable roadmap, not just a target architecture diagram.",
+      "capabilities": [
+        "CAP-11"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "microservices-decomposition",
+        "strangler-fig-migration-pattern"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 7476,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "multi-region-deployment-architecture",
+      "path": "skills/multi-region-deployment-architecture/SKILL.md",
+      "description": "Designs active-active or active-passive multi-region deployments with explicit data replication, failover, and traffic-routing strategy. Use when a system must survive a full region outage, serve users with low latency across geographies, or meet a regulatory data-residency requirement.",
+      "capabilities": [
+        "CAP-10"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "data-consistency-model-selection",
+        "disaster-recovery-architecture-planning",
+        "high-availability-architecture-design"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 7946,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "multi-tenant-architecture-design",
+      "path": "skills/multi-tenant-architecture-design/SKILL.md",
+      "description": "Chooses and enforces a tenant-isolation model (silo, pool, or hybrid) for a multi-tenant SaaS system based on tenant count, size variance, and compliance needs. Use when designing a new multi-tenant system, when a noisy tenant is degrading others, or when a tenant needs to move between isolation tiers.",
+      "capabilities": [
+        "CAP-07",
+        "CAP-08"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "cost-aware-architecture-design",
+        "data-consistency-model-selection",
+        "rate-limiting-strategy-design"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 10657,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "nfr-to-architecture-mapping",
+      "path": "skills/nfr-to-architecture-mapping/SKILL.md",
+      "description": "Translates non-functional requirements (availability, latency, throughput, security, compliance) into concrete architectural decisions and components, instead of leaving NFRs as vague adjectives nobody designed against. Use when a spec lists NFRs but the architecture hasn't been explicitly checked against each one.",
+      "capabilities": [
+        "CAP-03"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "architecture-review-board-prep",
+        "caching-layer-architecture",
+        "data-consistency-model-selection",
+        "high-availability-architecture-design",
+        "security-architecture-review"
+      ],
+      "external_skill_references": [
+        "capacity-and-scale-requirements",
+        "requirement-change-impact-analysis",
+        "sla-definition-workshop"
+      ],
+      "extra_frontmatter_fields": [],
+      "characters": 7221,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "observability-architecture-design",
+      "path": "skills/observability-architecture-design/SKILL.md",
+      "description": "Architects logging, metrics, and tracing as a coherent system so engineers can diagnose unfamiliar production failures quickly, instead of bolting on ad hoc log statements after each incident. Use when designing or auditing a system's observability before it goes to production, or after an incident revealed a diagnostic blind spot.",
+      "capabilities": [
+        "CAP-12"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "architecture-review-board-prep"
+      ],
+      "external_skill_references": [
+        "distributed-tracing-debugging",
+        "log-correlation-across-services"
+      ],
+      "extra_frontmatter_fields": [],
+      "characters": 7917,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "plugin-and-extension-architecture",
+      "path": "skills/plugin-and-extension-architecture/SKILL.md",
+      "description": "Designs extension points \u2014 plugin APIs, hooks, or an SDK \u2014 so third parties or other teams can extend a system's behavior without forking or modifying core code. Use when a system needs to support variable, growing, or third-party-authored behavior without every addition requiring a core code change and redeploy.",
+      "capabilities": [
+        "CAP-04"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "api-versioning-strategy"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 8113,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "production-engineering",
+      "path": "skills/production-engineering/SKILL.md",
+      "description": "How to make software PRODUCTION-READY. Use for SLOs, error budgets, health checks, observability (logs/metrics/traces), alerts, feature flags, rollback, backups, disaster recovery, chaos engineering, cost monitoring, incident response.",
+      "capabilities": [
+        "CAP-10",
+        "CAP-12"
+      ],
+      "source": "imadnan4/architect-skills",
+      "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [
+        "when_to_use"
+      ],
+      "characters": 5426,
+      "sections": [
+        "Golden principle",
+        "Reliability hierarchy & production-first thinking",
+        "SLOs, error budgets, health",
+        "Failure handling",
+        "Capacity, observability, ops",
+        "Production checklist",
+        "Architecture decision tree",
+        "Anti-patterns",
+        "Architecture prompts"
+      ]
+    },
+    {
+      "name": "rate-limiting-strategy-design",
+      "path": "skills/rate-limiting-strategy-design/SKILL.md",
+      "description": "Designs a rate-limiting strategy for an API or service \u2014 which algorithm to use, where to enforce it, what dimensions to limit on, and how to make it correct under distributed load. Use when a service is being abused, needs tiered quotas, or must protect a downstream dependency from too much inbound traffic.",
+      "capabilities": [
+        "CAP-06"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "api-gateway-design",
+        "caching-layer-architecture",
+        "capacity-planning-and-scaling-model",
+        "circuit-breaker-pattern-design",
+        "cost-aware-architecture-design"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 11138,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "receiving-code-review",
+      "path": "skills/receiving-code-review/SKILL.md",
+      "description": "Use when receiving code review feedback, before implementing suggestions, especially if feedback seems unclear or technically questionable - requires technical rigor and verification, not performative agreement or blind implementation",
+      "capabilities": [
+        "CAP-11"
+      ],
+      "source": "obra/superpowers",
+      "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 6165,
+      "sections": [
+        "Overview",
+        "The Response Pattern",
+        "Forbidden Responses",
+        "Handling Unclear Feedback",
+        "Source-Specific Handling",
+        "YAGNI Check for \"Professional\" Features",
+        "Implementation Order",
+        "When To Push Back",
+        "Acknowledging Correct Feedback",
+        "Gracefully Correcting Your Pushback",
+        "Common Mistakes",
+        "Real Examples",
+        "GitHub Thread Replies"
+      ]
+    },
+    {
+      "name": "saga-pattern-for-distributed-transactions",
+      "path": "skills/saga-pattern-for-distributed-transactions/SKILL.md",
+      "description": "Designs a saga \u2014 a sequence of local transactions with compensating actions \u2014 to maintain data consistency across multiple services without a distributed ACID transaction. Use when a business operation spans multiple services, each owning its own database, and needs an explicit strategy for partial-failure rollback.",
+      "capabilities": [
+        "CAP-06"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "database-per-service-design",
+        "idempotency-design-for-apis",
+        "monolith-to-microservices-migration-plan",
+        "observability-architecture-design",
+        "sequence-diagram-authoring"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 8276,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "scalability-distributed-systems",
+      "path": "skills/scalability-distributed-systems/SKILL.md",
+      "description": "How to build systems that survive PRODUCTION. Use when designing horizontal scaling, statelessness, caching, queues, event-driven architecture, CQRS, sagas, outbox, circuit breakers, bulkheads, graceful degradation, multi-region, zero-downtime deploys.",
+      "capabilities": [
+        "CAP-06"
+      ],
+      "source": "imadnan4/architect-skills",
+      "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [
+        "when_to_use"
+      ],
+      "characters": 5172,
+      "sections": [
+        "Vertical vs horizontal",
+        "Stateless services (default)",
+        "Caching",
+        "Queues & resilience",
+        "Event-driven & distributed patterns",
+        "Distributed fundamentals",
+        "Deployment & ops",
+        "Architecture review (pre-launch)",
+        "Architecture decision tree",
+        "Anti-patterns",
+        "Architecture prompts"
+      ]
+    },
+    {
+      "name": "security-architecture-review",
+      "path": "skills/security-architecture-review/SKILL.md",
+      "description": "Systematically reviews a system's architecture for authentication/authorization gaps, trust-boundary violations, and unencrypted sensitive data paths before it ships. Use when a new system or major feature is being designed, before a security-sensitive launch, or as a recurring architecture-level (not just code-level) security check.",
+      "capabilities": [
+        "CAP-08"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "architecture-review-board-prep",
+        "c4-model-diagramming",
+        "system-context-diagram-authoring"
+      ],
+      "external_skill_references": [
+        "secrets-and-credential-management"
+      ],
+      "extra_frontmatter_fields": [],
+      "characters": 8156,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "security-by-design",
+      "path": "skills/security-by-design/SKILL.md",
+      "description": "How to make security an architectural PROPERTY. Use for auth, authorization, secrets, encryption, injection/XSS/CSRF/SSRF, rate limiting, multi-tenancy isolation, AI/prompt-injection security, compliance, audit logs, security review.",
+      "capabilities": [
+        "CAP-08",
+        "CAP-16"
+      ],
+      "source": "imadnan4/architect-skills",
+      "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [
+        "when_to_use"
+      ],
+      "characters": 5533,
+      "sections": [
+        "Golden rule & zero trust",
+        "AuthN & AuthZ",
+        "Secrets & encryption",
+        "Threat defenses",
+        "Protection & ops",
+        "Security review checklist",
+        "Security mindset",
+        "Architecture decision tree",
+        "Anti-patterns",
+        "Architecture prompts"
+      ]
+    },
+    {
+      "name": "sequence-diagram-authoring",
+      "path": "skills/sequence-diagram-authoring/SKILL.md",
+      "description": "Produces a sequence diagram that accurately models the order of calls, synchronous vs. asynchronous interactions, and failure/alternative paths between components over time. Use when a request/response or message flow across multiple components needs to be communicated precisely, especially for a saga, an API interaction, or an onboarding explanation.",
+      "capabilities": [
+        "CAP-02"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "architecture-review-board-prep",
+        "saga-pattern-for-distributed-transactions"
+      ],
+      "external_skill_references": [
+        "distributed-tracing-debugging"
+      ],
+      "extra_frontmatter_fields": [],
+      "characters": 7485,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "serverless-architecture-fit-assessment",
+      "path": "skills/serverless-architecture-fit-assessment/SKILL.md",
+      "description": "Assesses whether FaaS/serverless actually fits a given workload's traffic shape, latency needs, and cost curve, rather than adopting it by default trend. Use when choosing a compute model for a new workload, or reassessing an existing serverless workload whose cost or latency has become a concern.",
+      "capabilities": [
+        "CAP-05",
+        "CAP-10"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "batch-processing-pipeline-design",
+        "vendor-lock-in-risk-assessment"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 8126,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "service-mesh-evaluation",
+      "path": "skills/service-mesh-evaluation/SKILL.md",
+      "description": "Decides whether a service mesh (sidecar proxies handling mTLS, retries, traffic shifting, and observability for service-to-service traffic) is worth its operational cost for a given system, and if so, which capabilities to actually turn on. Use when service-to-service traffic concerns are being reimplemented per-language/per-service, or when someone proposes adopting Istio/Linkerd and the team needs a grounded yes/no.",
+      "capabilities": [
+        "CAP-05",
+        "CAP-10"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "api-gateway-design",
+        "capacity-planning-and-scaling-model",
+        "circuit-breaker-pattern-design"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 10481,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "strangler-fig-migration-pattern",
+      "path": "skills/strangler-fig-migration-pattern/SKILL.md",
+      "description": "Plans an incremental legacy-system replacement where a fa\u00e7ade routes traffic between old and new implementations feature by feature, until the legacy system can be safely retired. Use when a legacy system needs replacing but a big-bang rewrite is too risky, too slow, or would freeze feature delivery for too long.",
+      "capabilities": [
+        "CAP-11"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "domain-driven-design-context-mapping",
+        "microservices-decomposition",
+        "monolith-to-microservices-migration-plan"
+      ],
+      "external_skill_references": [
+        "canary-release-validation-testing"
+      ],
+      "extra_frontmatter_fields": [],
+      "characters": 8190,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "system-context-diagram-authoring",
+      "path": "skills/system-context-diagram-authoring/SKILL.md",
+      "description": "Draws a system context diagram \u2014 the system as one box, its external actors, and the systems it integrates with \u2014 to align stakeholders on scope before deeper design begins. Use at the start of a new project, feature, or architecture review, whenever what's in scope and what's external isn't yet shared and agreed.",
+      "capabilities": [
+        "CAP-02",
+        "CAP-15"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "architecture-review-board-prep",
+        "c4-model-diagramming"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 7634,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "systematic-debugging",
+      "path": "skills/systematic-debugging/SKILL.md",
+      "description": "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes",
+      "capabilities": [
+        "CAP-02",
+        "CAP-12"
+      ],
+      "source": "obra/superpowers",
+      "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "test-driven-development",
+        "verification-before-completion"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 9506,
+      "sections": [
+        "Overview",
+        "The Iron Law",
+        "When to Use",
+        "The Four Phases",
+        "Red Flags - STOP and Follow Process",
+        "your human partner's Signals You're Doing It Wrong",
+        "Common Rationalizations",
+        "Quick Reference",
+        "When Process Reveals \"No Root Cause\"",
+        "Supporting Techniques"
+      ]
+    },
+    {
+      "name": "technology-radar-evaluation",
+      "path": "skills/technology-radar-evaluation/SKILL.md",
+      "description": "Runs an Adopt/Trial/Assess/Hold technology radar process to evaluate new tools, languages, frameworks, or platforms systematically, before a team commits to them. Use when a new technology is proposed, when uncoordinated tool sprawl is emerging across teams, or when running a periodic technology review.",
+      "capabilities": [
+        "CAP-13"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "async-messaging-architecture",
+        "build-vs-buy-decision-framework",
+        "grpc-vs-rest-vs-graphql-decision",
+        "vendor-lock-in-risk-assessment"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 8016,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "test-driven-development",
+      "path": "skills/test-driven-development/SKILL.md",
+      "description": "Use when implementing any feature or bugfix, before writing implementation code",
+      "capabilities": [
+        "CAP-09",
+        "CAP-11"
+      ],
+      "source": "obra/superpowers",
+      "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 9556,
+      "sections": [
+        "Overview",
+        "When to Use",
+        "The Iron Law",
+        "Red-Green-Refactor",
+        "Good Tests",
+        "Common Rationalizations",
+        "Red Flags - STOP and Start Over",
+        "Example: Bug Fix",
+        "Verification Checklist",
+        "When Stuck",
+        "Debugging Integration",
+        "Final Rule"
+      ]
+    },
+    {
+      "name": "vendor-lock-in-risk-assessment",
+      "path": "skills/vendor-lock-in-risk-assessment/SKILL.md",
+      "description": "Quantifies switching costs and defines an exit strategy before committing to a vendor, cloud-specific service, or proprietary technology, so lock-in is a knowingly accepted trade-off rather than a surprise discovered at renewal time. Use before adopting a vendor-specific service, and periodically for existing critical dependencies.",
+      "capabilities": [
+        "CAP-13"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "build-vs-buy-decision-framework",
+        "hexagonal-architecture-design"
+      ],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 8538,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    },
+    {
+      "name": "verification-before-completion",
+      "path": "skills/verification-before-completion/SKILL.md",
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+      "capabilities": [
+        "CAP-09",
+        "CAP-12"
+      ],
+      "source": "obra/superpowers",
+      "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 3598,
+      "sections": [
+        "Overview",
+        "The Iron Law",
+        "The Gate Function",
+        "Common Failures",
+        "Red Flags - STOP",
+        "Rationalization Prevention",
+        "Key Patterns",
+        "When To Apply"
+      ]
+    },
+    {
+      "name": "zero-downtime-deployment-architecture",
+      "path": "skills/zero-downtime-deployment-architecture/SKILL.md",
+      "description": "Architects application, database, and traffic-routing changes so releases never require downtime \u2014 covering backward-compatible schema migrations, rolling/blue-green deploys, and safe in-flight request handling. Use when a system currently requires a maintenance window to deploy, or when designing a new system that must never have one.",
+      "capabilities": [
+        "CAP-11"
+      ],
+      "source": "anilamar/software-architecture-skills",
+      "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "content_status": "unmodified-import",
+      "validation_status": "structural-only",
+      "behavioral_status": "not-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [
+        "api-versioning-strategy",
+        "backward-compatibility-strategy"
+      ],
+      "external_skill_references": [
+        "blue-green-deployment-strategy",
+        "canary-deployment-strategy",
+        "zero-downtime-schema-migration"
+      ],
+      "extra_frontmatter_fields": [],
+      "characters": 8605,
+      "sections": [
+        "When to use this",
+        "Workflow",
+        "Example",
+        "Common pitfalls",
+        "Output"
+      ]
+    }
+  ]
+}
