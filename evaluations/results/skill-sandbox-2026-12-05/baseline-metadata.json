@@ -1,0 +1,437 @@
+[
+  {
+    "skill": "ai-system-architecture",
+    "passed": false,
+    "output": "Unexpected key(s) in SKILL.md frontmatter: compatibility, when_to_use. Allowed properties are: allowed-tools, description, license, metadata, name"
+  },
+  {
+    "skill": "align-architecture-stakeholders",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "api-domain-architecture",
+    "passed": false,
+    "output": "Unexpected key(s) in SKILL.md frontmatter: compatibility, when_to_use. Allowed properties are: allowed-tools, description, license, metadata, name"
+  },
+  {
+    "skill": "api-gateway-design",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "api-versioning-strategy",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "architecture-decision-framework",
+    "passed": false,
+    "output": "Unexpected key(s) in SKILL.md frontmatter: compatibility, when_to_use. Allowed properties are: allowed-tools, description, license, metadata, name"
+  },
+  {
+    "skill": "architecture-decision-record-authoring",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "architecture-fitness-function-design",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "architecture-principles",
+    "passed": false,
+    "output": "Unexpected key(s) in SKILL.md frontmatter: compatibility, when_to_use. Allowed properties are: allowed-tools, description, license, metadata, name"
+  },
+  {
+    "skill": "architecture-review",
+    "passed": false,
+    "output": "Unexpected key(s) in SKILL.md frontmatter: compatibility, when_to_use. Allowed properties are: allowed-tools, description, license, metadata, name"
+  },
+  {
+    "skill": "architecture-review-board-prep",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "assess-boundary-and-team-alignment",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "assess-data-exposure",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "assess-event-ordering-and-replay",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "async-messaging-architecture",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "backward-compatibility-strategy",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "batch-processing-pipeline-design",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "build-vs-buy-decision-framework",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "c4-model-diagramming",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "caching-layer-architecture",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "capacity-planning-and-scaling-model",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "circuit-breaker-pattern-design",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "codebase-architecture",
+    "passed": false,
+    "output": "Unexpected key(s) in SKILL.md frontmatter: compatibility, when_to_use. Allowed properties are: allowed-tools, description, license, metadata, name"
+  },
+  {
+    "skill": "communicate-architecture",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "conduct-architecture-threat-model",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "context-engineering",
+    "passed": false,
+    "output": "Unexpected key(s) in SKILL.md frontmatter: compatibility, when_to_use. Allowed properties are: allowed-tools, description, license, metadata, name"
+  },
+  {
+    "skill": "coordinate-cross-system-solution",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "cost-aware-architecture-design",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "cqrs-pattern-application",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "data-consistency-model-selection",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "data-lake-vs-warehouse-architecture-choice",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "database-intelligence",
+    "passed": false,
+    "output": "Unexpected key(s) in SKILL.md frontmatter: compatibility, when_to_use. Allowed properties are: allowed-tools, description, license, metadata, name"
+  },
+  {
+    "skill": "database-per-service-design",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "design-deployment-and-connectivity",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "design-reliable-event-publication",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "design-worker-recovery",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "develop-team-architecture-autonomy",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "disaster-recovery-architecture-planning",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "discover-architecture-problem",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "domain-driven-design-context-mapping",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "elicit-quality-scenarios",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "evaluate-ai-system-quality",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "event-driven-architecture-design",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "evolve-api-and-event-contracts",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "facilitate-architecture-decision",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "grpc-vs-rest-vs-graphql-decision",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "guide-architecture-implementation",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "hexagonal-architecture-design",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "high-availability-architecture-design",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "idempotency-design-for-apis",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "investigate-current-architecture",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "layered-architecture-design",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "learn-from-production-incidents",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "legacy-integration-adapter-design",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "maintain-architecture-knowledge",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "manage-architecture-exceptions",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "map-business-capabilities",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "microservices-decomposition",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "monolith-to-microservices-migration-plan",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "multi-region-deployment-architecture",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "multi-tenant-architecture-design",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "nfr-to-architecture-mapping",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "observability-architecture-design",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "plan-data-migration-and-reconciliation",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "plugin-and-extension-architecture",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "prioritize-architecture-debt",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "production-engineering",
+    "passed": false,
+    "output": "Unexpected key(s) in SKILL.md frontmatter: compatibility, when_to_use. Allowed properties are: allowed-tools, description, license, metadata, name"
+  },
+  {
+    "skill": "rate-limiting-strategy-design",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "receiving-code-review",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "review-architecture-outcomes",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "saga-pattern-for-distributed-transactions",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "scalability-distributed-systems",
+    "passed": false,
+    "output": "Unexpected key(s) in SKILL.md frontmatter: compatibility, when_to_use. Allowed properties are: allowed-tools, description, license, metadata, name"
+  },
+  {
+    "skill": "security-architecture-review",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "security-by-design",
+    "passed": false,
+    "output": "Unexpected key(s) in SKILL.md frontmatter: compatibility, when_to_use. Allowed properties are: allowed-tools, description, license, metadata, name"
+  },
+  {
+    "skill": "sequence-diagram-authoring",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "serverless-architecture-fit-assessment",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "service-mesh-evaluation",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "strangler-fig-migration-pattern",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "system-context-diagram-authoring",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "systematic-debugging",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "technology-radar-evaluation",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "test-driven-development",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "validate-architecture-hypotheses",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "vendor-lock-in-risk-assessment",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "verification-before-completion",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "verify-java-architecture-rules",
+    "passed": true,
+    "output": "Skill is valid!"
+  },
+  {
+    "skill": "zero-downtime-deployment-architecture",
+    "passed": true,
+    "output": "Skill is valid!"
+  }
+]

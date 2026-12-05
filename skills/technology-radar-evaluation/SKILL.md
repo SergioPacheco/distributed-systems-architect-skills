@@ -1,7 +1,13 @@
 ---
 name: technology-radar-evaluation
-description: "Runs an Adopt/Trial/Assess/Hold technology radar process to evaluate new tools, languages, frameworks, or platforms systematically, before a team commits to them. Use when a new technology is proposed, when uncoordinated tool sprawl is emerging across teams, or when running a periodic technology review."
+description: Runs an Adopt/Trial/Assess/Hold technology radar process to evaluate new tools, languages, frameworks,
+  or platforms systematically, before a team commits to them. Use when a new technology is proposed, when uncoordinated
+  tool sprawl is emerging across teams, or when running a periodic technology review.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Technology Radar Evaluation
 

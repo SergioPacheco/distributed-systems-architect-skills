@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "artifact_type": "assess-data-exposure",
+  "title": "Data Exposure and Retention Assessment \u2014 resumed synthetic sandbox case",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Coordinating-assistant application to the unfinished sandbox case. Decisions and implementation/domain verification remain provisional.",
+  "context": "The synthetic fixture has four developers, conflicting sponsor requests, ambiguous receipt and incomplete Java/SQL/docs. Only local source and artifact construction are available; no provider, deployment, approval or production evidence exists.",
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "observation",
+      "source": "fixture/PlanService.java; fixture/schema.sql; fixture/old-architecture.md",
+      "claim": "Synthetic code invokes login, model, email and save in that order. Draft request uniqueness does not establish a transaction or external-call guarantee. Historical async/commit claims need reconciliation."
+    },
+    {
+      "id": "F2",
+      "kind": "claim",
+      "source": "fixture/WORKSPACE.md",
+      "claim": "Synthetic stakeholder reports and unapproved proposals; missing workload, contract, budget, ownership and production data remain explicit."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "Coordinating assistant resumed task response",
+      "claim": "Proposed investigation/design controls, not observed behavior, accepted ownership or approved implementation."
+    }
+  ],
+  "sections": {
+    "inventory": [
+      {
+        "id": "inventory-1",
+        "category": "Teacher/course identifiers and prompt",
+        "purpose": "Prepare requested draft",
+        "destination": "Application/model boundary in fixture source",
+        "classification": "Possible linkable data; actual classification and content not supplied",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "P1"
+        ]
+      }
+    ],
+    "controls": [
+      {
+        "id": "controls-1",
+        "surface": "Model request and response",
+        "minimization": "Allowlist necessary curriculum fields; avoid direct identifiers where unnecessary",
+        "access_rule": "Authorize authenticated actor against requested resource before dispatch",
+        "retention": "Provider retention/deletion obligations require actual contract review",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "P1"
+        ]
+      },
+      {
+        "id": "controls-2",
+        "surface": "Telemetry and support logs",
+        "minimization": "Prefer correlation ID and sanitized categories over raw prompts",
+        "access_rule": "Restrict authorized support access",
+        "retention": "Actual logging and backup policy absent; proposed review required",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "P1"
+        ]
+      }
+    ],
+    "verification": [
+      {
+        "id": "verification-1",
+        "scenario": "Synthetic canary identifier in prompt and error path",
+        "method": "Planned redaction, authorization and leakage fixtures",
+        "limitation": "No local artifact check proves provider retention, deletion or universal absence of leakage",
+        "owner": "Proposed data/security/application owners unassigned",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "DOMAIN-1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Application/provider/production verification is not executed. Artifact script validation is separate."
+    }
+  ],
+  "open_questions": [
+    "Confirm responsible decision makers, full source/deployed revision, measurable targets and actual provider/operational contracts."
+  ]
+}

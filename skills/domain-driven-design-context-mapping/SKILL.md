@@ -1,7 +1,14 @@
 ---
 name: domain-driven-design-context-mapping
-description: "Maps bounded contexts and the relationships between them (upstream/downstream, shared kernel, anti-corruption layer, conformist) so teams agree on where one model's meaning ends and another's begins. Use before drawing service boundaries, when the same term means different things in different parts of the org, or when integration between two teams keeps breaking because their models silently diverge."
+description: Maps bounded contexts and the relationships between them (upstream/downstream, shared kernel, anti-corruption
+  layer, conformist) so teams agree on where one model's meaning ends and another's begins. Use before drawing service
+  boundaries, when the same term means different things in different parts of the org, or when integration between
+  two teams keeps breaking because their models silently diverge.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Domain-Driven Design Context Mapping
 

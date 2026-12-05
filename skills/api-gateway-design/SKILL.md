@@ -1,7 +1,14 @@
 ---
 name: api-gateway-design
-description: "Designs the single entry point that fronts a set of backend services — routing, authn/authz, rate limiting, request aggregation, and protocol translation — so clients don't need to know service topology. Use when multiple client types (web, mobile, partner) each need a different shape of the same backend, or when cross-cutting concerns are being duplicated across every service."
+description: Designs the single entry point that fronts a set of backend services — routing, authn/authz, rate limiting,
+  request aggregation, and protocol translation — so clients don't need to know service topology. Use when multiple
+  client types (web, mobile, partner) each need a different shape of the same backend, or when cross-cutting concerns
+  are being duplicated across every service.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # API Gateway Design
 

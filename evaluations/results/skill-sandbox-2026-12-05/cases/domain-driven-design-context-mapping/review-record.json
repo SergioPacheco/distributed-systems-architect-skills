@@ -1,0 +1,18 @@
+{
+  "skill": "domain-driven-design-context-mapping",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "grouped-agent",
+    "counterexample.md": "grouped-agent"
+  },
+  "native_artifact": null,
+  "skill_snapshot_sha256": "0332e6f5f6ea2b5310617d284be210d9b10aa9f67b74cfd31abbe35ca7fcb4cf",
+  "installed_tree_sha256": "664ea5cab4b98580bf0a25501c47fa20359c1194c4b4ccea9a08d8fde6d2edcc"
+}

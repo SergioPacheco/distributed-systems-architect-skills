@@ -1,7 +1,13 @@
 ---
 name: investigate-current-architecture
-description: Reconstruct an existing system from code, configuration, deployment information, runtime observations and ownership evidence. Use before modernization, migration, architecture reviews, or diagnosing an unclear cross-component flow.
+description: Reconstruct an existing system from code, configuration, deployment information, runtime observations
+  and ownership evidence. Use before modernization, migration, architecture reviews, or diagnosing an unclear cross-component
+  flow.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Investigate Current Architecture
 

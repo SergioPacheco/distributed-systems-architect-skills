@@ -1,7 +1,13 @@
 ---
 name: layered-architecture-design
-description: "Structures a system into presentation, application, domain, and infrastructure layers with a strict, enforceable dependency direction. Use when a codebase is becoming tangled — UI code touching SQL, business rules scattered across controllers — and needs a clear separation of concerns before it grows further."
+description: Structures a system into presentation, application, domain, and infrastructure layers with a strict,
+  enforceable dependency direction. Use when a codebase is becoming tangled — UI code touching SQL, business rules
+  scattered across controllers — and needs a clear separation of concerns before it grows further.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Layered Architecture Design
 

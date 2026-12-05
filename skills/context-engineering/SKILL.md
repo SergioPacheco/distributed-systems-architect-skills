@@ -1,16 +1,24 @@
 ---
 name: context-engineering
-description: How to structure a repository so AI coding agents perform well. Use when setting up AGENTS.md/CLAUDE.md/.cursor rules, architecture docs, ADRs, context budgets, feature workflows, and reducing architecture drift.
-when_to_use: |
-  - setting up AGENTS.md / CLAUDE.md / .cursor rules
-  - architecture docs, ADRs, context budgets for coding agents
-  - reducing architecture drift in a repository
+description: How to structure a repository so AI coding agents perform well. Use when setting up AGENTS.md/CLAUDE.md/.cursor
+  rules, architecture docs, ADRs, context budgets, feature workflows, and reducing architecture drift.
 license: MIT
 metadata:
-  version: "0.11"
+  version: '0.11'
   category: system-design
-compatibility: OpenCode, Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Cline
+  upstream_compatibility: OpenCode, Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Cline
+  upstream_when_to_use: '- setting up AGENTS.md / CLAUDE.md / .cursor rules
+
+    - architecture docs, ADRs, context budgets for coding agents
+
+    - reducing architecture drift in a repository
+
+    '
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Context Engineering & AI Coding Agent Architecture
 

@@ -1,0 +1,18 @@
+{
+  "skill": "system-context-diagram-authoring",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "grouped-agent",
+    "counterexample.md": "grouped-agent"
+  },
+  "native_artifact": null,
+  "skill_snapshot_sha256": "d918e2c727a8f8e7095768ec9fcff17161d95e702b12320adfc49d5c023a85d0",
+  "installed_tree_sha256": "e58643fc9b5ed1a4aaf886cd43eb4342723e092bd566412a29d5332308732fc8"
+}

@@ -1,16 +1,25 @@
 ---
 name: database-intelligence
-description: How to select and model databases from DATA, not hype. Use when choosing PostgreSQL, MySQL, MongoDB, DynamoDB, Redis, ClickHouse, Elasticsearch, or vector DBs; data modeling, normalization, indexing, migrations, multi-tenancy, backups.
-when_to_use: |
-  - choosing a database (Postgres, MySQL, MongoDB, DynamoDB, Redis, ClickHouse, vector DB)
-  - data modeling, normalization, indexing
-  - migrations, multi-tenancy, backups
+description: How to select and model databases from DATA, not hype. Use when choosing PostgreSQL, MySQL, MongoDB,
+  DynamoDB, Redis, ClickHouse, Elasticsearch, or vector DBs; data modeling, normalization, indexing, migrations,
+  multi-tenancy, backups.
 license: MIT
 metadata:
-  version: "0.11"
+  version: '0.11'
   category: system-design
-compatibility: OpenCode, Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Cline
+  upstream_compatibility: OpenCode, Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Cline
+  upstream_when_to_use: '- choosing a database (Postgres, MySQL, MongoDB, DynamoDB, Redis, ClickHouse, vector DB)
+
+    - data modeling, normalization, indexing
+
+    - migrations, multi-tenancy, backups
+
+    '
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Database Intelligence
 

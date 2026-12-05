@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "artifact_type": "plan-data-migration-and-reconciliation",
+  "title": "Data Migration and Reconciliation Plan \u2014 resumed synthetic sandbox case",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Coordinating-assistant application to the unfinished sandbox case. Decisions and implementation/domain verification remain provisional.",
+  "context": "The synthetic fixture has four developers, conflicting sponsor requests, ambiguous receipt and incomplete Java/SQL/docs. Only local source and artifact construction are available; no provider, deployment, approval or production evidence exists.",
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "observation",
+      "source": "fixture/PlanService.java; fixture/schema.sql; fixture/old-architecture.md",
+      "claim": "Synthetic code invokes login, model, email and save in that order. Draft request uniqueness does not establish a transaction or external-call guarantee. Historical async/commit claims need reconciliation."
+    },
+    {
+      "id": "F2",
+      "kind": "claim",
+      "source": "fixture/WORKSPACE.md",
+      "claim": "Synthetic stakeholder reports and unapproved proposals; missing workload, contract, budget, ownership and production data remain explicit."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "Coordinating assistant resumed task response",
+      "claim": "Proposed investigation/design controls, not observed behavior, accepted ownership or approved implementation."
+    }
+  ],
+  "sections": {
+    "phases": [
+      {
+        "id": "phases-1",
+        "phase": "Expand",
+        "change": "Propose additive status_v2 rather than directly renaming requests.status while old readers run",
+        "compatibility": "Old instances retain old field; new reader supports missing new value",
+        "rollback_limit": "Old representation retained; destructive contract phase deferred",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "P1"
+        ]
+      },
+      {
+        "id": "phases-2",
+        "phase": "Cutover and contract",
+        "change": "Cutover only after approved mapping and reconciliation",
+        "compatibility": "Retain mixed-version read/write policy through rollout",
+        "rollback_limit": "Code rollback does not reconstruct deleted data",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "P1"
+        ]
+      }
+    ],
+    "backfill": [
+      {
+        "id": "backfill-1",
+        "key_range": "Stable request primary-key batches after inventory",
+        "checkpoint": "Persist committed batch watermark and failed keys",
+        "concurrent_write_policy": "Conditional version-aware updates or current-row locking; capture writes after snapshot",
+        "load_control": "Measure locks, latency and replica/WAL impact before choosing batch limits",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "P1"
+        ]
+      }
+    ],
+    "reconciliation": [
+      {
+        "id": "reconciliation-1",
+        "invariant": "Preserve all request keys and equivalent domain status",
+        "comparison": "Compare key sets, counts, null/enum distributions and per-key business invariants at a defined cut",
+        "owner": "Proposed data and application owners; no assignment accepted",
+        "execution_status": "Not executed; actual volume, version, mapping and lock behavior missing",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "DOMAIN-1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Application/provider/production verification is not executed. Artifact script validation is separate."
+    }
+  ],
+  "open_questions": [
+    "Confirm responsible decision makers, full source/deployed revision, measurable targets and actual provider/operational contracts."
+  ]
+}

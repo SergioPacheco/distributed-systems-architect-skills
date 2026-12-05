@@ -1,0 +1,12 @@
+C4Container
+  Person(teacher, "Teacher")
+  System_Boundary(scope, "Educational application scope") {
+    Container(app, "Application", "Java", "Supplied source is incomplete; runtime topology unverified")
+    ContainerDb(db, "Persistence boundary", "PostgreSQL schema fixture", "Actual repository connection and transaction unknown")
+  }
+  System_Ext(model, "Model integration")
+  System_Ext(email, "Notification integration")
+  Rel(teacher, app, "Requests draft; protocol unverified")
+  Rel(app, db, "repository.save invocation; commit unknown")
+  Rel(app, model, "generate(prompt); protocol unverified")
+  Rel(app, email, "emailTeacher; delivery unverified")

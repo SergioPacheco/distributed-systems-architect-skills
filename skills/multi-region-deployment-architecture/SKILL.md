@@ -1,7 +1,13 @@
 ---
 name: multi-region-deployment-architecture
-description: "Designs active-active or active-passive multi-region deployments with explicit data replication, failover, and traffic-routing strategy. Use when a system must survive a full region outage, serve users with low latency across geographies, or meet a regulatory data-residency requirement."
+description: Designs active-active or active-passive multi-region deployments with explicit data replication, failover,
+  and traffic-routing strategy. Use when a system must survive a full region outage, serve users with low latency
+  across geographies, or meet a regulatory data-residency requirement.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Multi-Region Deployment Architecture
 

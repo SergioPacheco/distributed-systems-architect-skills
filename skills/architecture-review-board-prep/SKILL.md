@@ -1,7 +1,13 @@
 ---
 name: architecture-review-board-prep
-description: "Packages a proposed design into the artifacts an architecture review board (ARB) needs to make a fast, informed decision — problem statement, options considered, diagrams, risk assessment, and open questions. Use before presenting a significant design to a review board, steering committee, or cross-team architecture forum."
+description: Packages a proposed design into the artifacts an architecture review board (ARB) needs to make a fast,
+  informed decision — problem statement, options considered, diagrams, risk assessment, and open questions. Use
+  before presenting a significant design to a review board, steering committee, or cross-team architecture forum.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Architecture Review Board Prep
 

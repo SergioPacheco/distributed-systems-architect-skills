@@ -1,0 +1,18 @@
+{
+  "skill": "event-driven-architecture-design",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "grouped-agent",
+    "counterexample.md": "grouped-agent"
+  },
+  "native_artifact": null,
+  "skill_snapshot_sha256": "e46e59b647629e1f1e4826d812d15a6670d5dd6171c28ae197eb0e7708604c0a",
+  "installed_tree_sha256": "2d7630fa00927b61749e348c76e00f688b92a493ce6b714db155dbd4679f9b72"
+}

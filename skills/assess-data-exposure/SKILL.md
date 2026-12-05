@@ -1,7 +1,12 @@
 ---
 name: assess-data-exposure
-description: Trace sensitive data through services, models, logs and backups, and propose minimization, access and retention controls. Use when preparing or reviewing data exposure and retention assessment.
+description: Trace sensitive data through services, models, logs and backups, and propose minimization, access and
+  retention controls. Use when preparing or reviewing data exposure and retention assessment.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Data Exposure and Retention Assessment
 
@@ -30,7 +35,8 @@ Read [the domain reference](references/design-checklist.md) for failure cases, d
 
 ```bash
 # Run from this skill folder; outputs must not already exist.
-python3 scripts/artifact.py init --title "Data Exposure and Retention Assessment" --output ./artifacts/draft.json
+python3 scripts/artifact.py describe
+python3 scripts/artifact.py init --title "Data Exposure and Retention Assessment" --output ./artifacts/draft.json --seed-rows
 python3 scripts/artifact.py validate --input ./artifacts/draft.json --report ./artifacts/check.json
 python3 scripts/artifact.py render --input ./artifacts/draft.json --output ./artifacts/draft.md
 # After adding substantive rows and references:

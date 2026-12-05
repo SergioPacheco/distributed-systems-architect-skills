@@ -1,7 +1,13 @@
 ---
 name: serverless-architecture-fit-assessment
-description: "Assesses whether FaaS/serverless actually fits a given workload's traffic shape, latency needs, and cost curve, rather than adopting it by default trend. Use when choosing a compute model for a new workload, or reassessing an existing serverless workload whose cost or latency has become a concern."
+description: Assesses whether FaaS/serverless actually fits a given workload's traffic shape, latency needs, and
+  cost curve, rather than adopting it by default trend. Use when choosing a compute model for a new workload, or
+  reassessing an existing serverless workload whose cost or latency has become a concern.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Serverless Architecture Fit Assessment
 

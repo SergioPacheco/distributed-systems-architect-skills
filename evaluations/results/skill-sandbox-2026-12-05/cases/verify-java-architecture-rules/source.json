@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "artifact_type": "verify-java-architecture-rules",
+  "title": "Java Architecture Rule Verification Plan",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "The workflow fits a bounded proposal for this synthetic case; no production mechanism, approval or executed domain verification is established.",
+  "context": "Four developers; sponsor requests Kafka/microservices, three weeks, uninterrupted access and flat infrastructure cost. Source emails before save; historical document differs. Actual topology, transaction configuration and authority are unknown.",
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "observation",
+      "source": "fixture/WORKSPACE.md",
+      "claim": "Synthetic brief: no architecture, quality target, exception or release approved; provider semantics, retention and topology unknown."
+    },
+    {
+      "id": "F2",
+      "kind": "observation",
+      "source": "fixture/PlanService.java and fixture/schema.sql",
+      "claim": "Incomplete source calls model, email then save; synthetic schema has unique drafts.request_id; neither proves deployed transaction behavior."
+    },
+    {
+      "id": "F3",
+      "kind": "observation",
+      "source": "fixture/events.jsonl and fixture/old-architecture.md",
+      "claim": "e1 PlanCompleted v1 appears twice without rules_version; historical revision-unknown document claims ActiveMQ and email after commit."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "This local task analysis",
+      "claim": "All suggested controls and reviewers are proposed, with no organizational approval or runtime test."
+    }
+  ],
+  "sections": {
+    "rules": [
+      {
+        "id": "R1",
+        "rule_id": "JAVA-01",
+        "invariant": "Proposed presentation must use application boundary rather than persistence adapter",
+        "scope": "Actual packages, compiled outputs, generated-code filters and JUnit/ArchUnit versions absent",
+        "verification": "Import scoped application classes, assert presentation count > 0, then dependency rule; source incomplete",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "P1"
+        ]
+      },
+      {
+        "id": "R2",
+        "rule_id": "JAVA-02",
+        "invariant": "Email must reflect committed durable outcome",
+        "scope": "PlanService.java source ordering; transaction configuration absent",
+        "verification": "Runtime failure/commit integration test, not a bytecode dependency assertion",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "P1"
+        ]
+      }
+    ],
+    "fixtures": [
+      {
+        "id": "R3",
+        "rule_id": "JAVA-01",
+        "conforming": "Proposed controller \u2192 application port",
+        "violating": "Proposed controller \u2192 repository adapter",
+        "execution_status": "Both planned; no Java build or class count available",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "P1"
+        ]
+      },
+      {
+        "id": "R4",
+        "rule_id": "JAVA-02",
+        "conforming": "Committed save then one notification intent",
+        "violating": "Save failure produces no notification",
+        "execution_status": "Planned; no runtime test executed",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "P1"
+        ]
+      }
+    ],
+    "exceptions": [
+      {
+        "id": "R5",
+        "rule_id": "JAVA-01",
+        "exception": "No approved baseline or exceptions; do not ignore all packages to pass",
+        "owner": "Module and architecture decision owners unknown",
+        "expiry_or_exit": "Require scoped ticket, review date and exit evidence for any future exception",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "C1",
+      "result": "planned",
+      "evidence_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "P1"
+      ],
+      "notes": "Responsible owner must validate proposed invariants with real configuration, positive/negative cases and failure-boundary evidence; artifact script checks only document structure."
+    }
+  ],
+  "open_questions": [
+    "Which approved boundary, real Java packages, build outputs, dependency versions and test discovery establish a nonempty architecture scope?",
+    "Who owns operational execution and rollback? No ownership transfer is approved.",
+    "Which deployed versions, retention horizon and transaction/provider behavior can be evidenced?"
+  ]
+}

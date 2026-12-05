@@ -1,7 +1,13 @@
 ---
 name: vendor-lock-in-risk-assessment
-description: "Quantifies switching costs and defines an exit strategy before committing to a vendor, cloud-specific service, or proprietary technology, so lock-in is a knowingly accepted trade-off rather than a surprise discovered at renewal time. Use before adopting a vendor-specific service, and periodically for existing critical dependencies."
+description: Quantifies switching costs and defines an exit strategy before committing to a vendor, cloud-specific
+  service, or proprietary technology, so lock-in is a knowingly accepted trade-off rather than a surprise discovered
+  at renewal time. Use before adopting a vendor-specific service, and periodically for existing critical dependencies.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Vendor Lock-In Risk Assessment
 

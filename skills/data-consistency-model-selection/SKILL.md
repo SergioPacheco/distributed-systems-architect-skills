@@ -1,7 +1,14 @@
 ---
 name: data-consistency-model-selection
-description: "Chooses the right consistency model (strong, eventual, causal, read-your-writes) per use case instead of defaulting to one model everywhere, weighing correctness needs against latency and availability. Use when designing distributed data access, caching, or replication where the CAP/PACELC trade-off actually matters to the business outcome."
+description: Chooses the right consistency model (strong, eventual, causal, read-your-writes) per use case instead
+  of defaulting to one model everywhere, weighing correctness needs against latency and availability. Use when designing
+  distributed data access, caching, or replication where the CAP/PACELC trade-off actually matters to the business
+  outcome.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Data Consistency Model Selection
 

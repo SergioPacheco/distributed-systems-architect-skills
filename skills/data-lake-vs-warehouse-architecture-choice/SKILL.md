@@ -1,7 +1,14 @@
 ---
 name: data-lake-vs-warehouse-architecture-choice
-description: "Decides between (or how to combine) a data lake and a data warehouse based on data shape, query patterns, schema stability, and consumer needs, instead of defaulting to whichever pattern is currently trendy. Use when designing analytical/reporting infrastructure or when an existing lake or warehouse is being misused for the other's job."
+description: Decides between (or how to combine) a data lake and a data warehouse based on data shape, query patterns,
+  schema stability, and consumer needs, instead of defaulting to whichever pattern is currently trendy. Use when
+  designing analytical/reporting infrastructure or when an existing lake or warehouse is being misused for the other's
+  job.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Data Lake vs. Warehouse Architecture Choice
 

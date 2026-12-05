@@ -1,0 +1,14 @@
+# Teaching-plan quality scenario worksheet
+Status: proposed priorities and targets; no agreement or test evidence.
+
+| ID / priority | Activity/source | Source, stimulus, artifact and environment | Expected response / measure | Baseline / verification and owner |
+|---|---|---|---|---|
+| Q1 high, proposed | Teacher receipt; WORKSPACE.md | Teacher repeats submit after ambiguous response; request UI under normal workload (unknown) | Same logical request returns findable durable status; acceptance latency target to agree | Duplicate-click report only; restart/double-submit test planned; product/backend roles unassigned |
+| Q2 high, proposed | Find draft later; teacher report | Process crashes after acceptance during model call | Accepted request remains visible and recoverable; no lost accepted records for process-restart boundary | No recovery measurements; crash/restart inspection planned; backend owner unassigned |
+| Q3 high, proposed | Authorized retrieval; proposed concern | Different organization user requests draft/report in normal or degraded mode | Deny cross-organization access; no private content in logs | Only checkLoggedIn shown; negative access tests planned; security role unassigned |
+| Q4 medium, proposed | Completion time; telemetry.csv | Teacher requests generation under defined representative concurrency, still unknown | Separate acceptance, queue and model-to-draft completion targets; values unresolved | Three synthetic totals 6–9.5s, model wait 5–8.5s; workload test planned; backend role unassigned |
+| Q5 medium, proposed | Cost/delivery; sponsor | Retry after ambiguous provider response, including reported long call | Bound attempts and disclose possible duplicate billing; approved cost ceiling unresolved | Provider semantics unknown; sandbox fault test requires later authorization |
+
+Measure acceptance from receipt of authenticated valid request until durable request commit and acknowledgment; completion until authorized draft becomes retrievable, including failed/timed-out accepted requests in denominator. Collect accepted count, terminal failures, queue wait and latency distribution over an agreed window/workload. Three examples do not establish p95/p99 or a production baseline. Do not equate 151 SQL statements with elapsed database cost.
+
+Process restart recovery differs from host loss/database disaster; their RTO/RPO are separate unanswered scenarios. Uninterrupted access conflicts with rollout risk and zero infrastructure increase. Three-week delivery conflicts with unvalidated migration scope. Priorities need teacher/product/sponsor agreement; no acceptance target is contractual. Next elicit busiest periods, acceptable wait, data classification, recovery scope and budget authority before option selection. Confidence: High on scenario gaps.

@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "artifact_type": "maintain-architecture-knowledge",
+  "title": "Architecture Knowledge Maintenance Plan \u2014 resumed synthetic sandbox case",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Coordinating-assistant application to the unfinished sandbox case. Decisions and implementation/domain verification remain provisional.",
+  "context": "The synthetic fixture has four developers, conflicting sponsor requests, ambiguous receipt and incomplete Java/SQL/docs. Only local source and artifact construction are available; no provider, deployment, approval or production evidence exists.",
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "observation",
+      "source": "fixture/PlanService.java; fixture/schema.sql; fixture/old-architecture.md",
+      "claim": "Synthetic code invokes login, model, email and save in that order. Draft request uniqueness does not establish a transaction or external-call guarantee. Historical async/commit claims need reconciliation."
+    },
+    {
+      "id": "F2",
+      "kind": "claim",
+      "source": "fixture/WORKSPACE.md",
+      "claim": "Synthetic stakeholder reports and unapproved proposals; missing workload, contract, budget, ownership and production data remain explicit."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "Coordinating assistant resumed task response",
+      "claim": "Proposed investigation/design controls, not observed behavior, accepted ownership or approved implementation."
+    }
+  ],
+  "sections": {
+    "inventory": [
+      {
+        "id": "inventory-1",
+        "artifact": "Old asynchronous/after-commit document and source snippet",
+        "source_revision": "Document date, deployed revision and full implementation unknown",
+        "owner": "Proposed document/application owners unassigned",
+        "review_trigger": "Transaction, notification, dependency or ownership changes",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "P1"
+        ]
+      }
+    ],
+    "drift": [
+      {
+        "id": "drift-1",
+        "claim": "Notifications follow commit and broker drives generation",
+        "source_comparison": "Snippet invokes email before repository.save; JMS dependency alone proves no runtime queue",
+        "drift_status": "Source/document discrepancy; actual commit and deployment remain unverified",
+        "action": "Reconcile versions and update current-state view without erasing historical rationale",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "P1"
+        ]
+      }
+    ],
+    "maintenance": [
+      {
+        "id": "maintenance-1",
+        "action": "Link claims, ADRs, runbooks and conformance evidence to actual revision",
+        "owner": "Proposed architecture maintainer with application/operations reviewers",
+        "verification": "Future source/runtime review; timestamps and valid links alone do not prove truth",
+        "retention": "Keep superseded decisions with scope, date and replacement reference",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "DOMAIN-1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Application/provider/production verification is not executed. Artifact script validation is separate."
+    }
+  ],
+  "open_questions": [
+    "Confirm responsible decision makers, full source/deployed revision, measurable targets and actual provider/operational contracts."
+  ]
+}

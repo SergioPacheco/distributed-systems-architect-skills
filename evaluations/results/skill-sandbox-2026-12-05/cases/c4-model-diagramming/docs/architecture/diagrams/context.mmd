@@ -1,0 +1,8 @@
+C4Context
+  Person(teacher, "Teacher", "Requests and reviews a teaching draft")
+  System(app, "Educational application", "Synthetic scope; deployed revision unknown")
+  System_Ext(model, "Model integration", "External behavior and protocol unverified")
+  System_Ext(email, "Notification integration", "Delivery implementation unavailable")
+  Rel(teacher, app, "Requests and retrieves drafts; actual transport unverified")
+  Rel(app, model, "generate(prompt) invocation in supplied Java")
+  Rel(app, email, "emailTeacher invocation before save call")

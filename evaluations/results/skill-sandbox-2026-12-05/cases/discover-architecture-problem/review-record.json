@@ -1,0 +1,18 @@
+{
+  "skill": "discover-architecture-problem",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "coordinating-assistant-resume",
+    "counterexample.md": "coordinating-assistant-resume"
+  },
+  "native_artifact": null,
+  "skill_snapshot_sha256": "1e77eca3523a71a68d532d8e88511f3932c2132512e761c22519883b88db004f",
+  "installed_tree_sha256": "6843bd8ed2bad118e2b39875882c433a3e0d4c18d4f18f689b35ee8da3812053"
+}

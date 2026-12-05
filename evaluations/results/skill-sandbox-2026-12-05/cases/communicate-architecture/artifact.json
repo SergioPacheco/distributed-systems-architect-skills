@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "artifact_type": "communicate-architecture",
+  "title": "Architecture Communication Package \u2014 synthetic draft generation",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Proposed architecture communication package. Fits the identified concern; no service extraction, approval or production verification established.",
+  "context": "Synthetic four-developer Java application. Teachers report ambiguous receipt; implementation, runtime configuration and transaction behavior are incomplete. Sponsor constraints are proposals, not accepted targets.",
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "claim",
+      "source": "fixture/WORKSPACE.md",
+      "claim": "Synthetic stakeholder reports and constraints; missing approvals, provider terms and production measurements."
+    },
+    {
+      "id": "E2",
+      "kind": "observation",
+      "source": "fixture/PlanService.java",
+      "claim": "Incomplete source calls model, email, then repository.save; transaction configuration absent."
+    },
+    {
+      "id": "E3",
+      "kind": "observation",
+      "source": "fixture/events.jsonl; fixture/schema.sql; fixture/telemetry.csv",
+      "claim": "Duplicate e1 v1 event lacks rules_version; draft request_id unique in synthetic schema; three samples each have 151 SQL statements."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "This artifact",
+      "claim": "Rows describe proposed mechanisms, roles and tests; none is approval or executed domain verification."
+    }
+  ],
+  "sections": {
+    "audiences": [
+      {
+        "id": "audiences-1",
+        "audience": "Sponsor / business",
+        "question": "Can three weeks, uninterrupted access and flat infra cost all be met?",
+        "key_message": "Proposal: prioritize durable receipt/findable drafts; feasibility and dates unapproved",
+        "detail_level": "Brief problem, options and decision requests",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      },
+      {
+        "id": "audiences-2",
+        "audience": "Engineering",
+        "question": "Why not Kafka now?",
+        "key_message": "Source ordering and duplicate events need correctness work; JMS dependency proves no topology",
+        "detail_level": "Technical appendix: local state, outbox, fencing, event compatibility",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      },
+      {
+        "id": "audiences-3",
+        "audience": "Operations",
+        "question": "Who recovers accepted work?",
+        "key_message": "Owner, retry limits, provider unknown outcomes and backlog policy need agreement",
+        "detail_level": "Runbook outline and measurable failure cases",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      }
+    ],
+    "briefing": [
+      {
+        "id": "briefing-1",
+        "problem": "Teacher receipt ambiguity and double clicks",
+        "proposal": "Persist idempotent request then expose status; generation behind durable job protocol",
+        "tradeoff": "Faster receipt adds recovery state; no guarantee of lower provider latency",
+        "request": "Request agreement on receipt meaning, quality targets, scope and accountable roles; not sent",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      },
+      {
+        "id": "briefing-2",
+        "problem": "Email occurs before repository.save in source",
+        "proposal": "Commit draft and notification intent before dispatch",
+        "tradeoff": "Outbox reduces local publish gap but external email/model may duplicate",
+        "request": "Request implementation/configuration evidence to resolve old-document contradiction; not sent",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      }
+    ],
+    "feedback": [
+      {
+        "id": "feedback-1",
+        "source": "fixture/WORKSPACE.md teacher statement",
+        "feedback": "One teacher can review later if drafts remain findable",
+        "response": "Use as a limited asynchronous-UX input, not all-user consent",
+        "status": "Claim recorded; no new feedback or approval",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      },
+      {
+        "id": "feedback-2",
+        "source": "fixture/WORKSPACE.md sponsor proposal",
+        "feedback": "Kafka, microservices, three-week delivery, unchanged cost",
+        "response": "Keep alternatives open pending workload/cost/support evidence",
+        "status": "Proposed; no decision meeting or external message occurred",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "domain-review",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers and test environment unresolved. Review failure cases in the section tables. Artifact validation only checks document structure."
+    }
+  ],
+  "open_questions": [
+    "Who owns acceptance, recovery, escalation and release decisions?",
+    "What are accepted receipt/quality/cost/freshness targets and representative workload?",
+    "What runtime transaction, broker, provider idempotency and billing behavior actually applies?"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "artifact_type": "guide-architecture-implementation",
+  "title": "Architecture Implementation and Conformance Plan \u2014 resumed synthetic sandbox case",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Coordinating-assistant application to the unfinished sandbox case. Decisions and implementation/domain verification remain provisional.",
+  "context": "The synthetic fixture has four developers, conflicting sponsor requests, ambiguous receipt and incomplete Java/SQL/docs. Only local source and artifact construction are available; no provider, deployment, approval or production evidence exists.",
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "observation",
+      "source": "fixture/PlanService.java; fixture/schema.sql; fixture/old-architecture.md",
+      "claim": "Synthetic code invokes login, model, email and save in that order. Draft request uniqueness does not establish a transaction or external-call guarantee. Historical async/commit claims need reconciliation."
+    },
+    {
+      "id": "F2",
+      "kind": "claim",
+      "source": "fixture/WORKSPACE.md",
+      "claim": "Synthetic stakeholder reports and unapproved proposals; missing workload, contract, budget, ownership and production data remain explicit."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "Coordinating assistant resumed task response",
+      "claim": "Proposed investigation/design controls, not observed behavior, accepted ownership or approved implementation."
+    }
+  ],
+  "sections": {
+    "slices": [
+      {
+        "id": "slices-1",
+        "slice": "Establish accepted request lifecycle",
+        "requirement": "Teacher can distinguish receipt and return later",
+        "acceptance": "Define durable acceptance before claiming success; test planned",
+        "owner": "Proposed backend/product owners unassigned",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "P1"
+        ]
+      },
+      {
+        "id": "slices-2",
+        "slice": "Separate generation and notification boundaries",
+        "requirement": "Avoid misleading ready notification before persistent draft",
+        "acceptance": "Inspect actual transaction and choose durable dispatch policy; tests planned",
+        "owner": "Application and integration owners not agreed",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "P1"
+        ]
+      }
+    ],
+    "conformance": [
+      {
+        "id": "conformance-1",
+        "rule": "Presentation delegates to application policy; model cannot approve plans",
+        "implementation_check": "Inspect full packages/build and add meaningful static plus runtime checks",
+        "deviation": "Source snippet alone cannot establish whole-system conformance",
+        "decision_reference": "All ADRs remain proposed; sponsor schedule is not design approval",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "P1"
+        ]
+      }
+    ],
+    "rollout": [
+      {
+        "id": "rollout-1",
+        "stage": "Review then fixture rehearsal then bounded pilot",
+        "entry_criteria": "Obtain policy/contract/owner agreement and actual compatibility/recovery evidence",
+        "rollback": "Disable new submissions while preserving accepted jobs; external calls may already have incurred costs",
+        "outcome_review": "No production window or outcome result exists; agree measurement before pilot",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "DOMAIN-1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Application/provider/production verification is not executed. Artifact script validation is separate."
+    }
+  ],
+  "open_questions": [
+    "Confirm responsible decision makers, full source/deployed revision, measurable targets and actual provider/operational contracts."
+  ]
+}

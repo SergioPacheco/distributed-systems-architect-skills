@@ -1,0 +1,18 @@
+{
+  "skill": "production-engineering",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "grouped-agent",
+    "counterexample.md": "grouped-agent"
+  },
+  "native_artifact": null,
+  "skill_snapshot_sha256": "cda52fc4c64237967b3c775b319c9a71d1dbdf5a0744cf2a01f50c954983e92a",
+  "installed_tree_sha256": "488afe8aa9546e8c104e94e8b2b0302a5508aa040809e4c805da7923a6a8a0dc"
+}

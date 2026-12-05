@@ -1,7 +1,15 @@
 ---
 name: async-messaging-architecture
-description: "Designs producer/consumer messaging systems (Kafka, RabbitMQ, SQS) with an explicit delivery guarantee, ordering scope, and backpressure mechanism, rather than defaulting to 'exactly-once' or 'FIFO' without checking whether the broker and consumer logic actually provide it. Use when introducing a queue or stream between services, when consumers are falling behind or duplicating work, or when a design review can't answer 'what happens if this message is delivered twice, out of order, or the consumer is slower than the producer.'"
+description: Designs producer/consumer messaging systems (Kafka, RabbitMQ, SQS) with an explicit delivery guarantee,
+  ordering scope, and backpressure mechanism, rather than defaulting to 'exactly-once' or 'FIFO' without checking
+  whether the broker and consumer logic actually provide it. Use when introducing a queue or stream between services,
+  when consumers are falling behind or duplicating work, or when a design review can't answer 'what happens if this
+  message is delivered twice, out of order, or the consumer is slower than the producer.'
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Async Messaging Architecture
 

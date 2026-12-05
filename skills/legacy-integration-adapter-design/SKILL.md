@@ -1,7 +1,13 @@
 ---
 name: legacy-integration-adapter-design
-description: "Designs anti-corruption adapters that translate between a new system's clean domain model and a legacy system's constraints, protocols, and data quirks — so legacy debt doesn't leak into new code. Use when a new service or system must integrate with a legacy system it doesn't control and shouldn't be shaped by."
+description: Designs anti-corruption adapters that translate between a new system's clean domain model and a legacy
+  system's constraints, protocols, and data quirks — so legacy debt doesn't leak into new code. Use when a new service
+  or system must integrate with a legacy system it doesn't control and shouldn't be shaped by.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Legacy Integration Adapter Design
 

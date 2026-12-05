@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "artifact_type": "assess-event-ordering-and-replay",
+  "title": "Event Ordering and Replay Plan",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "The workflow fits a bounded proposal for this synthetic case; no production mechanism, approval or executed domain verification is established.",
+  "context": "Four developers; sponsor requests Kafka/microservices, three weeks, uninterrupted access and flat infrastructure cost. Source emails before save; historical document differs. Actual topology, transaction configuration and authority are unknown.",
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "observation",
+      "source": "fixture/WORKSPACE.md",
+      "claim": "Synthetic brief: no architecture, quality target, exception or release approved; provider semantics, retention and topology unknown."
+    },
+    {
+      "id": "F2",
+      "kind": "observation",
+      "source": "fixture/PlanService.java and fixture/schema.sql",
+      "claim": "Incomplete source calls model, email then save; synthetic schema has unique drafts.request_id; neither proves deployed transaction behavior."
+    },
+    {
+      "id": "F3",
+      "kind": "observation",
+      "source": "fixture/events.jsonl and fixture/old-architecture.md",
+      "claim": "e1 PlanCompleted v1 appears twice without rules_version; historical revision-unknown document claims ActiveMQ and email after commit."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "This local task analysis",
+      "claim": "All suggested controls and reviewers are proposed, with no organizational approval or runtime test."
+    }
+  ],
+  "sections": {
+    "ordering": [
+      {
+        "id": "R1",
+        "stream": "PlanCompleted v1",
+        "key": "Proposed tenant/request_id; tenant absent in historic sample",
+        "guarantee": "No deployed broker/version guarantee known; require per-request sequence, not global order",
+        "gap_policy": "Duplicate e1 dedup by consumer/event_id; missing sequence quarantined, late transitions checked against current version",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "P1"
+        ]
+      }
+    ],
+    "replay": [
+      {
+        "id": "R2",
+        "consumer": "Email consumer",
+        "replay_action": "Rebuild projection in shadow storage only",
+        "side_effect_control": "Suppress email, billing and model calls; separate outbox not proof of exactly-once provider effect",
+        "checkpoint": "Persist projection transaction with event identity and checkpoint; offsets and retention unknown",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "P1"
+        ]
+      }
+    ],
+    "reconciliation": [
+      {
+        "id": "R3",
+        "reference": "Durable request/draft ledger, not email counts",
+        "comparison": "Compare per-request terminal state, unique events and missing drafts; v1 rules_version remains unknown",
+        "stop_condition": "Stop on external dispatch, unexplained mismatch, schema error or resource threshold breach",
+        "execution_status": "Planned out-of-order, duplicate, historical and interrupted-replay rehearsal; not executed",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "C1",
+      "result": "planned",
+      "evidence_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "P1"
+      ],
+      "notes": "Responsible owner must validate proposed invariants with real configuration, positive/negative cases and failure-boundary evidence; artifact script checks only document structure."
+    }
+  ],
+  "open_questions": [
+    "Which stream and business key need order, what history exists, and which irreversible effects must be suppressed during replay?",
+    "Who owns operational execution and rollback? No ownership transfer is approved.",
+    "Which deployed versions, retention horizon and transaction/provider behavior can be evidenced?"
+  ]
+}

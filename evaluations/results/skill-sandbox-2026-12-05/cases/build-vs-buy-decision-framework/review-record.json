@@ -1,0 +1,18 @@
+{
+  "skill": "build-vs-buy-decision-framework",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "coordinating-assistant-resume",
+    "counterexample.md": "coordinating-assistant-resume"
+  },
+  "native_artifact": null,
+  "skill_snapshot_sha256": "44211d6ff5dbb820b6639c581127c2d845e3af3bf9ed7fc86ea084b21832ba0e",
+  "installed_tree_sha256": "0bb4b45d89e9de7e5ca86102a3895a4b5347a475f4f3ec54865a7cb934284e78"
+}

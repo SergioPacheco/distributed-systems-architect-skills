@@ -3,6 +3,10 @@ name: test-driven-development
 description: Use when implementing any feature or bugfix, before writing implementation code
 ---
 
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
+
 # Test-Driven Development (TDD)
 
 ## Overview
@@ -34,15 +38,7 @@ Thinking "skip TDD just this once"? Stop. That's rationalization.
 NO PRODUCTION CODE WITHOUT A FAILING TEST FIRST
 ```
 
-Write code before the test? Delete it. Start over.
-
-**No exceptions:**
-- Don't keep it as "reference"
-- Don't "adapt" it while writing tests
-- Don't look at it
-- Delete means delete
-
-Implement fresh from tests. Period.
+For new behavior in the authorized change, establish a meaningful failing test before implementing the behavior. For an existing-code bug, add or use a regression that fails for the actual defect before the minimal fix. Preserve pre-existing implementation and user changes; do not delete working code merely to recreate a test-first history. Discard only explicitly disposable scratch experiments when appropriate.
 
 ## Red-Green-Refactor
 
@@ -251,7 +247,7 @@ When writing or changing any test, read [writing-good-tests.md](writing-good-tes
 - "TDD is dogmatic, I'm being pragmatic"
 - "This is different because..."
 
-**All of these mean: Delete code. Start over with TDD.**
+**If the red/green evidence is missing, establish a meaningful regression within the authorized scope and preserve existing user work. Report the actual development sequence honestly.**
 
 ## Example: Bug Fix
 

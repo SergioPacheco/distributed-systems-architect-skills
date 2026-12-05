@@ -1,6 +1,6 @@
 # Third-party notices
 
-Imported skill folders are unmodified. Copyright and license notices are preserved below and in licenses/.
+Source-based skill folders have intentional usability adaptations. Pinned original entry points and the changed diagnosis script are preserved in vendor/upstream-snapshots, with source/current hashes and reasons in catalog/adaptations.json. Copyright and license notices are retained below, in licenses/, and in each portable source-based folder.
 
 ## anilamar/software-architecture-skills
 

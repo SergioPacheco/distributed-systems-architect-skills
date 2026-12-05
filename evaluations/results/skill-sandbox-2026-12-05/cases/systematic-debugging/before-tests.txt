@@ -1,0 +1,22 @@
+test_different_ids_charge_independently (test_job_store.ChargeTests.test_different_ids_charge_independently) ... ok
+test_repeated_id_is_one_charge (test_job_store.ChargeTests.test_repeated_id_is_one_charge) ... FAIL
+
+======================================================================
+FAIL: test_repeated_id_is_one_charge (test_job_store.ChargeTests.test_repeated_id_is_one_charge)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/workspace/scratch/9432a02f5ee6/skills-lab-87/systematic-debugging/fixture/python/test_job_store.py", line 8, in test_repeated_id_is_one_charge
+    self.assertEqual(charged,["r1"])
+AssertionError: Lists differ: ['r1', 'r1'] != ['r1']
+
+First list contains 1 additional elements.
+First extra element 1:
+'r1'
+
+- ['r1', 'r1']
++ ['r1']
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+FAILED (failures=1)

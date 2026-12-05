@@ -1,7 +1,14 @@
 ---
 name: architecture-fitness-function-design
-description: "Encodes architectural rules — layering, coupling limits, latency budgets, dependency direction — as automated tests that run in CI, so architecture erosion is caught the moment it happens instead of discovered months later in a review. Use when a team has documented architectural rules that keep getting silently violated, or when preparing to protect a migration's target shape."
+description: Encodes architectural rules — layering, coupling limits, latency budgets, dependency direction — as
+  automated tests that run in CI, so architecture erosion is caught the moment it happens instead of discovered
+  months later in a review. Use when a team has documented architectural rules that keep getting silently violated,
+  or when preparing to protect a migration's target shape.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Architecture Fitness Function Design
 

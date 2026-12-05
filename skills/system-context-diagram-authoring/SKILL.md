@@ -1,7 +1,13 @@
 ---
 name: system-context-diagram-authoring
-description: "Draws a system context diagram — the system as one box, its external actors, and the systems it integrates with — to align stakeholders on scope before deeper design begins. Use at the start of a new project, feature, or architecture review, whenever what's in scope and what's external isn't yet shared and agreed."
+description: Draws a system context diagram — the system as one box, its external actors, and the systems it integrates
+  with — to align stakeholders on scope before deeper design begins. Use at the start of a new project, feature,
+  or architecture review, whenever what's in scope and what's external isn't yet shared and agreed.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # System Context Diagram Authoring
 

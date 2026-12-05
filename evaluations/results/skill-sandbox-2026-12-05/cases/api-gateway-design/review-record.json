@@ -1,0 +1,18 @@
+{
+  "skill": "api-gateway-design",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "grouped-agent",
+    "counterexample.md": "grouped-agent"
+  },
+  "native_artifact": null,
+  "skill_snapshot_sha256": "f61f574f38cca93837bbfe38a8a2f9abe5ac869f4298dcf39ed36e4f3825cf76",
+  "installed_tree_sha256": "4682364338b8bae4f78760430d0354a138f393d1499ce99ef07c13fdc36df1eb"
+}

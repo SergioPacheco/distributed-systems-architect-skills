@@ -33,3 +33,7 @@ Review upstream changes manually at pinned commits. Preserve the relevant licens
 ## Validation performed
 
 Imported files are compared byte-for-byte with the selected source checkout using SHA-256. Skill metadata presence and relative Markdown resource links are checked. These checks do not prove behavioral correctness or compatibility with a particular agent. No bundled executable is run as part of curation.
+
+## Practical navigation and task setup
+
+Use [the sandbox/usability guide](SANDBOX-AND-USABILITY.md) for search, per-skill task preparation, seeded artifacts and selective Kiro copying. Source-based entry points now have explicit adaptation records and portable usage contracts.

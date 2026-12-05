@@ -1,7 +1,14 @@
 ---
 name: hexagonal-architecture-design
-description: "Isolates business logic behind ports (interfaces) and adapters (implementations) so the domain stays independent of frameworks, databases, and UI technology. Use when you need the core logic testable without a database or when you expect to swap a driving/driven technology (e.g., REST to gRPC, Postgres to DynamoDB) without touching business rules."
+description: Isolates business logic behind ports (interfaces) and adapters (implementations) so the domain stays
+  independent of frameworks, databases, and UI technology. Use when you need the core logic testable without a database
+  or when you expect to swap a driving/driven technology (e.g., REST to gRPC, Postgres to DynamoDB) without touching
+  business rules.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Hexagonal Architecture Design (Ports & Adapters)
 

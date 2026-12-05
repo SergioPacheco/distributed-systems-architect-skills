@@ -1,0 +1,86 @@
+{
+  "schema_version": 1,
+  "artifact_type": "learn-from-production-incidents",
+  "title": "Incident Learning and Architecture Actions \u2014 resumed synthetic sandbox case",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Coordinating-assistant application to the unfinished sandbox case. Decisions and implementation/domain verification remain provisional.",
+  "context": "The synthetic fixture has four developers, conflicting sponsor requests, ambiguous receipt and incomplete Java/SQL/docs. Only local source and artifact construction are available; no provider, deployment, approval or production evidence exists.",
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "observation",
+      "source": "fixture/PlanService.java; fixture/schema.sql; fixture/old-architecture.md",
+      "claim": "Synthetic code invokes login, model, email and save in that order. Draft request uniqueness does not establish a transaction or external-call guarantee. Historical async/commit claims need reconciliation."
+    },
+    {
+      "id": "F2",
+      "kind": "claim",
+      "source": "fixture/WORKSPACE.md",
+      "claim": "Synthetic stakeholder reports and unapproved proposals; missing workload, contract, budget, ownership and production data remain explicit."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "Coordinating assistant resumed task response",
+      "claim": "Proposed investigation/design controls, not observed behavior, accepted ownership or approved implementation."
+    }
+  ],
+  "sections": {
+    "timeline": [
+      {
+        "id": "timeline-1",
+        "time": "Scenario order only, no measured timestamp",
+        "event": "Worker may stop after provider accepts a call",
+        "evidence_status": "Hypothetical scenario, not an actual incident",
+        "user_impact": "Potential pending work or duplicate charge, not observed production impact",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "P1"
+        ]
+      }
+    ],
+    "factors": [
+      {
+        "id": "factors-1",
+        "factor": "Ambiguous external-call outcome and misleading notification order",
+        "mechanism": "Local failure does not prove provider rejection; email invocation precedes save in snippet",
+        "uncertainty": "Provider semantics and deployed transaction behavior absent",
+        "defense": "Propose durable attempt identity, reconciliation and notification consistency checks",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "P1"
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "actions-1",
+        "action": "Prepare lost-response and stale-worker tabletop",
+        "owner": "Proposed reliability/integration owner unassigned",
+        "verification": "Plan evidence-based retry/hold/escalate branches with cost limits",
+        "status": "Not rehearsed; no completed prevention work or blameless postmortem claimed",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "DOMAIN-1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Application/provider/production verification is not executed. Artifact script validation is separate."
+    }
+  ],
+  "open_questions": [
+    "Confirm responsible decision makers, full source/deployed revision, measurable targets and actual provider/operational contracts."
+  ]
+}

@@ -1,7 +1,13 @@
 ---
 name: monolith-to-microservices-migration-plan
-description: "Sequences an incremental, low-risk migration from a monolith to services, with concrete milestones, rollback points, and a strangler-based cutover order. Use when leadership has approved decomposing a monolith and the team needs an executable roadmap, not just a target architecture diagram."
+description: Sequences an incremental, low-risk migration from a monolith to services, with concrete milestones,
+  rollback points, and a strangler-based cutover order. Use when leadership has approved decomposing a monolith
+  and the team needs an executable roadmap, not just a target architecture diagram.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Monolith-to-Microservices Migration Plan
 

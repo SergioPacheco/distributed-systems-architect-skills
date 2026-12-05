@@ -1,0 +1,18 @@
+{
+  "skill": "database-per-service-design",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "coordinating-assistant-resume",
+    "counterexample.md": "coordinating-assistant-resume"
+  },
+  "native_artifact": null,
+  "skill_snapshot_sha256": "2003644c32ee5895209b96d07673dad96633e285b768a141f6edcbafd00a3252",
+  "installed_tree_sha256": "f338f983b12d9e43d6c35bce5b489063decc3300bf0745cc94189dcd3cbbb3a8"
+}

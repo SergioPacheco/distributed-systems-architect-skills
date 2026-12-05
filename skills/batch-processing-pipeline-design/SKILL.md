@@ -1,7 +1,14 @@
 ---
 name: batch-processing-pipeline-design
-description: "Architects batch data/job pipelines with checkpointing, idempotent reprocessing, and failure isolation so a partial failure doesn't corrupt output or force a full rerun from scratch. Use when designing nightly ETL jobs, bulk reporting, large-scale data migrations, or any workload processed in scheduled chunks rather than in real time."
+description: Architects batch data/job pipelines with checkpointing, idempotent reprocessing, and failure isolation
+  so a partial failure doesn't corrupt output or force a full rerun from scratch. Use when designing nightly ETL
+  jobs, bulk reporting, large-scale data migrations, or any workload processed in scheduled chunks rather than in
+  real time.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Batch Processing Pipeline Design
 

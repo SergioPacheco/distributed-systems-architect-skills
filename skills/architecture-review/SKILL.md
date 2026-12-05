@@ -1,20 +1,29 @@
 ---
 name: architecture-review
-description: Mandatory PRE-MERGE architecture review. Use before approving or merging any code — run the review dimensions and merge scorecard to challenge design, catch coupling/security/scalability/cost issues, and verify production readiness.
-when_to_use: |
-  - about to approve or merge code
-  - challenging a design before implementation
-  - running the merge scorecard / architecture review dimensions
+description: Review architecture-significant changes for trade-offs, risks, conformance and operational readiness.
+  Use for architecture decisions and changes to boundaries, contracts, data, security or deployment; scale effort
+  to risk.
 license: MIT
 metadata:
-  version: "0.11"
+  version: '0.11'
   category: system-design
-compatibility: OpenCode, Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Cline
+  upstream_compatibility: OpenCode, Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Cline
+  upstream_when_to_use: '- about to approve or merge code
+
+    - challenging a design before implementation
+
+    - running the merge scorecard / architecture review dimensions
+
+    '
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Architecture Review Engine
 
-The mandatory review that runs before, during, and after implementation. Writing code is easy;
+A risk-proportionate review for architecture-significant changes before and during implementation. Writing code is easy;
 removing bad architecture is expensive. Every implementation must survive this review. A Principal
 Engineer asks *"Should this exist?"* — not just *"Can I build it?"*
 
@@ -88,7 +97,7 @@ improving.
 ```
 About to implement / merge
   ↓
-Generate ≥3 options (A/B/C) → choose best, never first idea
+Compare viable alternatives, including no change when relevant; do not impose an arbitrary option count
   ↓
 Run review dimensions (requirements → domain → architecture → data → API → security
   → AI → perf → scale → cost → ops → test → maintain → change → failure → observability
@@ -101,7 +110,7 @@ Any critical category below the bar? → YES → challenge & simplify, then re-r
 ## Anti-patterns
 
 - ❌ Approving your own first idea without alternatives
-- ❌ Skipping the review engine for "simple" changes
+- ❌ Skipping material risks because a change appears simple; a small reversible edit needs only proportionate review
 - ❌ Treating the merge scorecard as a formality
 - ❌ Implementing vague, unmeasured requirements
 - ❌ Adding a dependency without an exit strategy

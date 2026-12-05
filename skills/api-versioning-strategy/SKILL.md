@@ -1,7 +1,14 @@
 ---
 name: api-versioning-strategy
-description: "Chooses a versioning scheme (URI path, custom header, or media-type/content-negotiation) and a deprecation policy for an API, so evolving the contract doesn't break existing consumers on release day. Use when adding a breaking change to a public or partner-facing API, when multiple client versions must be supported simultaneously, or when a team has no documented rule for when a change requires a new version."
+description: Chooses a versioning scheme (URI path, custom header, or media-type/content-negotiation) and a deprecation
+  policy for an API, so evolving the contract doesn't break existing consumers on release day. Use when adding a
+  breaking change to a public or partner-facing API, when multiple client versions must be supported simultaneously,
+  or when a team has no documented rule for when a change requires a new version.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # API Versioning Strategy
 

@@ -1,7 +1,13 @@
 ---
 name: elicit-quality-scenarios
-description: Turn vague quality expectations into prioritized, verifiable scenarios tied to business outcomes. Use when requirements say fast, reliable, secure or scalable, or when stakeholders disagree about availability, latency, recovery, cost or maintainability targets.
+description: Turn vague quality expectations into prioritized, verifiable scenarios tied to business outcomes. Use
+  when requirements say fast, reliable, secure or scalable, or when stakeholders disagree about availability, latency,
+  recovery, cost or maintainability targets.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Elicit Quality Scenarios
 

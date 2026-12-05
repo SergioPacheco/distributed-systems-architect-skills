@@ -1,17 +1,27 @@
 ---
 name: architecture-principles
-description: Core engineering mindset for ANY system design or coding task. Use when about to write or scaffold code, choose a stack, or make an architecture decision — enforces a requirements-first thinking pipeline, golden rules, engineering laws, and mandatory pre-build questions.
-when_to_use: |
-  - User is about to write, scaffold, or generate code
-  - Choosing a stack, library, or architecture
-  - Making any design or technology decision
-  - Questions like "how should I architect / structure this?"
+description: Core engineering mindset for ANY system design or coding task. Use when about to write or scaffold
+  code, choose a stack, or make an architecture decision — enforces a requirements-first thinking pipeline, golden
+  rules, engineering laws, and mandatory pre-build questions.
 license: MIT
 metadata:
-  version: "0.11"
+  version: '0.11'
   category: system-design
-compatibility: OpenCode, Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Cline
+  upstream_compatibility: OpenCode, Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Cline
+  upstream_when_to_use: '- User is about to write, scaffold, or generate code
+
+    - Choosing a stack, library, or architecture
+
+    - Making any design or technology decision
+
+    - Questions like "how should I architect / structure this?"
+
+    '
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Architecture Principles
 

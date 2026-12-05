@@ -1,7 +1,14 @@
 ---
 name: cost-aware-architecture-design
-description: "Evaluates and designs architecture with cloud cost as a first-class constraint alongside latency, availability, and scalability — modeling cost-per-unit-of-work up front instead of discovering the bill after launch. Use when designing a new system, choosing between architectural options with different cost profiles, or responding to an unexplained cost spike."
+description: Evaluates and designs architecture with cloud cost as a first-class constraint alongside latency, availability,
+  and scalability — modeling cost-per-unit-of-work up front instead of discovering the bill after launch. Use when
+  designing a new system, choosing between architectural options with different cost profiles, or responding to
+  an unexplained cost spike.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Cost-Aware Architecture Design
 

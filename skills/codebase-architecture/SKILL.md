@@ -1,16 +1,24 @@
 ---
 name: codebase-architecture
-description: How to organize CODE by business domain, not framework. Use when structuring folders/modules, monorepos, layered dependencies, module independence, code hygiene, detecting architecture smells, and refactoring.
-when_to_use: |
-  - organizing folders / modules, monorepos
-  - layered dependencies, module independence
-  - code hygiene, refactoring, detecting architecture smells
+description: How to organize CODE by business domain, not framework. Use when structuring folders/modules, monorepos,
+  layered dependencies, module independence, code hygiene, detecting architecture smells, and refactoring.
 license: MIT
 metadata:
-  version: "0.11"
+  version: '0.11'
   category: system-design
-compatibility: OpenCode, Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Cline
+  upstream_compatibility: OpenCode, Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Cline
+  upstream_when_to_use: '- organizing folders / modules, monorepos
+
+    - layered dependencies, module independence
+
+    - code hygiene, refactoring, detecting architecture smells
+
+    '
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Codebase Architecture & Project Organization
 

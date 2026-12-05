@@ -24,6 +24,8 @@ def validate(root):
         skills = json.loads((root / 'catalog/skills.json').read_text())['skills']
         upstream = json.loads((root / 'UPSTREAM.json').read_text())
         originals = json.loads((root / 'catalog/originals.json').read_text())
+        adaptations = json.loads((root / 'catalog/adaptations.json').read_text())
+        support = json.loads((root / 'catalog/local-support.json').read_text())
     except (OSError, ValueError, KeyError) as exc:
         return [f'Cannot load registries: {exc}']
     names = [s['name'] for s in skills]
@@ -69,6 +71,9 @@ def validate(root):
         except (OSError, ValueError, KeyError, IndexError, yaml.YAMLError) as exc:
             fail(f'{name}: {exc}')
     sources = {s['repository']: s for s in upstream['sources']}
+    adapted = {item['path']: item for item in adaptations['files']}
+    if len(adapted) != len(adaptations['files']):
+        fail('Duplicate adaptation path')
     tracked = set()
     for item in upstream['files']:
         try:
@@ -79,10 +84,30 @@ def validate(root):
             source = sources[item['source']]
             if item['commit'] != source['commit']:
                 fail(f"Source commit mismatch: {item['path']}")
-            if hashlib.sha256(path.read_bytes()).hexdigest() != item['sha256']:
+            change = adapted.get(item['path'])
+            if change:
+                if change['source_sha256'] != item['sha256'] or change['source_commit'] != item['commit']:
+                    fail(f"Adaptation source mismatch: {item['path']}")
+                if hashlib.sha256(local(change['source_snapshot']).read_bytes()).hexdigest() != item['sha256']:
+                    fail(f"Upstream snapshot hash mismatch: {item['path']}")
+                if hashlib.sha256(path.read_bytes()).hexdigest() != change['sha256']:
+                    fail(f"Imported/adapted content hash mismatch: {item['path']}")
+            elif hashlib.sha256(path.read_bytes()).hexdigest() != item['sha256']:
                 fail(f"Imported content hash mismatch: {item['path']}")
         except (OSError, ValueError, KeyError) as exc:
             fail(f'Provenance: {exc}')
+    if not set(adapted) <= tracked:
+        fail('Adaptation points to an untracked upstream path')
+    for item in support['files']:
+        try:
+            path = local(item['path'])
+            if item['path'] in tracked:
+                fail(f"Overlapping support path: {item['path']}")
+            tracked.add(item['path'])
+            if hashlib.sha256(path.read_bytes()).hexdigest() != item['sha256']:
+                fail(f"Local support hash mismatch: {item['path']}")
+        except (OSError, ValueError, KeyError) as exc:
+            fail(f'Local support: {exc}')
     original_names = set(originals['skills'])
     for item in originals['files']:
         try:
@@ -111,11 +136,13 @@ def validate(root):
         source = sources.get(skill['source'])
         if not source or skill['name'] not in source['skills'] or skill['source_commit'] != source['commit']:
             fail(f"Source registry mismatch: {skill['name']}")
+        if skill['content_status'] == 'adapted-import' and skill['path'] not in adapted:
+            fail(f"Missing adaptation record: {skill['name']}")
     registered_originals = {s['name'] for s in skills if s['content_status'] == 'repository-original'}
     if registered_originals != original_names:
         fail('Original skill registry and provenance differ')
     for skill in skills:
-        if skill['content_status'] not in {'repository-original', 'unmodified-import'}:
+        if skill['content_status'] not in {'repository-original', 'unmodified-import', 'adapted-import'}:
             fail(f"Unsupported content status: {skill['name']}")
         if skill['behavioral_status'] == 'preliminary-evaluated':
             if not skill.get('evaluation_results'):

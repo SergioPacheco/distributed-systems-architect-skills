@@ -1,0 +1,1 @@
+[{"command": "python3 -m unittest discover -s fixture/python -v", "exit_code": 1}, {"command": "python3 -m unittest discover -s fixture/python -v", "exit_code": 0}]

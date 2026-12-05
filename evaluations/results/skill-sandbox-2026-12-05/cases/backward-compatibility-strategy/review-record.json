@@ -1,0 +1,18 @@
+{
+  "skill": "backward-compatibility-strategy",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "grouped-agent",
+    "counterexample.md": "grouped-agent"
+  },
+  "native_artifact": null,
+  "skill_snapshot_sha256": "2e76bc4d891dd70b5e44c6b66edd7b0b97870cdb3ea1aca15f7f99e216c7fb48",
+  "installed_tree_sha256": "fde557e7648cf45526046f0f68b1be67ee260e1ecbe7158824250093e3c67693"
+}

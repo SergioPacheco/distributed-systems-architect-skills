@@ -1,7 +1,13 @@
 ---
 name: architecture-decision-record-authoring
-description: "Guides writing a clear, durable Architecture Decision Record (ADR) that captures context, options considered, and rationale. Use when a team is about to make, or has just made, a consequential technical decision that future engineers will need to understand without re-litigating it."
+description: Guides writing a clear, durable Architecture Decision Record (ADR) that captures context, options considered,
+  and rationale. Use when a team is about to make, or has just made, a consequential technical decision that future
+  engineers will need to understand without re-litigating it.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Architecture Decision Record Authoring
 

@@ -1,0 +1,23 @@
+{
+  "skill": "plan-data-migration-and-reconciliation",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "coordinating-assistant-resume",
+  "edge_authors": {
+    "missing-information.md": "grouped-agent",
+    "counterexample.md": "grouped-agent"
+  },
+  "native_artifact": {
+    "source": "resumed-artifact.json",
+    "strict_structure": "passed",
+    "rows": 4,
+    "domain_checks": "not executed by collector"
+  },
+  "skill_snapshot_sha256": "233c5e3fae79fb26d17bda680ec000bf12957de158c9ee629009298386b02b18",
+  "installed_tree_sha256": "79501f2b16ef95b07ff83f0a2b9db7c6f2605d233fc8e615695b924fa9c40087"
+}

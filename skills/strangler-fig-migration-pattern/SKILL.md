@@ -1,7 +1,13 @@
 ---
 name: strangler-fig-migration-pattern
-description: "Plans an incremental legacy-system replacement where a façade routes traffic between old and new implementations feature by feature, until the legacy system can be safely retired. Use when a legacy system needs replacing but a big-bang rewrite is too risky, too slow, or would freeze feature delivery for too long."
+description: Plans an incremental legacy-system replacement where a façade routes traffic between old and new implementations
+  feature by feature, until the legacy system can be safely retired. Use when a legacy system needs replacing but
+  a big-bang rewrite is too risky, too slow, or would freeze feature delivery for too long.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Strangler Fig Migration Pattern
 

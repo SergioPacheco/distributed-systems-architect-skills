@@ -12,17 +12,16 @@
       "source": "imadnan4/architect-skills",
       "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
-      "extra_frontmatter_fields": [
-        "when_to_use"
-      ],
-      "characters": 5341,
+      "extra_frontmatter_fields": [],
+      "characters": 5779,
       "sections": [
+        "Collection usage contract",
         "Golden rule",
         "AI pipeline & components",
         "Agent loop: Planner \u2192 Executor \u2192 Critic",
@@ -35,7 +34,11 @@
         "Architecture decision tree",
         "Anti-patterns",
         "Architecture prompts"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/ai-system-architecture/review-record.json"
     },
     {
       "name": "align-architecture-stakeholders",
@@ -46,17 +49,18 @@
         "CAP-14"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-only",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 3283,
+      "characters": 3691,
       "sections": [
+        "Collection usage contract",
         "Inputs and boundaries",
         "Procedure",
         "Required output",
@@ -64,8 +68,10 @@
         "Counterexample"
       ],
       "evaluation_results": [
-        "evaluations/results/core-discovery-2026-12-05/README.md"
-      ]
+        "evaluations/results/core-discovery-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/align-architecture-stakeholders/review-record.json"
     },
     {
       "name": "api-domain-architecture",
@@ -78,17 +84,16 @@
       "source": "imadnan4/architect-skills",
       "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
-      "extra_frontmatter_fields": [
-        "when_to_use"
-      ],
-      "characters": 4761,
+      "extra_frontmatter_fields": [],
+      "characters": 5201,
       "sections": [
+        "Collection usage contract",
         "Design order",
         "Domain first",
         "Resources vs commands",
@@ -101,7 +106,11 @@
         "Architecture decision tree",
         "Anti-patterns",
         "Architecture prompts"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/api-domain-architecture/review-record.json"
     },
     {
       "name": "api-gateway-design",
@@ -114,9 +123,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "api-versioning-strategy",
@@ -130,14 +139,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 10286,
+      "characters": 10694,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/api-gateway-design/review-record.json"
     },
     {
       "name": "api-versioning-strategy",
@@ -149,9 +163,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "backward-compatibility-strategy",
@@ -160,14 +174,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 10461,
+      "characters": 10869,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/api-versioning-strategy/review-record.json"
     },
     {
       "name": "architecture-decision-framework",
@@ -180,17 +199,16 @@
       "source": "imadnan4/architect-skills",
       "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
-      "extra_frontmatter_fields": [
-        "when_to_use"
-      ],
-      "characters": 5008,
+      "extra_frontmatter_fields": [],
+      "characters": 5516,
       "sections": [
+        "Collection usage contract",
         "Decision order (never reverse)",
         "Questions before every decision",
         "The five constraints",
@@ -205,7 +223,11 @@
         "Architecture decision tree",
         "Anti-patterns",
         "Architecture prompts"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/architecture-decision-framework/review-record.json"
     },
     {
       "name": "architecture-decision-record-authoring",
@@ -218,15 +240,16 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 6995,
+      "characters": 7401,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
@@ -237,7 +260,11 @@
         "Consequences",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/architecture-decision-record-authoring/review-record.json"
     },
     {
       "name": "architecture-fitness-function-design",
@@ -250,9 +277,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "architecture-decision-record-authoring",
@@ -264,14 +291,19 @@
         "technical-debt-tracking"
       ],
       "extra_frontmatter_fields": [],
-      "characters": 7471,
+      "characters": 7879,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/architecture-fitness-function-design/review-record.json"
     },
     {
       "name": "architecture-principles",
@@ -283,17 +315,16 @@
       "source": "imadnan4/architect-skills",
       "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
-      "extra_frontmatter_fields": [
-        "when_to_use"
-      ],
-      "characters": 4402,
+      "extra_frontmatter_fields": [],
+      "characters": 4845,
       "sections": [
+        "Collection usage contract",
         "First principle",
         "Required thinking pipeline",
         "Engineering laws",
@@ -305,12 +336,16 @@
         "Engineering mindset (ask yourself)",
         "Success criteria",
         "Architecture decision tree (master)"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/architecture-principles/review-record.json"
     },
     {
       "name": "architecture-review",
       "path": "skills/architecture-review/SKILL.md",
-      "description": "Mandatory PRE-MERGE architecture review. Use before approving or merging any code \u2014 run the review dimensions and merge scorecard to challenge design, catch coupling/security/scalability/cost issues, and verify production readiness.",
+      "description": "Review architecture-significant changes for trade-offs, risks, conformance and operational readiness. Use for architecture decisions and changes to boundaries, contracts, data, security or deployment; scale effort to risk.",
       "capabilities": [
         "CAP-09",
         "CAP-14"
@@ -318,17 +353,16 @@
       "source": "imadnan4/architect-skills",
       "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
-      "extra_frontmatter_fields": [
-        "when_to_use"
-      ],
-      "characters": 5551,
+      "extra_frontmatter_fields": [],
+      "characters": 6116,
       "sections": [
+        "Collection usage contract",
         "Primary rule & thinking loop",
         "Review dimensions (run before merge)",
         "Staff & principal questions",
@@ -337,7 +371,11 @@
         "Architecture decision tree",
         "Anti-patterns",
         "Architecture prompts"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/architecture-review/review-record.json"
     },
     {
       "name": "architecture-review-board-prep",
@@ -350,9 +388,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "architecture-decision-record-authoring",
@@ -365,14 +403,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 7021,
+      "characters": 7427,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/architecture-review-board-prep/review-record.json"
     },
     {
       "name": "assess-boundary-and-team-alignment",
@@ -382,17 +425,18 @@
         "CAP-04"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-and-script-tested",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5275,
+      "characters": 5730,
       "sections": [
+        "Collection usage contract",
         "Objective and inputs",
         "Procedure",
         "Build the artifact",
@@ -401,8 +445,10 @@
         "Counterexample and limits"
       ],
       "evaluation_results": [
-        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
-      ]
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/assess-boundary-and-team-alignment/review-record.json"
     },
     {
       "name": "assess-data-exposure",
@@ -412,17 +458,18 @@
         "CAP-08"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-and-script-tested",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5343,
+      "characters": 5798,
       "sections": [
+        "Collection usage contract",
         "Objective and inputs",
         "Procedure",
         "Build the artifact",
@@ -431,8 +478,10 @@
         "Counterexample and limits"
       ],
       "evaluation_results": [
-        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
-      ]
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/assess-data-exposure/review-record.json"
     },
     {
       "name": "assess-event-ordering-and-replay",
@@ -442,17 +491,18 @@
         "CAP-06"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-and-script-tested",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5337,
+      "characters": 5792,
       "sections": [
+        "Collection usage contract",
         "Objective and inputs",
         "Procedure",
         "Build the artifact",
@@ -461,8 +511,10 @@
         "Counterexample and limits"
       ],
       "evaluation_results": [
-        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
-      ]
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/assess-event-ordering-and-replay/review-record.json"
     },
     {
       "name": "async-messaging-architecture",
@@ -474,9 +526,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "backward-compatibility-strategy",
@@ -487,14 +539,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 11602,
+      "characters": 12012,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/async-messaging-architecture/review-record.json"
     },
     {
       "name": "backward-compatibility-strategy",
@@ -507,23 +564,28 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "api-versioning-strategy"
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 11502,
+      "characters": 11910,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/backward-compatibility-strategy/review-record.json"
     },
     {
       "name": "batch-processing-pipeline-design",
@@ -535,9 +597,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "capacity-planning-and-scaling-model",
@@ -545,14 +607,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 7412,
+      "characters": 7820,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/batch-processing-pipeline-design/review-record.json"
     },
     {
       "name": "build-vs-buy-decision-framework",
@@ -565,9 +632,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "architecture-decision-record-authoring",
@@ -576,14 +643,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 7098,
+      "characters": 7504,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/build-vs-buy-decision-framework/review-record.json"
     },
     {
       "name": "c4-model-diagramming",
@@ -595,9 +667,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "architecture-review-board-prep",
@@ -607,14 +679,19 @@
         "architecture-diagram-maintenance-workflow"
       ],
       "extra_frontmatter_fields": [],
-      "characters": 7128,
+      "characters": 7534,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/c4-model-diagramming/review-record.json"
     },
     {
       "name": "caching-layer-architecture",
@@ -626,9 +703,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "circuit-breaker-pattern-design",
@@ -636,14 +713,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 7804,
+      "characters": 8210,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/caching-layer-architecture/review-record.json"
     },
     {
       "name": "capacity-planning-and-scaling-model",
@@ -657,9 +739,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "cost-aware-architecture-design"
@@ -670,14 +752,19 @@
         "resource-contention-diagnosis"
       ],
       "extra_frontmatter_fields": [],
-      "characters": 7603,
+      "characters": 8009,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/capacity-planning-and-scaling-model/review-record.json"
     },
     {
       "name": "circuit-breaker-pattern-design",
@@ -689,23 +776,28 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [
         "chaos-engineering-experiment-design"
       ],
       "extra_frontmatter_fields": [],
-      "characters": 8404,
+      "characters": 8812,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/circuit-breaker-pattern-design/review-record.json"
     },
     {
       "name": "codebase-architecture",
@@ -718,17 +810,16 @@
       "source": "imadnan4/architect-skills",
       "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
-      "extra_frontmatter_fields": [
-        "when_to_use"
-      ],
-      "characters": 5100,
+      "extra_frontmatter_fields": [],
+      "characters": 5538,
       "sections": [
+        "Collection usage contract",
         "Golden rule",
         "Domain-driven organization & layout",
         "Layered dependencies (point inward)",
@@ -739,7 +830,11 @@
         "Architecture decision tree",
         "Anti-patterns",
         "Architecture prompts"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/codebase-architecture/review-record.json"
     },
     {
       "name": "communicate-architecture",
@@ -749,17 +844,18 @@
         "CAP-14"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-and-script-tested",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5225,
+      "characters": 5680,
       "sections": [
+        "Collection usage contract",
         "Objective and inputs",
         "Procedure",
         "Build the artifact",
@@ -768,8 +864,10 @@
         "Counterexample and limits"
       ],
       "evaluation_results": [
-        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
-      ]
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/communicate-architecture/review-record.json"
     },
     {
       "name": "conduct-architecture-threat-model",
@@ -779,17 +877,18 @@
         "CAP-08"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-and-script-tested",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5297,
+      "characters": 5752,
       "sections": [
+        "Collection usage contract",
         "Objective and inputs",
         "Procedure",
         "Build the artifact",
@@ -798,8 +897,10 @@
         "Counterexample and limits"
       ],
       "evaluation_results": [
-        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
-      ]
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/conduct-architecture-threat-model/review-record.json"
     },
     {
       "name": "context-engineering",
@@ -811,17 +912,16 @@
       "source": "imadnan4/architect-skills",
       "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
-      "extra_frontmatter_fields": [
-        "when_to_use"
-      ],
-      "characters": 5078,
+      "extra_frontmatter_fields": [],
+      "characters": 5516,
       "sections": [
+        "Collection usage contract",
         "Repository memory",
         "Standard layout",
         "Agent instruction files",
@@ -834,7 +934,11 @@
         "Architecture decision tree",
         "Anti-patterns",
         "Architecture prompts"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/context-engineering/review-record.json"
     },
     {
       "name": "coordinate-cross-system-solution",
@@ -844,17 +948,18 @@
         "CAP-15"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-and-script-tested",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5140,
+      "characters": 5595,
       "sections": [
+        "Collection usage contract",
         "Objective and inputs",
         "Procedure",
         "Build the artifact",
@@ -863,8 +968,10 @@
         "Counterexample and limits"
       ],
       "evaluation_results": [
-        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
-      ]
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/coordinate-cross-system-solution/review-record.json"
     },
     {
       "name": "cost-aware-architecture-design",
@@ -877,9 +984,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "architecture-review-board-prep",
@@ -889,14 +996,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 7952,
+      "characters": 8360,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/cost-aware-architecture-design/review-record.json"
     },
     {
       "name": "cqrs-pattern-application",
@@ -908,9 +1020,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "data-consistency-model-selection",
@@ -920,14 +1032,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 9656,
+      "characters": 10064,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/cqrs-pattern-application/review-record.json"
     },
     {
       "name": "data-consistency-model-selection",
@@ -939,9 +1056,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "caching-layer-architecture",
@@ -950,14 +1067,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 8507,
+      "characters": 8915,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/data-consistency-model-selection/review-record.json"
     },
     {
       "name": "data-lake-vs-warehouse-architecture-choice",
@@ -969,23 +1091,28 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "cost-aware-architecture-design"
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 8884,
+      "characters": 9292,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/data-lake-vs-warehouse-architecture-choice/review-record.json"
     },
     {
       "name": "database-intelligence",
@@ -997,17 +1124,16 @@
       "source": "imadnan4/architect-skills",
       "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
-      "extra_frontmatter_fields": [
-        "when_to_use"
-      ],
-      "characters": 5181,
+      "extra_frontmatter_fields": [],
+      "characters": 5621,
       "sections": [
+        "Collection usage contract",
         "Selection pipeline",
         "Step 1 \u2014 entities",
         "Step 2 \u2014 relationships",
@@ -1020,7 +1146,11 @@
         "Architecture decision tree",
         "Anti-patterns",
         "Architecture prompts"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/database-intelligence/review-record.json"
     },
     {
       "name": "database-per-service-design",
@@ -1033,9 +1163,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "cqrs-pattern-application",
@@ -1048,14 +1178,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 9930,
+      "characters": 10338,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/database-per-service-design/review-record.json"
     },
     {
       "name": "design-deployment-and-connectivity",
@@ -1065,17 +1200,18 @@
         "CAP-10"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-and-script-tested",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5669,
+      "characters": 6124,
       "sections": [
+        "Collection usage contract",
         "Objective and inputs",
         "Procedure",
         "Build the artifact",
@@ -1085,8 +1221,10 @@
         "Construct a topology view"
       ],
       "evaluation_results": [
-        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
-      ]
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/design-deployment-and-connectivity/review-record.json"
     },
     {
       "name": "design-reliable-event-publication",
@@ -1096,17 +1234,18 @@
         "CAP-06"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-and-script-tested",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5463,
+      "characters": 5918,
       "sections": [
+        "Collection usage contract",
         "Objective and inputs",
         "Procedure",
         "Build the artifact",
@@ -1115,8 +1254,10 @@
         "Counterexample and limits"
       ],
       "evaluation_results": [
-        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
-      ]
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/design-reliable-event-publication/review-record.json"
     },
     {
       "name": "design-worker-recovery",
@@ -1126,17 +1267,18 @@
         "CAP-06"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-and-script-tested",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5357,
+      "characters": 5812,
       "sections": [
+        "Collection usage contract",
         "Objective and inputs",
         "Procedure",
         "Build the artifact",
@@ -1145,8 +1287,10 @@
         "Counterexample and limits"
       ],
       "evaluation_results": [
-        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
-      ]
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/design-worker-recovery/review-record.json"
     },
     {
       "name": "develop-team-architecture-autonomy",
@@ -1156,17 +1300,18 @@
         "CAP-17"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-and-script-tested",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5335,
+      "characters": 5790,
       "sections": [
+        "Collection usage contract",
         "Objective and inputs",
         "Procedure",
         "Build the artifact",
@@ -1175,8 +1320,10 @@
         "Counterexample and limits"
       ],
       "evaluation_results": [
-        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
-      ]
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/develop-team-architecture-autonomy/review-record.json"
     },
     {
       "name": "disaster-recovery-architecture-planning",
@@ -1188,9 +1335,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "cost-aware-architecture-design",
@@ -1201,14 +1348,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 9923,
+      "characters": 10331,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/disaster-recovery-architecture-planning/review-record.json"
     },
     {
       "name": "discover-architecture-problem",
@@ -1218,17 +1370,18 @@
         "CAP-01"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-only",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 3802,
+      "characters": 4210,
       "sections": [
+        "Collection usage contract",
         "Inputs and boundaries",
         "Procedure",
         "Required output",
@@ -1237,8 +1390,10 @@
         "Handoff"
       ],
       "evaluation_results": [
-        "evaluations/results/core-discovery-2026-12-05/README.md"
-      ]
+        "evaluations/results/core-discovery-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/discover-architecture-problem/review-record.json"
     },
     {
       "name": "domain-driven-design-context-mapping",
@@ -1251,9 +1406,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "event-driven-architecture-design",
@@ -1261,14 +1416,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 9739,
+      "characters": 10147,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/domain-driven-design-context-mapping/review-record.json"
     },
     {
       "name": "elicit-quality-scenarios",
@@ -1278,17 +1438,18 @@
         "CAP-03"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-only",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 3761,
+      "characters": 4169,
       "sections": [
+        "Collection usage contract",
         "Inputs and boundaries",
         "Procedure",
         "Required output",
@@ -1297,8 +1458,10 @@
         "Methodological reference"
       ],
       "evaluation_results": [
-        "evaluations/results/core-discovery-2026-12-05/README.md"
-      ]
+        "evaluations/results/core-discovery-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/elicit-quality-scenarios/review-record.json"
     },
     {
       "name": "evaluate-ai-system-quality",
@@ -1308,17 +1471,18 @@
         "CAP-16"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-and-script-tested",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5338,
+      "characters": 5793,
       "sections": [
+        "Collection usage contract",
         "Objective and inputs",
         "Procedure",
         "Build the artifact",
@@ -1327,8 +1491,10 @@
         "Counterexample and limits"
       ],
       "evaluation_results": [
-        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
-      ]
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/evaluate-ai-system-quality/review-record.json"
     },
     {
       "name": "event-driven-architecture-design",
@@ -1340,9 +1506,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "api-versioning-strategy",
@@ -1354,14 +1520,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 9885,
+      "characters": 10293,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/event-driven-architecture-design/review-record.json"
     },
     {
       "name": "evolve-api-and-event-contracts",
@@ -1371,17 +1542,18 @@
         "CAP-07"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-and-script-tested",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5286,
+      "characters": 5741,
       "sections": [
+        "Collection usage contract",
         "Objective and inputs",
         "Procedure",
         "Build the artifact",
@@ -1390,8 +1562,10 @@
         "Counterexample and limits"
       ],
       "evaluation_results": [
-        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
-      ]
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/evolve-api-and-event-contracts/review-record.json"
     },
     {
       "name": "facilitate-architecture-decision",
@@ -1401,17 +1575,18 @@
         "CAP-05"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-and-script-tested",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5271,
+      "characters": 5726,
       "sections": [
+        "Collection usage contract",
         "Objective and inputs",
         "Procedure",
         "Build the artifact",
@@ -1420,8 +1595,10 @@
         "Counterexample and limits"
       ],
       "evaluation_results": [
-        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
-      ]
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/facilitate-architecture-decision/review-record.json"
     },
     {
       "name": "grpc-vs-rest-vs-graphql-decision",
@@ -1433,9 +1610,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "api-gateway-design",
@@ -1443,14 +1620,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 8725,
+      "characters": 9131,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/grpc-vs-rest-vs-graphql-decision/review-record.json"
     },
     {
       "name": "guide-architecture-implementation",
@@ -1460,17 +1642,18 @@
         "CAP-11"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-and-script-tested",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5238,
+      "characters": 5693,
       "sections": [
+        "Collection usage contract",
         "Objective and inputs",
         "Procedure",
         "Build the artifact",
@@ -1479,8 +1662,10 @@
         "Counterexample and limits"
       ],
       "evaluation_results": [
-        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
-      ]
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/guide-architecture-implementation/review-record.json"
     },
     {
       "name": "hexagonal-architecture-design",
@@ -1492,21 +1677,26 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 7083,
+      "characters": 7491,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/hexagonal-architecture-design/review-record.json"
     },
     {
       "name": "high-availability-architecture-design",
@@ -1519,9 +1709,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "architecture-decision-record-authoring",
@@ -1533,14 +1723,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 9932,
+      "characters": 10338,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/high-availability-architecture-design/review-record.json"
     },
     {
       "name": "idempotency-design-for-apis",
@@ -1552,9 +1747,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "api-versioning-strategy",
@@ -1563,14 +1758,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 10789,
+      "characters": 11195,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/idempotency-design-for-apis/review-record.json"
     },
     {
       "name": "investigate-current-architecture",
@@ -1580,17 +1780,18 @@
         "CAP-02"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-only",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 3563,
+      "characters": 3971,
       "sections": [
+        "Collection usage contract",
         "Inputs and boundaries",
         "Procedure",
         "Required output",
@@ -1598,8 +1799,10 @@
         "Counterexample"
       ],
       "evaluation_results": [
-        "evaluations/results/core-discovery-2026-12-05/README.md"
-      ]
+        "evaluations/results/core-discovery-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/investigate-current-architecture/review-record.json"
     },
     {
       "name": "layered-architecture-design",
@@ -1611,23 +1814,28 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "architecture-fitness-function-design"
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 6907,
+      "characters": 7313,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/layered-architecture-design/review-record.json"
     },
     {
       "name": "learn-from-production-incidents",
@@ -1637,17 +1845,18 @@
         "CAP-12"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-and-script-tested",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5276,
+      "characters": 5731,
       "sections": [
+        "Collection usage contract",
         "Objective and inputs",
         "Procedure",
         "Build the artifact",
@@ -1656,8 +1865,10 @@
         "Counterexample and limits"
       ],
       "evaluation_results": [
-        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
-      ]
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/learn-from-production-incidents/review-record.json"
     },
     {
       "name": "legacy-integration-adapter-design",
@@ -1671,9 +1882,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "hexagonal-architecture-design",
@@ -1681,14 +1892,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 8974,
+      "characters": 9380,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/legacy-integration-adapter-design/review-record.json"
     },
     {
       "name": "maintain-architecture-knowledge",
@@ -1698,17 +1914,18 @@
         "CAP-18"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-and-script-tested",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5306,
+      "characters": 5761,
       "sections": [
+        "Collection usage contract",
         "Objective and inputs",
         "Procedure",
         "Build the artifact",
@@ -1717,8 +1934,10 @@
         "Counterexample and limits"
       ],
       "evaluation_results": [
-        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
-      ]
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/maintain-architecture-knowledge/review-record.json"
     },
     {
       "name": "manage-architecture-exceptions",
@@ -1728,17 +1947,18 @@
         "CAP-14"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-and-script-tested",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5169,
+      "characters": 5624,
       "sections": [
+        "Collection usage contract",
         "Objective and inputs",
         "Procedure",
         "Build the artifact",
@@ -1747,8 +1967,10 @@
         "Counterexample and limits"
       ],
       "evaluation_results": [
-        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
-      ]
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/manage-architecture-exceptions/review-record.json"
     },
     {
       "name": "map-business-capabilities",
@@ -1758,17 +1980,18 @@
         "CAP-15"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-and-script-tested",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5155,
+      "characters": 5610,
       "sections": [
+        "Collection usage contract",
         "Objective and inputs",
         "Procedure",
         "Build the artifact",
@@ -1777,8 +2000,10 @@
         "Counterexample and limits"
       ],
       "evaluation_results": [
-        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
-      ]
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/map-business-capabilities/review-record.json"
     },
     {
       "name": "microservices-decomposition",
@@ -1790,9 +2015,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "api-versioning-strategy",
@@ -1803,14 +2028,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 7256,
+      "characters": 7662,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/microservices-decomposition/review-record.json"
     },
     {
       "name": "monolith-to-microservices-migration-plan",
@@ -1822,9 +2052,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "microservices-decomposition",
@@ -1832,14 +2062,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 7476,
+      "characters": 7882,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/monolith-to-microservices-migration-plan/review-record.json"
     },
     {
       "name": "multi-region-deployment-architecture",
@@ -1851,9 +2086,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "data-consistency-model-selection",
@@ -1862,14 +2097,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 7946,
+      "characters": 8352,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/multi-region-deployment-architecture/review-record.json"
     },
     {
       "name": "multi-tenant-architecture-design",
@@ -1882,9 +2122,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "cost-aware-architecture-design",
@@ -1893,14 +2133,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 10657,
+      "characters": 11063,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/multi-tenant-architecture-design/review-record.json"
     },
     {
       "name": "nfr-to-architecture-mapping",
@@ -1912,9 +2157,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "architecture-review-board-prep",
@@ -1929,14 +2174,19 @@
         "sla-definition-workshop"
       ],
       "extra_frontmatter_fields": [],
-      "characters": 7221,
+      "characters": 7627,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/nfr-to-architecture-mapping/review-record.json"
     },
     {
       "name": "observability-architecture-design",
@@ -1948,9 +2198,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "architecture-review-board-prep"
@@ -1960,14 +2210,19 @@
         "log-correlation-across-services"
       ],
       "extra_frontmatter_fields": [],
-      "characters": 7917,
+      "characters": 8325,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/observability-architecture-design/review-record.json"
     },
     {
       "name": "plan-data-migration-and-reconciliation",
@@ -1977,17 +2232,18 @@
         "CAP-07"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-and-script-tested",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5403,
+      "characters": 5858,
       "sections": [
+        "Collection usage contract",
         "Objective and inputs",
         "Procedure",
         "Build the artifact",
@@ -1996,8 +2252,10 @@
         "Counterexample and limits"
       ],
       "evaluation_results": [
-        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
-      ]
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/plan-data-migration-and-reconciliation/review-record.json"
     },
     {
       "name": "plugin-and-extension-architecture",
@@ -2009,23 +2267,28 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "api-versioning-strategy"
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 8113,
+      "characters": 8519,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/plugin-and-extension-architecture/review-record.json"
     },
     {
       "name": "prioritize-architecture-debt",
@@ -2035,17 +2298,18 @@
         "CAP-13"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-and-script-tested",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5321,
+      "characters": 5776,
       "sections": [
+        "Collection usage contract",
         "Objective and inputs",
         "Procedure",
         "Build the artifact",
@@ -2054,8 +2318,10 @@
         "Counterexample and limits"
       ],
       "evaluation_results": [
-        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
-      ]
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/prioritize-architecture-debt/review-record.json"
     },
     {
       "name": "production-engineering",
@@ -2068,17 +2334,16 @@
       "source": "imadnan4/architect-skills",
       "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
-      "extra_frontmatter_fields": [
-        "when_to_use"
-      ],
-      "characters": 5426,
+      "extra_frontmatter_fields": [],
+      "characters": 5864,
       "sections": [
+        "Collection usage contract",
         "Golden principle",
         "Reliability hierarchy & production-first thinking",
         "SLOs, error budgets, health",
@@ -2088,7 +2353,11 @@
         "Architecture decision tree",
         "Anti-patterns",
         "Architecture prompts"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/production-engineering/review-record.json"
     },
     {
       "name": "rate-limiting-strategy-design",
@@ -2100,9 +2369,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "api-gateway-design",
@@ -2113,14 +2382,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 11138,
+      "characters": 11544,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/rate-limiting-strategy-design/review-record.json"
     },
     {
       "name": "receiving-code-review",
@@ -2132,15 +2406,16 @@
       "source": "obra/superpowers",
       "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 6165,
+      "characters": 6573,
       "sections": [
+        "Collection usage contract",
         "Overview",
         "The Response Pattern",
         "Forbidden Responses",
@@ -2154,7 +2429,11 @@
         "Common Mistakes",
         "Real Examples",
         "GitHub Thread Replies"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/receiving-code-review/review-record.json"
     },
     {
       "name": "review-architecture-outcomes",
@@ -2164,17 +2443,18 @@
         "CAP-12"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-and-script-tested",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5235,
+      "characters": 5690,
       "sections": [
+        "Collection usage contract",
         "Objective and inputs",
         "Procedure",
         "Build the artifact",
@@ -2183,8 +2463,10 @@
         "Counterexample and limits"
       ],
       "evaluation_results": [
-        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
-      ]
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/review-architecture-outcomes/review-record.json"
     },
     {
       "name": "saga-pattern-for-distributed-transactions",
@@ -2196,9 +2478,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "database-per-service-design",
@@ -2209,14 +2491,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 8276,
+      "characters": 8682,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/saga-pattern-for-distributed-transactions/review-record.json"
     },
     {
       "name": "scalability-distributed-systems",
@@ -2228,17 +2515,16 @@
       "source": "imadnan4/architect-skills",
       "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
-      "extra_frontmatter_fields": [
-        "when_to_use"
-      ],
-      "characters": 5172,
+      "extra_frontmatter_fields": [],
+      "characters": 5612,
       "sections": [
+        "Collection usage contract",
         "Vertical vs horizontal",
         "Stateless services (default)",
         "Caching",
@@ -2250,7 +2536,11 @@
         "Architecture decision tree",
         "Anti-patterns",
         "Architecture prompts"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/scalability-distributed-systems/review-record.json"
     },
     {
       "name": "security-architecture-review",
@@ -2262,9 +2552,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "architecture-review-board-prep",
@@ -2275,14 +2565,19 @@
         "secrets-and-credential-management"
       ],
       "extra_frontmatter_fields": [],
-      "characters": 8156,
+      "characters": 8564,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/security-architecture-review/review-record.json"
     },
     {
       "name": "security-by-design",
@@ -2295,17 +2590,16 @@
       "source": "imadnan4/architect-skills",
       "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
-      "extra_frontmatter_fields": [
-        "when_to_use"
-      ],
-      "characters": 5533,
+      "extra_frontmatter_fields": [],
+      "characters": 5971,
       "sections": [
+        "Collection usage contract",
         "Golden rule & zero trust",
         "AuthN & AuthZ",
         "Secrets & encryption",
@@ -2316,7 +2610,11 @@
         "Architecture decision tree",
         "Anti-patterns",
         "Architecture prompts"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/security-by-design/review-record.json"
     },
     {
       "name": "sequence-diagram-authoring",
@@ -2328,9 +2626,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "architecture-review-board-prep",
@@ -2340,14 +2638,19 @@
         "distributed-tracing-debugging"
       ],
       "extra_frontmatter_fields": [],
-      "characters": 7485,
+      "characters": 7893,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/sequence-diagram-authoring/review-record.json"
     },
     {
       "name": "serverless-architecture-fit-assessment",
@@ -2360,9 +2663,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "batch-processing-pipeline-design",
@@ -2370,14 +2673,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 8126,
+      "characters": 8532,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/serverless-architecture-fit-assessment/review-record.json"
     },
     {
       "name": "service-mesh-evaluation",
@@ -2390,9 +2698,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "api-gateway-design",
@@ -2401,14 +2709,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 10481,
+      "characters": 10889,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/service-mesh-evaluation/review-record.json"
     },
     {
       "name": "strangler-fig-migration-pattern",
@@ -2420,9 +2733,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "domain-driven-design-context-mapping",
@@ -2433,14 +2746,19 @@
         "canary-release-validation-testing"
       ],
       "extra_frontmatter_fields": [],
-      "characters": 8190,
+      "characters": 8596,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/strangler-fig-migration-pattern/review-record.json"
     },
     {
       "name": "system-context-diagram-authoring",
@@ -2453,9 +2771,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "architecture-review-board-prep",
@@ -2463,14 +2781,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 7634,
+      "characters": 8040,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/system-context-diagram-authoring/review-record.json"
     },
     {
       "name": "systematic-debugging",
@@ -2483,9 +2806,9 @@
       "source": "obra/superpowers",
       "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "test-driven-development",
@@ -2493,8 +2816,9 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 9506,
+      "characters": 9910,
       "sections": [
+        "Collection usage contract",
         "Overview",
         "The Iron Law",
         "When to Use",
@@ -2505,7 +2829,11 @@
         "Quick Reference",
         "When Process Reveals \"No Root Cause\"",
         "Supporting Techniques"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/systematic-debugging/review-record.json"
     },
     {
       "name": "technology-radar-evaluation",
@@ -2517,9 +2845,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "async-messaging-architecture",
@@ -2529,14 +2857,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 8016,
+      "characters": 8422,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/technology-radar-evaluation/review-record.json"
     },
     {
       "name": "test-driven-development",
@@ -2549,15 +2882,16 @@
       "source": "obra/superpowers",
       "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 9556,
+      "characters": 10286,
       "sections": [
+        "Collection usage contract",
         "Overview",
         "When to Use",
         "The Iron Law",
@@ -2570,7 +2904,11 @@
         "When Stuck",
         "Debugging Integration",
         "Final Rule"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/test-driven-development/review-record.json"
     },
     {
       "name": "validate-architecture-hypotheses",
@@ -2580,17 +2918,18 @@
         "CAP-09"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-only",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 3535,
+      "characters": 3943,
       "sections": [
+        "Collection usage contract",
         "Inputs and boundaries",
         "Procedure",
         "Required output",
@@ -2598,8 +2937,10 @@
         "Counterexample"
       ],
       "evaluation_results": [
-        "evaluations/results/core-discovery-2026-12-05/README.md"
-      ]
+        "evaluations/results/core-discovery-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/validate-architecture-hypotheses/review-record.json"
     },
     {
       "name": "vendor-lock-in-risk-assessment",
@@ -2611,9 +2952,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "build-vs-buy-decision-framework",
@@ -2621,14 +2962,19 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 8538,
+      "characters": 8944,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/vendor-lock-in-risk-assessment/review-record.json"
     },
     {
       "name": "verification-before-completion",
@@ -2641,15 +2987,16 @@
       "source": "obra/superpowers",
       "source_commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 3598,
+      "characters": 4180,
       "sections": [
+        "Collection usage contract",
         "Overview",
         "The Iron Law",
         "The Gate Function",
@@ -2658,7 +3005,11 @@
         "Rationalization Prevention",
         "Key Patterns",
         "When To Apply"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/verification-before-completion/review-record.json"
     },
     {
       "name": "verify-java-architecture-rules",
@@ -2668,17 +3019,18 @@
         "CAP-11"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "artifact-suite-v1",
+      "original_revision": "sandbox-usability-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "structural-and-script-tested",
+      "validation_status": "sandbox-smoke-tested",
       "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5738,
+      "characters": 6193,
       "sections": [
+        "Collection usage contract",
         "Objective and inputs",
         "Procedure",
         "Build the artifact",
@@ -2688,8 +3040,10 @@
         "Java integration asset"
       ],
       "evaluation_results": [
-        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
-      ]
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/verify-java-architecture-rules/review-record.json"
     },
     {
       "name": "zero-downtime-deployment-architecture",
@@ -2701,9 +3055,9 @@
       "source": "anilamar/software-architecture-skills",
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
-      "content_status": "unmodified-import",
-      "validation_status": "structural-only",
-      "behavioral_status": "not-evaluated",
+      "content_status": "adapted-import",
+      "validation_status": "sandbox-smoke-tested",
+      "behavioral_status": "preliminary-evaluated",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "api-versioning-strategy",
@@ -2715,14 +3069,19 @@
         "zero-downtime-schema-migration"
       ],
       "extra_frontmatter_fields": [],
-      "characters": 8605,
+      "characters": 9013,
       "sections": [
+        "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
         "Output"
-      ]
+      ],
+      "evaluation_results": [
+        "evaluations/results/skill-sandbox-2026-12-05/README.md"
+      ],
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/zero-downtime-deployment-architecture/review-record.json"
     }
   ]
 }

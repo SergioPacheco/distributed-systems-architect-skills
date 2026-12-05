@@ -1,0 +1,23 @@
+{
+  "skill": "assess-boundary-and-team-alignment",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "coordinating-assistant-resume",
+    "counterexample.md": "coordinating-assistant-resume"
+  },
+  "native_artifact": {
+    "source": "artifact.json",
+    "strict_structure": "passed",
+    "rows": 6,
+    "domain_checks": "not executed by collector"
+  },
+  "skill_snapshot_sha256": "4f253e6860f1629a01d5e158cb5754033a251524b1c3a500374477adbb678d87",
+  "installed_tree_sha256": "ac00d951619034bc690ad9ceb0c774128867851da0995afb3cf80a886db810c3"
+}

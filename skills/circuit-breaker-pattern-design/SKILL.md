@@ -1,7 +1,14 @@
 ---
 name: circuit-breaker-pattern-design
-description: "Protects callers from cascading failures by wrapping calls to unreliable dependencies in a trip/half-open/reset circuit breaker, so one failing downstream service degrades gracefully instead of exhausting caller resources and taking down the whole system. Use when a service calls another service or third-party API that can fail or slow down."
+description: Protects callers from cascading failures by wrapping calls to unreliable dependencies in a trip/half-open/reset
+  circuit breaker, so one failing downstream service degrades gracefully instead of exhausting caller resources
+  and taking down the whole system. Use when a service calls another service or third-party API that can fail or
+  slow down.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Circuit Breaker Pattern Design
 

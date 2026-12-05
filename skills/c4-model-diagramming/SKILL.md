@@ -1,7 +1,13 @@
 ---
 name: c4-model-diagramming
-description: "Produces Context, Container, Component, and Code diagrams at the right zoom level for the audience — using the C4 model's four-level hierarchy so every diagram answers one clear question instead of trying to show everything at once. Use when documenting a system's structure for onboarding, an ADR, or an architecture review."
+description: Produces Context, Container, Component, and Code diagrams at the right zoom level for the audience
+  — using the C4 model's four-level hierarchy so every diagram answers one clear question instead of trying to show
+  everything at once. Use when documenting a system's structure for onboarding, an ADR, or an architecture review.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # C4 Model Diagramming
 

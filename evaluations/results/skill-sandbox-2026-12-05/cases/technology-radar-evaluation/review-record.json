@@ -1,0 +1,18 @@
+{
+  "skill": "technology-radar-evaluation",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "coordinating-assistant-resume",
+  "edge_authors": {
+    "missing-information.md": "coordinating-assistant-resume",
+    "counterexample.md": "coordinating-assistant-resume"
+  },
+  "native_artifact": null,
+  "skill_snapshot_sha256": "5700871ad1e965d10a7e77a2db409cde326ddc2351d1815ac1c6dbc4f56dd1ab",
+  "installed_tree_sha256": "72af51c4ac29682e3ee571bb397d470b7feb47dbb3176871238f279b5def7a05"
+}

@@ -1,7 +1,13 @@
 ---
 name: saga-pattern-for-distributed-transactions
-description: "Designs a saga — a sequence of local transactions with compensating actions — to maintain data consistency across multiple services without a distributed ACID transaction. Use when a business operation spans multiple services, each owning its own database, and needs an explicit strategy for partial-failure rollback."
+description: Designs a saga — a sequence of local transactions with compensating actions — to maintain data consistency
+  across multiple services without a distributed ACID transaction. Use when a business operation spans multiple
+  services, each owning its own database, and needs an explicit strategy for partial-failure rollback.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Saga Pattern for Distributed Transactions
 

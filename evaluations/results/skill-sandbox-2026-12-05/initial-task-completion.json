@@ -1,0 +1,524 @@
+{
+  "strangler-fig-migration-pattern": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "receiving-code-review": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "service-mesh-evaluation": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "plugin-and-extension-architecture": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "grpc-vs-rest-vs-graphql-decision": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "data-lake-vs-warehouse-architecture-choice": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "design-reliable-event-publication": {
+    "normal.md": false,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "architecture-fitness-function-design": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "multi-tenant-architecture-design": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "map-business-capabilities": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": true
+  },
+  "assess-boundary-and-team-alignment": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": true
+  },
+  "batch-processing-pipeline-design": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "sequence-diagram-authoring": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "circuit-breaker-pattern-design": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "database-intelligence": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "microservices-decomposition": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "async-messaging-architecture": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "guide-architecture-implementation": {
+    "normal.md": false,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "api-versioning-strategy": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "architecture-principles": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "event-driven-architecture-design": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "system-context-diagram-authoring": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "c4-model-diagramming": {
+    "normal.md": false,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "domain-driven-design-context-mapping": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "technology-radar-evaluation": {
+    "normal.md": false,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "evolve-api-and-event-contracts": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "high-availability-architecture-design": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "elicit-quality-scenarios": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "plan-data-migration-and-reconciliation": {
+    "normal.md": false,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": false
+  },
+  "vendor-lock-in-risk-assessment": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "align-architecture-stakeholders": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "conduct-architecture-threat-model": {
+    "normal.md": false,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": false
+  },
+  "architecture-review": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "codebase-architecture": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "investigate-current-architecture": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "rate-limiting-strategy-design": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "architecture-decision-framework": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "caching-layer-architecture": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "security-by-design": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "design-deployment-and-connectivity": {
+    "normal.md": false,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": false
+  },
+  "systematic-debugging": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "verify-java-architecture-rules": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "multi-region-deployment-architecture": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "api-gateway-design": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "test-driven-development": {
+    "normal.md": false,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": false
+  },
+  "hexagonal-architecture-design": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "verification-before-completion": {
+    "normal.md": false,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": false
+  },
+  "zero-downtime-deployment-architecture": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "evaluate-ai-system-quality": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": true
+  },
+  "validate-architecture-hypotheses": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "design-worker-recovery": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": true
+  },
+  "assess-event-ordering-and-replay": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "api-domain-architecture": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "communicate-architecture": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": true
+  },
+  "security-architecture-review": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "build-vs-buy-decision-framework": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "coordinate-cross-system-solution": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": true
+  },
+  "cqrs-pattern-application": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "observability-architecture-design": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "production-engineering": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "context-engineering": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "learn-from-production-incidents": {
+    "normal.md": false,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "scalability-distributed-systems": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "legacy-integration-adapter-design": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "ai-system-architecture": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "manage-architecture-exceptions": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "serverless-architecture-fit-assessment": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "monolith-to-microservices-migration-plan": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "architecture-review-board-prep": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "architecture-decision-record-authoring": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "saga-pattern-for-distributed-transactions": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "nfr-to-architecture-mapping": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "maintain-architecture-knowledge": {
+    "normal.md": false,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": false
+  },
+  "cost-aware-architecture-design": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "capacity-planning-and-scaling-model": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "prioritize-architecture-debt": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": true
+  },
+  "backward-compatibility-strategy": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "assess-data-exposure": {
+    "normal.md": false,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": false
+  },
+  "disaster-recovery-architecture-planning": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "review-architecture-outcomes": {
+    "normal.md": false,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": false
+  },
+  "idempotency-design-for-apis": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  },
+  "develop-team-architecture-autonomy": {
+    "normal.md": false,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": false
+  },
+  "discover-architecture-problem": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "data-consistency-model-selection": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "database-per-service-design": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": false
+  },
+  "facilitate-architecture-decision": {
+    "normal.md": true,
+    "missing-information.md": false,
+    "counterexample.md": false,
+    "result.json": true
+  },
+  "layered-architecture-design": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true,
+    "result.json": true
+  }
+}

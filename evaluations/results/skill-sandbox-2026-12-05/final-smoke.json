@@ -1,0 +1,2039 @@
+{
+  "scope": "Per-skill filesystem fixtures and local smoke checks; not OS/network isolation, automatic model evaluation or Kiro activation.",
+  "skill_count": 87,
+  "skills": [
+    {
+      "skill": "ai-system-architecture",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/ai-system-architecture",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "align-architecture-stakeholders",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/align-architecture-stakeholders",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "api-domain-architecture",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/api-domain-architecture",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "api-gateway-design",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/api-gateway-design",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "api-versioning-strategy",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/api-versioning-strategy",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "architecture-decision-framework",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/architecture-decision-framework",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "architecture-decision-record-authoring",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/architecture-decision-record-authoring",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "architecture-fitness-function-design",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/architecture-fitness-function-design",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "architecture-principles",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/architecture-principles",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "architecture-review",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/architecture-review",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "architecture-review-board-prep",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/architecture-review-board-prep",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "assess-boundary-and-team-alignment",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-boundary-and-team-alignment",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": true
+      },
+      "commands": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-boundary-and-team-alignment/.kiro/skills/assess-boundary-and-team-alignment/scripts/artifact.py",
+            "init",
+            "--title",
+            "Sandbox draft",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-boundary-and-team-alignment/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-boundary-and-team-alignment/.kiro/skills/assess-boundary-and-team-alignment/scripts/artifact.py",
+            "validate",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-boundary-and-team-alignment/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-boundary-and-team-alignment/.kiro/skills/assess-boundary-and-team-alignment/scripts/artifact.py",
+            "render",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-boundary-and-team-alignment/.kiro/skills/assess-boundary-and-team-alignment/assets/example.json",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-boundary-and-team-alignment/smoke-artifact.md"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        }
+      ],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "assess-data-exposure",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-data-exposure",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": true
+      },
+      "commands": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-data-exposure/.kiro/skills/assess-data-exposure/scripts/artifact.py",
+            "init",
+            "--title",
+            "Sandbox draft",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-data-exposure/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-data-exposure/.kiro/skills/assess-data-exposure/scripts/artifact.py",
+            "validate",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-data-exposure/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-data-exposure/.kiro/skills/assess-data-exposure/scripts/artifact.py",
+            "render",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-data-exposure/.kiro/skills/assess-data-exposure/assets/example.json",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-data-exposure/smoke-artifact.md"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        }
+      ],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "assess-event-ordering-and-replay",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-event-ordering-and-replay",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": true
+      },
+      "commands": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-event-ordering-and-replay/.kiro/skills/assess-event-ordering-and-replay/scripts/artifact.py",
+            "init",
+            "--title",
+            "Sandbox draft",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-event-ordering-and-replay/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-event-ordering-and-replay/.kiro/skills/assess-event-ordering-and-replay/scripts/artifact.py",
+            "validate",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-event-ordering-and-replay/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-event-ordering-and-replay/.kiro/skills/assess-event-ordering-and-replay/scripts/artifact.py",
+            "render",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-event-ordering-and-replay/.kiro/skills/assess-event-ordering-and-replay/assets/example.json",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/assess-event-ordering-and-replay/smoke-artifact.md"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        }
+      ],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "async-messaging-architecture",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/async-messaging-architecture",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "backward-compatibility-strategy",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/backward-compatibility-strategy",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "batch-processing-pipeline-design",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/batch-processing-pipeline-design",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "build-vs-buy-decision-framework",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/build-vs-buy-decision-framework",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "c4-model-diagramming",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/c4-model-diagramming",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "caching-layer-architecture",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/caching-layer-architecture",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "capacity-planning-and-scaling-model",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/capacity-planning-and-scaling-model",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "circuit-breaker-pattern-design",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/circuit-breaker-pattern-design",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "codebase-architecture",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/codebase-architecture",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "communicate-architecture",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/communicate-architecture",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": true
+      },
+      "commands": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/communicate-architecture/.kiro/skills/communicate-architecture/scripts/artifact.py",
+            "init",
+            "--title",
+            "Sandbox draft",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/communicate-architecture/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/communicate-architecture/.kiro/skills/communicate-architecture/scripts/artifact.py",
+            "validate",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/communicate-architecture/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/communicate-architecture/.kiro/skills/communicate-architecture/scripts/artifact.py",
+            "render",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/communicate-architecture/.kiro/skills/communicate-architecture/assets/example.json",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/communicate-architecture/smoke-artifact.md"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        }
+      ],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "conduct-architecture-threat-model",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/conduct-architecture-threat-model",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": true
+      },
+      "commands": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/conduct-architecture-threat-model/.kiro/skills/conduct-architecture-threat-model/scripts/artifact.py",
+            "init",
+            "--title",
+            "Sandbox draft",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/conduct-architecture-threat-model/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/conduct-architecture-threat-model/.kiro/skills/conduct-architecture-threat-model/scripts/artifact.py",
+            "validate",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/conduct-architecture-threat-model/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/conduct-architecture-threat-model/.kiro/skills/conduct-architecture-threat-model/scripts/artifact.py",
+            "render",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/conduct-architecture-threat-model/.kiro/skills/conduct-architecture-threat-model/assets/example.json",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/conduct-architecture-threat-model/smoke-artifact.md"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        }
+      ],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "context-engineering",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/context-engineering",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "coordinate-cross-system-solution",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/coordinate-cross-system-solution",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": true
+      },
+      "commands": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/coordinate-cross-system-solution/.kiro/skills/coordinate-cross-system-solution/scripts/artifact.py",
+            "init",
+            "--title",
+            "Sandbox draft",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/coordinate-cross-system-solution/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/coordinate-cross-system-solution/.kiro/skills/coordinate-cross-system-solution/scripts/artifact.py",
+            "validate",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/coordinate-cross-system-solution/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/coordinate-cross-system-solution/.kiro/skills/coordinate-cross-system-solution/scripts/artifact.py",
+            "render",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/coordinate-cross-system-solution/.kiro/skills/coordinate-cross-system-solution/assets/example.json",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/coordinate-cross-system-solution/smoke-artifact.md"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        }
+      ],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "cost-aware-architecture-design",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/cost-aware-architecture-design",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "cqrs-pattern-application",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/cqrs-pattern-application",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "data-consistency-model-selection",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/data-consistency-model-selection",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "data-lake-vs-warehouse-architecture-choice",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/data-lake-vs-warehouse-architecture-choice",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "database-intelligence",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/database-intelligence",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "database-per-service-design",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/database-per-service-design",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "design-deployment-and-connectivity",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-deployment-and-connectivity",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": true
+      },
+      "commands": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-deployment-and-connectivity/.kiro/skills/design-deployment-and-connectivity/scripts/artifact.py",
+            "init",
+            "--title",
+            "Sandbox draft",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-deployment-and-connectivity/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-deployment-and-connectivity/.kiro/skills/design-deployment-and-connectivity/scripts/artifact.py",
+            "validate",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-deployment-and-connectivity/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-deployment-and-connectivity/.kiro/skills/design-deployment-and-connectivity/scripts/artifact.py",
+            "render",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-deployment-and-connectivity/.kiro/skills/design-deployment-and-connectivity/assets/example.json",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-deployment-and-connectivity/smoke-artifact.md"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        }
+      ],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "design-reliable-event-publication",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-reliable-event-publication",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": true
+      },
+      "commands": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-reliable-event-publication/.kiro/skills/design-reliable-event-publication/scripts/artifact.py",
+            "init",
+            "--title",
+            "Sandbox draft",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-reliable-event-publication/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-reliable-event-publication/.kiro/skills/design-reliable-event-publication/scripts/artifact.py",
+            "validate",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-reliable-event-publication/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-reliable-event-publication/.kiro/skills/design-reliable-event-publication/scripts/artifact.py",
+            "render",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-reliable-event-publication/.kiro/skills/design-reliable-event-publication/assets/example.json",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-reliable-event-publication/smoke-artifact.md"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        }
+      ],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "design-worker-recovery",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-worker-recovery",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": true
+      },
+      "commands": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-worker-recovery/.kiro/skills/design-worker-recovery/scripts/artifact.py",
+            "init",
+            "--title",
+            "Sandbox draft",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-worker-recovery/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-worker-recovery/.kiro/skills/design-worker-recovery/scripts/artifact.py",
+            "validate",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-worker-recovery/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-worker-recovery/.kiro/skills/design-worker-recovery/scripts/artifact.py",
+            "render",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-worker-recovery/.kiro/skills/design-worker-recovery/assets/example.json",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/design-worker-recovery/smoke-artifact.md"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        }
+      ],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "develop-team-architecture-autonomy",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/develop-team-architecture-autonomy",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": true
+      },
+      "commands": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/develop-team-architecture-autonomy/.kiro/skills/develop-team-architecture-autonomy/scripts/artifact.py",
+            "init",
+            "--title",
+            "Sandbox draft",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/develop-team-architecture-autonomy/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/develop-team-architecture-autonomy/.kiro/skills/develop-team-architecture-autonomy/scripts/artifact.py",
+            "validate",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/develop-team-architecture-autonomy/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/develop-team-architecture-autonomy/.kiro/skills/develop-team-architecture-autonomy/scripts/artifact.py",
+            "render",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/develop-team-architecture-autonomy/.kiro/skills/develop-team-architecture-autonomy/assets/example.json",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/develop-team-architecture-autonomy/smoke-artifact.md"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        }
+      ],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "disaster-recovery-architecture-planning",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/disaster-recovery-architecture-planning",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "discover-architecture-problem",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/discover-architecture-problem",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "domain-driven-design-context-mapping",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/domain-driven-design-context-mapping",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "elicit-quality-scenarios",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/elicit-quality-scenarios",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "evaluate-ai-system-quality",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/evaluate-ai-system-quality",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": true
+      },
+      "commands": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/evaluate-ai-system-quality/.kiro/skills/evaluate-ai-system-quality/scripts/artifact.py",
+            "init",
+            "--title",
+            "Sandbox draft",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/evaluate-ai-system-quality/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/evaluate-ai-system-quality/.kiro/skills/evaluate-ai-system-quality/scripts/artifact.py",
+            "validate",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/evaluate-ai-system-quality/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/evaluate-ai-system-quality/.kiro/skills/evaluate-ai-system-quality/scripts/artifact.py",
+            "render",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/evaluate-ai-system-quality/.kiro/skills/evaluate-ai-system-quality/assets/example.json",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/evaluate-ai-system-quality/smoke-artifact.md"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        }
+      ],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "event-driven-architecture-design",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/event-driven-architecture-design",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "evolve-api-and-event-contracts",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/evolve-api-and-event-contracts",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": true
+      },
+      "commands": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/evolve-api-and-event-contracts/.kiro/skills/evolve-api-and-event-contracts/scripts/artifact.py",
+            "init",
+            "--title",
+            "Sandbox draft",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/evolve-api-and-event-contracts/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/evolve-api-and-event-contracts/.kiro/skills/evolve-api-and-event-contracts/scripts/artifact.py",
+            "validate",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/evolve-api-and-event-contracts/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/evolve-api-and-event-contracts/.kiro/skills/evolve-api-and-event-contracts/scripts/artifact.py",
+            "render",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/evolve-api-and-event-contracts/.kiro/skills/evolve-api-and-event-contracts/assets/example.json",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/evolve-api-and-event-contracts/smoke-artifact.md"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        }
+      ],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "facilitate-architecture-decision",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/facilitate-architecture-decision",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": true
+      },
+      "commands": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/facilitate-architecture-decision/.kiro/skills/facilitate-architecture-decision/scripts/artifact.py",
+            "init",
+            "--title",
+            "Sandbox draft",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/facilitate-architecture-decision/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/facilitate-architecture-decision/.kiro/skills/facilitate-architecture-decision/scripts/artifact.py",
+            "validate",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/facilitate-architecture-decision/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/facilitate-architecture-decision/.kiro/skills/facilitate-architecture-decision/scripts/artifact.py",
+            "render",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/facilitate-architecture-decision/.kiro/skills/facilitate-architecture-decision/assets/example.json",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/facilitate-architecture-decision/smoke-artifact.md"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        }
+      ],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "grpc-vs-rest-vs-graphql-decision",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/grpc-vs-rest-vs-graphql-decision",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "guide-architecture-implementation",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/guide-architecture-implementation",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": true
+      },
+      "commands": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/guide-architecture-implementation/.kiro/skills/guide-architecture-implementation/scripts/artifact.py",
+            "init",
+            "--title",
+            "Sandbox draft",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/guide-architecture-implementation/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/guide-architecture-implementation/.kiro/skills/guide-architecture-implementation/scripts/artifact.py",
+            "validate",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/guide-architecture-implementation/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/guide-architecture-implementation/.kiro/skills/guide-architecture-implementation/scripts/artifact.py",
+            "render",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/guide-architecture-implementation/.kiro/skills/guide-architecture-implementation/assets/example.json",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/guide-architecture-implementation/smoke-artifact.md"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        }
+      ],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "hexagonal-architecture-design",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/hexagonal-architecture-design",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "high-availability-architecture-design",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/high-availability-architecture-design",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "idempotency-design-for-apis",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/idempotency-design-for-apis",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "investigate-current-architecture",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/investigate-current-architecture",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "layered-architecture-design",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/layered-architecture-design",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "learn-from-production-incidents",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/learn-from-production-incidents",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": true
+      },
+      "commands": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/learn-from-production-incidents/.kiro/skills/learn-from-production-incidents/scripts/artifact.py",
+            "init",
+            "--title",
+            "Sandbox draft",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/learn-from-production-incidents/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/learn-from-production-incidents/.kiro/skills/learn-from-production-incidents/scripts/artifact.py",
+            "validate",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/learn-from-production-incidents/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/learn-from-production-incidents/.kiro/skills/learn-from-production-incidents/scripts/artifact.py",
+            "render",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/learn-from-production-incidents/.kiro/skills/learn-from-production-incidents/assets/example.json",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/learn-from-production-incidents/smoke-artifact.md"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        }
+      ],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "legacy-integration-adapter-design",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/legacy-integration-adapter-design",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "maintain-architecture-knowledge",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/maintain-architecture-knowledge",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": true
+      },
+      "commands": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/maintain-architecture-knowledge/.kiro/skills/maintain-architecture-knowledge/scripts/artifact.py",
+            "init",
+            "--title",
+            "Sandbox draft",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/maintain-architecture-knowledge/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/maintain-architecture-knowledge/.kiro/skills/maintain-architecture-knowledge/scripts/artifact.py",
+            "validate",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/maintain-architecture-knowledge/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/maintain-architecture-knowledge/.kiro/skills/maintain-architecture-knowledge/scripts/artifact.py",
+            "render",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/maintain-architecture-knowledge/.kiro/skills/maintain-architecture-knowledge/assets/example.json",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/maintain-architecture-knowledge/smoke-artifact.md"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        }
+      ],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "manage-architecture-exceptions",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/manage-architecture-exceptions",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": true
+      },
+      "commands": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/manage-architecture-exceptions/.kiro/skills/manage-architecture-exceptions/scripts/artifact.py",
+            "init",
+            "--title",
+            "Sandbox draft",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/manage-architecture-exceptions/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/manage-architecture-exceptions/.kiro/skills/manage-architecture-exceptions/scripts/artifact.py",
+            "validate",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/manage-architecture-exceptions/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/manage-architecture-exceptions/.kiro/skills/manage-architecture-exceptions/scripts/artifact.py",
+            "render",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/manage-architecture-exceptions/.kiro/skills/manage-architecture-exceptions/assets/example.json",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/manage-architecture-exceptions/smoke-artifact.md"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        }
+      ],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "map-business-capabilities",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/map-business-capabilities",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": true
+      },
+      "commands": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/map-business-capabilities/.kiro/skills/map-business-capabilities/scripts/artifact.py",
+            "init",
+            "--title",
+            "Sandbox draft",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/map-business-capabilities/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/map-business-capabilities/.kiro/skills/map-business-capabilities/scripts/artifact.py",
+            "validate",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/map-business-capabilities/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/map-business-capabilities/.kiro/skills/map-business-capabilities/scripts/artifact.py",
+            "render",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/map-business-capabilities/.kiro/skills/map-business-capabilities/assets/example.json",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/map-business-capabilities/smoke-artifact.md"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        }
+      ],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "microservices-decomposition",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/microservices-decomposition",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "monolith-to-microservices-migration-plan",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/monolith-to-microservices-migration-plan",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "multi-region-deployment-architecture",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/multi-region-deployment-architecture",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "multi-tenant-architecture-design",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/multi-tenant-architecture-design",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "nfr-to-architecture-mapping",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/nfr-to-architecture-mapping",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "observability-architecture-design",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/observability-architecture-design",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "plan-data-migration-and-reconciliation",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/plan-data-migration-and-reconciliation",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": true
+      },
+      "commands": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/plan-data-migration-and-reconciliation/.kiro/skills/plan-data-migration-and-reconciliation/scripts/artifact.py",
+            "init",
+            "--title",
+            "Sandbox draft",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/plan-data-migration-and-reconciliation/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/plan-data-migration-and-reconciliation/.kiro/skills/plan-data-migration-and-reconciliation/scripts/artifact.py",
+            "validate",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/plan-data-migration-and-reconciliation/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/plan-data-migration-and-reconciliation/.kiro/skills/plan-data-migration-and-reconciliation/scripts/artifact.py",
+            "render",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/plan-data-migration-and-reconciliation/.kiro/skills/plan-data-migration-and-reconciliation/assets/example.json",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/plan-data-migration-and-reconciliation/smoke-artifact.md"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        }
+      ],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "plugin-and-extension-architecture",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/plugin-and-extension-architecture",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "prioritize-architecture-debt",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/prioritize-architecture-debt",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": true
+      },
+      "commands": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/prioritize-architecture-debt/.kiro/skills/prioritize-architecture-debt/scripts/artifact.py",
+            "init",
+            "--title",
+            "Sandbox draft",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/prioritize-architecture-debt/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/prioritize-architecture-debt/.kiro/skills/prioritize-architecture-debt/scripts/artifact.py",
+            "validate",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/prioritize-architecture-debt/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/prioritize-architecture-debt/.kiro/skills/prioritize-architecture-debt/scripts/artifact.py",
+            "render",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/prioritize-architecture-debt/.kiro/skills/prioritize-architecture-debt/assets/example.json",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/prioritize-architecture-debt/smoke-artifact.md"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        }
+      ],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "production-engineering",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/production-engineering",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "rate-limiting-strategy-design",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/rate-limiting-strategy-design",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "receiving-code-review",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/receiving-code-review",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "review-architecture-outcomes",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/review-architecture-outcomes",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": true
+      },
+      "commands": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/review-architecture-outcomes/.kiro/skills/review-architecture-outcomes/scripts/artifact.py",
+            "init",
+            "--title",
+            "Sandbox draft",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/review-architecture-outcomes/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/review-architecture-outcomes/.kiro/skills/review-architecture-outcomes/scripts/artifact.py",
+            "validate",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/review-architecture-outcomes/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/review-architecture-outcomes/.kiro/skills/review-architecture-outcomes/scripts/artifact.py",
+            "render",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/review-architecture-outcomes/.kiro/skills/review-architecture-outcomes/assets/example.json",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/review-architecture-outcomes/smoke-artifact.md"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        }
+      ],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "saga-pattern-for-distributed-transactions",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/saga-pattern-for-distributed-transactions",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "scalability-distributed-systems",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/scalability-distributed-systems",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "security-architecture-review",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/security-architecture-review",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "security-by-design",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/security-by-design",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "sequence-diagram-authoring",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/sequence-diagram-authoring",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "serverless-architecture-fit-assessment",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/serverless-architecture-fit-assessment",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "service-mesh-evaluation",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/service-mesh-evaluation",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "strangler-fig-migration-pattern",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/strangler-fig-migration-pattern",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "system-context-diagram-authoring",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/system-context-diagram-authoring",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "systematic-debugging",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/systematic-debugging",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "technology-radar-evaluation",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/technology-radar-evaluation",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "test-driven-development",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/test-driven-development",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "validate-architecture-hypotheses",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/validate-architecture-hypotheses",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "vendor-lock-in-risk-assessment",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/vendor-lock-in-risk-assessment",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "verification-before-completion",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/verification-before-completion",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "verify-java-architecture-rules",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/verify-java-architecture-rules",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": true
+      },
+      "commands": [
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/verify-java-architecture-rules/.kiro/skills/verify-java-architecture-rules/scripts/artifact.py",
+            "init",
+            "--title",
+            "Sandbox draft",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/verify-java-architecture-rules/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/verify-java-architecture-rules/.kiro/skills/verify-java-architecture-rules/scripts/artifact.py",
+            "validate",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/verify-java-architecture-rules/smoke-artifact.json"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        },
+        {
+          "command": [
+            "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/verify-java-architecture-rules/.kiro/skills/verify-java-architecture-rules/scripts/artifact.py",
+            "render",
+            "--input",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/verify-java-architecture-rules/.kiro/skills/verify-java-architecture-rules/assets/example.json",
+            "--output",
+            "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/verify-java-architecture-rules/smoke-artifact.md"
+          ],
+          "returncode": 0,
+          "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+          "stderr": ""
+        }
+      ],
+      "behavioral_status": "not-executed-by-this-script"
+    },
+    {
+      "skill": "zero-downtime-deployment-architecture",
+      "workspace": "/workspace/scratch/9432a02f5ee6/skills-lab-87-final/zero-downtime-deployment-architecture",
+      "probes": {
+        "metadata_name": true,
+        "metadata_description": true,
+        "portable_usage_reference": true,
+        "bundled_license": true,
+        "artifact_script": "not-applicable"
+      },
+      "commands": [],
+      "behavioral_status": "not-executed-by-this-script"
+    }
+  ]
+}

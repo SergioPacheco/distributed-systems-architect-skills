@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "artifact_type": "prioritize-architecture-debt",
+  "title": "Architecture Debt and Evolution Roadmap \u2014 synthetic draft generation",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Proposed architecture debt and evolution roadmap. Fits the identified concern; no service extraction, approval or production verification established.",
+  "context": "Synthetic four-developer Java application. Teachers report ambiguous receipt; implementation, runtime configuration and transaction behavior are incomplete. Sponsor constraints are proposals, not accepted targets.",
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "claim",
+      "source": "fixture/WORKSPACE.md",
+      "claim": "Synthetic stakeholder reports and constraints; missing approvals, provider terms and production measurements."
+    },
+    {
+      "id": "E2",
+      "kind": "observation",
+      "source": "fixture/PlanService.java",
+      "claim": "Incomplete source calls model, email, then repository.save; transaction configuration absent."
+    },
+    {
+      "id": "E3",
+      "kind": "observation",
+      "source": "fixture/events.jsonl; fixture/schema.sql; fixture/telemetry.csv",
+      "claim": "Duplicate e1 v1 event lacks rules_version; draft request_id unique in synthetic schema; three samples each have 151 SQL statements."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "This artifact",
+      "claim": "Rows describe proposed mechanisms, roles and tests; none is approval or executed domain verification."
+    }
+  ],
+  "sections": {
+    "debt": [
+      {
+        "id": "debt-1",
+        "item": "Completion/email ordering",
+        "observed_impact": "Source emails before save; old doc says after commit",
+        "deferral_risk": "False ready notice on save failure; exposure plausible, not measured incident rate",
+        "evidence_gap": "Client/transaction behavior unknown",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      },
+      {
+        "id": "debt-2",
+        "item": "Request/worker recovery ambiguity",
+        "observed_impact": "Double-click reports, duplicate e1; 30s lease proposal versus reported 90s calls",
+        "deferral_risk": "Duplicate work/cost and stale completion risk",
+        "evidence_gap": "Provider idempotency, billing, tail latency and deployed broker unknown",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      },
+      {
+        "id": "debt-3",
+        "item": "SQL behavior",
+        "observed_impact": "151 SQL statements per synthetic request",
+        "deferral_risk": "May add database pressure; no proven production bottleneck",
+        "evidence_gap": "Query shapes and load absent; not proof of N+1",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      },
+      {
+        "id": "debt-4",
+        "item": "Kafka/microservices proposal",
+        "observed_impact": "Desired architecture, not observed debt",
+        "deferral_risk": "New operating cost without established benefit",
+        "evidence_gap": "Independent scaling/ownership evidence absent",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      }
+    ],
+    "options": [
+      {
+        "id": "options-1",
+        "item": "Ordering",
+        "option": "Reduce: commit draft plus intent; contain: label status honestly; accept only after explicit risk review",
+        "effort_and_uncertainty": "Estimate unknown until transaction/client discovery; small local change may hide migration work",
+        "exit_condition": "Failure before commit cannot send ready intent; observed failures checked later",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      },
+      {
+        "id": "options-2",
+        "item": "Recovery",
+        "option": "Reduce: durable key/token/retry protocol; replace with supported workflow only after comparison",
+        "effort_and_uncertainty": "Broad uncertainty: provider outcomes, event compatibility and support costs unresolved",
+        "exit_condition": "Concurrent submissions map to one request; stale completion rejected; remaining external duplicate risk documented",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      },
+      {
+        "id": "options-3",
+        "item": "SQL",
+        "option": "Investigate first, then reduce measured query waste; defer cache",
+        "effort_and_uncertainty": "Unknown effort; sampling traces prerequisite",
+        "exit_condition": "Agreed workload meets latency and database budget, not merely fewer queries",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      }
+    ],
+    "roadmap": [
+      {
+        "id": "roadmap-1",
+        "increment": "1: establish contracts and ownership",
+        "prerequisite": "Receipt semantics, transactions, model outcome behavior and current config",
+        "owner": "Proposed application lead and support role; identities unassigned",
+        "review_trigger": "Review when source/config conflict resolved",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      },
+      {
+        "id": "roadmap-2",
+        "increment": "2: durable acceptance/completion and recovery",
+        "prerequisite": "Step 1; versioned v1 compatibility and rollback/drain plan",
+        "owner": "Proposed application team; accountability unapproved",
+        "review_trigger": "Review planned concurrency/failure evidence before release",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      },
+      {
+        "id": "roadmap-3",
+        "increment": "3: targeted performance; defer architecture replacement",
+        "prerequisite": "Representative workload, query traces, cost and support baseline",
+        "owner": "Performance and operational reviewers unassigned",
+        "review_trigger": "Reprioritize if measured bottleneck, isolation requirement or deadline evidence changes",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "domain-review",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers and test environment unresolved. Review failure cases in the section tables. Artifact validation only checks document structure."
+    }
+  ],
+  "open_questions": [
+    "Who owns acceptance, recovery, escalation and release decisions?",
+    "What are accepted receipt/quality/cost/freshness targets and representative workload?",
+    "What runtime transaction, broker, provider idempotency and billing behavior actually applies?"
+  ]
+}

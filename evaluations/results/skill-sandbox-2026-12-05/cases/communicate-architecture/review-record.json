@@ -1,0 +1,23 @@
+{
+  "skill": "communicate-architecture",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "coordinating-assistant-resume",
+    "counterexample.md": "coordinating-assistant-resume"
+  },
+  "native_artifact": {
+    "source": "artifact.json",
+    "strict_structure": "passed",
+    "rows": 7,
+    "domain_checks": "not executed by collector"
+  },
+  "skill_snapshot_sha256": "928de50f52f2ab0f1f9dd175b2731b167a33d7fa426aec85848e5690c9f3158c",
+  "installed_tree_sha256": "e19a69901dcb5437153e0328121e5e24a0ba981ecafd303a7e17649c4d2f3344"
+}

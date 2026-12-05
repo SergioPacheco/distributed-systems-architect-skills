@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "artifact_type": "map-business-capabilities",
+  "title": "map-business-capabilities \u2014 teaching-plan proposal",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Bounded map-business-capabilities applied to supplied teaching-plan evidence; implementation, approval and runtime validation remain outstanding.",
+  "context": "Synthetic educational application maintained by four developers. Scope is planning acceptance, generation and findable drafts, with adjacent reporting/validator requests only where relevant. No stakeholder meeting, external communication or production operation occurred.",
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "claim",
+      "source": "fixture/WORKSPACE.md",
+      "claim": "Teachers report ambiguous receipt and repeat clicks; one can review later if drafts remain findable. Sponsor proposes Kafka/services, three weeks, uninterrupted access and no infrastructure cost increase; no approval exists."
+    },
+    {
+      "id": "E2",
+      "kind": "observation",
+      "source": "fixture/PlanService.java",
+      "claim": "Incomplete static excerpt checks login, generates, sends email, then parses/saves; commit and provider behavior are unknown."
+    },
+    {
+      "id": "E3",
+      "kind": "observation",
+      "source": "fixture/events.jsonl and fixture/schema.sql",
+      "claim": "Duplicate e1 PlanCompleted v1 lacks rules_version; draft.request_id is unique in synthetic schema, not a guarantee of remote effect deduplication."
+    },
+    {
+      "id": "E4",
+      "kind": "claim",
+      "source": "fixture/WORKSPACE.md and fixture/old-architecture.md",
+      "claim": "Annual reporting and custom validators are requests; old async/after-commit document has unknown revision and conflicts with visible source ordering."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "This workspace analysis",
+      "claim": "Rows marked proposed describe options, responsibilities and planned verification; no assignment, agreement or executed application check is claimed."
+    }
+  ],
+  "sections": {
+    "capabilities": [
+      {
+        "id": "capabilities-1",
+        "capability": "Teaching planning",
+        "outcome": "Create and later retrieve a curriculum-aligned draft",
+        "process_owner": "Teaching process owner unknown",
+        "source_status": "WORKSPACE.md teacher claims; pedagogical quality not demonstrated",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      },
+      {
+        "id": "capabilities-2",
+        "capability": "Generation request tracking",
+        "outcome": "Understand acceptance and resolve pending/failed work",
+        "process_owner": "Process/support owner unknown",
+        "source_status": "Reported receipt ambiguity and double clicks; lifecycle proposed",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      },
+      {
+        "id": "capabilities-3",
+        "capability": "Curriculum/outcome reporting",
+        "outcome": "Annual curriculum/outcome insight",
+        "process_owner": "Reporting/data owner unknown",
+        "source_status": "Stakeholder proposal; no report workload or privacy contract",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      },
+      {
+        "id": "capabilities-4",
+        "capability": "Organization curriculum validation",
+        "outcome": "Check organization-specific rules safely",
+        "process_owner": "Organization/process owner unknown",
+        "source_status": "Extension request only; privileged execution prohibited without boundaries",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      }
+    ],
+    "systems": [
+      {
+        "id": "systems-1",
+        "capability": "Teaching planning",
+        "application": "Current Java educational application and external model client",
+        "data": "requests and drafts from schema.sql; prompt/model output from source",
+        "owner": "Application integration/data owners unresolved",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      },
+      {
+        "id": "systems-2",
+        "capability": "Generation request tracking",
+        "application": "Current application; proposed durable status/receipt capability",
+        "data": "Request identity/status and duplicate e1 messages; exact persisted lifecycle unknown",
+        "owner": "Proposed application owner; no assignment",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      },
+      {
+        "id": "systems-3",
+        "capability": "Curriculum/outcome reporting",
+        "application": "No analytics system evidenced; export/reporting option only",
+        "data": "Operational records and attachments; retention, volumes and sensitivity unknown",
+        "owner": "Data/privacy/report owner unresolved",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      },
+      {
+        "id": "systems-4",
+        "capability": "Organization curriculum validation",
+        "application": "No deployed extension service evidenced",
+        "data": "Custom curriculum rules; version/provenance and execution boundaries proposed",
+        "owner": "Organization and platform responsibilities unresolved",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      }
+    ],
+    "roadmap": [
+      {
+        "id": "roadmap-1",
+        "observation": "Receipt ambiguity is evidenced as a claim; duplication of applications is not evidenced",
+        "option": "First coordinate outcome and request ownership inside current application",
+        "impact": "Potential clarity and retry safety; benefit not quantified",
+        "validation": "Observe request-to-draft journey and reconcile duplicates",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      },
+      {
+        "id": "roadmap-2",
+        "observation": "Annual reporting could couple queries to operational load",
+        "option": "Compare bounded export, read isolation and CDC/reporting store before consolidation",
+        "impact": "Privacy, freshness, attachment processing and operations cost unresolved",
+        "validation": "Elicit query patterns, volume, retention and authorization",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      },
+      {
+        "id": "roadmap-3",
+        "observation": "Custom validators create a trust boundary",
+        "option": "Prefer declarative bounded rule contracts; assess isolated execution only if required",
+        "impact": "Avoid privileged organization code in application process",
+        "validation": "Review allowed capabilities, time/resource limits, provenance and revocation",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "C1",
+      "result": "planned",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "P1"
+      ],
+      "notes": "Inspect transaction/provider contracts and rehearse duplicates, v1 compatibility, external-success/local-failure and lease expiry in an authorized environment. Structural script checks are separate."
+    }
+  ],
+  "open_questions": [
+    "Who has architecture, teaching-quality, budget and release authority? No owner was assigned.",
+    "What accepted receipt/quality outcomes, load, cost baseline and provider idempotency/retention contracts apply?",
+    "Can three weeks, uninterrupted access and no added infrastructure cost all hold after actual deployment and workload investigation?"
+  ]
+}

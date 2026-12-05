@@ -1,0 +1,18 @@
+{
+  "skill": "data-lake-vs-warehouse-architecture-choice",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "grouped-agent",
+    "counterexample.md": "grouped-agent"
+  },
+  "native_artifact": null,
+  "skill_snapshot_sha256": "fe3ff5e8947c63e6c752ad2f3964f7492a8ac46fce654a9096076bbdf7f6b8fd",
+  "installed_tree_sha256": "fed60007d536c4637b3e7564e438b18f80b56545f6baac5ed8cece6b89a2c24b"
+}

@@ -1,7 +1,13 @@
 ---
 name: verification-before-completion
-description: Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always
+description: Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires
+  running verification commands and confirming output before making any success claims; evidence before assertions
+  always
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Verification Before Completion
 
@@ -17,7 +23,7 @@ description: Use when about to claim work is complete, fixed, or passing, before
 NO COMPLETION CLAIMS WITHOUT FRESH VERIFICATION EVIDENCE
 ```
 
-If you haven't run the verification command in this message, you cannot claim it passes.
+Tie completion claims to recorded commands, results, code revision and environment. Reuse an existing successful run only when the relevant conditions have not changed; re-run when new changes or uncertainty invalidate that evidence.
 
 ## The Gate Function
 
@@ -68,7 +74,7 @@ Skip any step = lying, not verifying
 | "Linter passed" | Linter ≠ compiler |
 | "Agent said success" | Verify independently |
 | "I'm tired" | Exhaustion ≠ excuse |
-| "Partial check is enough" | Partial proves nothing |
+| "Partial check is enough" | Partial verification supports only its stated scope |
 | "Different words so rule doesn't apply" | Spirit over letter |
 
 ## Key Patterns

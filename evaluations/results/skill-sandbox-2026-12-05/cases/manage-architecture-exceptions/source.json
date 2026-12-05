@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "artifact_type": "manage-architecture-exceptions",
+  "title": "Architecture Exception Register",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "The workflow fits a bounded proposal for this synthetic case; no production mechanism, approval or executed domain verification is established.",
+  "context": "Four developers; sponsor requests Kafka/microservices, three weeks, uninterrupted access and flat infrastructure cost. Source emails before save; historical document differs. Actual topology, transaction configuration and authority are unknown.",
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "observation",
+      "source": "fixture/WORKSPACE.md",
+      "claim": "Synthetic brief: no architecture, quality target, exception or release approved; provider semantics, retention and topology unknown."
+    },
+    {
+      "id": "F2",
+      "kind": "observation",
+      "source": "fixture/PlanService.java and fixture/schema.sql",
+      "claim": "Incomplete source calls model, email then save; synthetic schema has unique drafts.request_id; neither proves deployed transaction behavior."
+    },
+    {
+      "id": "F3",
+      "kind": "observation",
+      "source": "fixture/events.jsonl and fixture/old-architecture.md",
+      "claim": "e1 PlanCompleted v1 appears twice without rules_version; historical revision-unknown document claims ActiveMQ and email after commit."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "This local task analysis",
+      "claim": "All suggested controls and reviewers are proposed, with no organizational approval or runtime test."
+    }
+  ],
+  "sections": {
+    "requests": [
+      {
+        "id": "R1",
+        "rule": "No accepted architecture rule supplied; proposed invariant: notify only durable successful drafts",
+        "deviation": "Source emails before repository.save, while old document claims after commit",
+        "reason": "Existing implementation mismatch; no formal exception request or approval",
+        "scope": "Only synthetic generation workflow; no organization-wide waiver",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "P1"
+        ]
+      }
+    ],
+    "controls": [
+      {
+        "id": "R2",
+        "control": "Prefer remediation with durable outcome/outbox; until validated, do not assert notification reliability",
+        "owner": "Application/operations authority unknown; proposed reviewer roles only",
+        "verification": "Plan save-failure and crash-after-send checks; local outbox cannot prove provider atomicity",
+        "expiry": "No approved expiry; propose review before any release decision and close only with execution evidence",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "P1"
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "id": "R3",
+        "authority": "Risk acceptance authority unknown",
+        "evidence": "WORKSPACE.md explicitly says no approved exception; no approval source supplied",
+        "decision": "Record candidate deviation for review, not accepted exception; compare remediation, defer release and bounded temporary waiver",
+        "status": "Proposed; no waiver granted",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "C1",
+      "result": "planned",
+      "evidence_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "P1"
+      ],
+      "notes": "Responsible owner must validate proposed invariants with real configuration, positive/negative cases and failure-boundary evidence; artifact script checks only document structure."
+    }
+  ],
+  "open_questions": [
+    "Which accepted rule would be violated, why, for how long, and who has evidenced authority to accept the bounded residual risk?",
+    "Who owns operational execution and rollback? No ownership transfer is approved.",
+    "Which deployed versions, retention horizon and transaction/provider behavior can be evidenced?"
+  ]
+}

@@ -1,7 +1,13 @@
 ---
 name: build-vs-buy-decision-framework
-description: "Scores build-vs-buy options against total cost, control, time-to-market, and differentiation value, producing a structured, defensible recommendation instead of a gut call. Use when a team is deciding whether to build a capability in-house (auth, search, payments, notifications) or adopt a vendor/OSS solution."
+description: Scores build-vs-buy options against total cost, control, time-to-market, and differentiation value,
+  producing a structured, defensible recommendation instead of a gut call. Use when a team is deciding whether to
+  build a capability in-house (auth, search, payments, notifications) or adopt a vendor/OSS solution.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Build vs. Buy Decision Framework
 

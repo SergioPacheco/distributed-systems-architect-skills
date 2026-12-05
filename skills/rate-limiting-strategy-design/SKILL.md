@@ -1,7 +1,13 @@
 ---
 name: rate-limiting-strategy-design
-description: "Designs a rate-limiting strategy for an API or service — which algorithm to use, where to enforce it, what dimensions to limit on, and how to make it correct under distributed load. Use when a service is being abused, needs tiered quotas, or must protect a downstream dependency from too much inbound traffic."
+description: Designs a rate-limiting strategy for an API or service — which algorithm to use, where to enforce it,
+  what dimensions to limit on, and how to make it correct under distributed load. Use when a service is being abused,
+  needs tiered quotas, or must protect a downstream dependency from too much inbound traffic.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Rate Limiting Strategy Design
 

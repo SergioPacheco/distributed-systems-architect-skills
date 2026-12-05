@@ -2,48 +2,38 @@
 
 ## Current delivery
 
-- 87 skills: 60 unmodified upstream imports and 27 repository-original workflows.
-- 18 responsibility areas, including team architecture autonomy and architecture knowledge maintenance.
-- All 22 candidate gaps from the previous topic review now have original artifact-oriented workflows.
-- Each of the 22 new folders has a standalone Python artifact script, local field contract, domain reference, manual template, source JSON example and rendered Markdown example.
-- A repository-level builder assembles relevant artifact JSON into a case index and documents with input hashes.
-- Deployment includes a bounded Mermaid topology generator. Java conformance includes an uncompiled ArchUnit source template.
-- 30 automated tests passed locally, including isolated execution of all 22 new packages, validation failure cases, deterministic rendering, output preservation, bundle assembly and topology checks.
-- Four fresh fictional exercises built all 22 artifact sets. The coordinating assistant identified no critical failures against 40 predefined common/domain criteria; this is preliminary model evidence, not independent human certification.
+- 87 skills: 60 intentional source-based adaptations and 27 original workflows.
+- 18 responsibility areas; capability-level validation remains partial.
+- All skills have portable usage contracts; source-based skills also have native response templates and bundled licenses.
+- Search/capability navigation, task preparation, selective dry-run installation, receipts and conflict refusal are implemented and tested against disposable directories.
+- A reproducible filesystem sandbox prepares one copied skill and three synthetic tasks per workspace. It does not invoke models or enforce OS/network isolation.
+- The recorded run contains all 261 task responses across 87 skills and substantive normal-case artifacts for all 22 script-backed workflows. Authorship distinguishes grouped-agent execution from coordinator completion after interruptions.
+- Metadata normalization improved strict-helper acceptance from 76/87 to 87/87. All 87 final copied-folder smoke checks passed.
+- 45 repository tests passed, including diagnosis false-clean regression, portability, artifact/evidence guards, installation/collision handling and incomplete-evaluation protection.
+- Supporting Python fixture tests demonstrate a bounded TDD red/green cycle and a deliberately failing verification case. No provider, production or Java/TypeScript build claim follows.
 
-## What coverage means here
+## Important fixes
 
-All topics identified in the latest review have implemented procedures and artifact construction resources. All capability-level statuses remain partial because broad professional competence, real organizational authority and target-system outcomes cannot be established by file presence or finite model exercises. Import integrity, structural tests, fictional domain review, actual Kiro activation and production validation are separate states.
+The imported polluter scan no longer reports success when no matching test ran, a runner failed or preexisting pollution made the scan inconclusive. Paths with spaces are preserved. Fixed checklist thresholds and mandatory review ceremony are scoped to evidence and risk; TDD does not authorize deleting pre-existing user code. Artifact scripts expose field contracts and seeded UNKNOWN rows, and reports separate structural validity from completeness.
 
-## Plan wave status
+## Evidence and provenance
 
-| Wave | Delivered | Remaining validation or infrastructure |
-|---|---|---|
-| W0 | Versioned mapping for 18 capabilities and 87 skills | Full semantic dependency closure and conflict resolution for all imports |
-| W1 | Catalog/provenance checks, artifact validation, topology validation and 30 tests | CI wiring and deeper source/license automation |
-| W2 | Five original discovery workflows and recorded fictional exercises | Broader cases and independent domain review |
-| W3 | Publication, recovery, ordering/replay procedures and constructed failure artifacts | Actual broker/provider fault drills against a target system |
-| W4 | Data/contracts, threats/exposure, deployment, implementation, outcome review, governance and evolution artifacts | Real migration/rollback/security/load/recovery execution and owner agreement |
-| W5 | Self-contained Python packages tested after copying; import guidance and selection profiles | Actual Kiro IDE/CLI discovery/configuration smoke tests and selective installer |
-| W6 | Teaching-plan artifact examples, Java rule asset and AI evaluation procedure | Compiled Java fixtures, actual AI evaluation and additional applied profiles |
-| W7 | Reproducible local checks, source hashes and evaluation records | A release claim requires the scope-specific gates in the plan |
-
-## Review and use
-
+- [Per-skill sandbox results](../evaluations/results/skill-sandbox-2026-12-05/README.md)
+- [Sandbox/usability guide](SANDBOX-AND-USABILITY.md)
 - [Artifact construction guide](ARTIFACT-CONSTRUCTION.md)
-- [Generated example case index](../examples/artifact-case/CASE.md)
-- [Preliminary 22-artifact evaluation](../evaluations/results/artifact-lifecycle-2026-12-05/README.md)
-- [Original core-discovery guide](CORE-DISCOVERY.md)
-- [Capability registry](../catalog/capabilities.json)
-- [Original content provenance](../catalog/originals.json)
+- [Adapted source records](../catalog/adaptations.json)
+- [Original content records](../catalog/originals.json)
 
-## Reproduce checks
+Actual Kiro IDE/CLI activation, Java compilation, TypeScript checking, representative production workloads, independent human domain review and broader behavioral repetitions remain unverified. The run is not 87 statistically independent fresh-model tests or proof of universal architecture competence. Saved model outputs include actual installed-entry/tree hashes; post-refinement smoke/unit checks are separate evidence.
+
+## Reproduce local checks
 
 ```bash
 python3 -m pip install -r requirements-dev.txt
 python3 scripts/validate_catalog.py
 python3 scripts/check_artifact_bundles.py
 python3 -m unittest discover -s tests -v
+python3 scripts/run_skill_sandbox.py --output /tmp/architect-lab-new
 ```
 
-The recorded model exercises are separate evidence and are not automatically reproduced by these structural commands. No Kiro activation, Java build, production access, provider use, real incident review or human approval occurred in this delivery.
+An explicitly selected agent or manual application is required to reproduce task responses. Do not equate the smoke command with automatic model or semantic validation.

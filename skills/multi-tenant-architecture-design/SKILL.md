@@ -1,7 +1,13 @@
 ---
 name: multi-tenant-architecture-design
-description: "Chooses and enforces a tenant-isolation model (silo, pool, or hybrid) for a multi-tenant SaaS system based on tenant count, size variance, and compliance needs. Use when designing a new multi-tenant system, when a noisy tenant is degrading others, or when a tenant needs to move between isolation tiers."
+description: Chooses and enforces a tenant-isolation model (silo, pool, or hybrid) for a multi-tenant SaaS system
+  based on tenant count, size variance, and compliance needs. Use when designing a new multi-tenant system, when
+  a noisy tenant is degrading others, or when a tenant needs to move between isolation tiers.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Multi-Tenant Architecture Design
 

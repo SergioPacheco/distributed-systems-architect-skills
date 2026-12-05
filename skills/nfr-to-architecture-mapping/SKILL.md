@@ -1,7 +1,13 @@
 ---
 name: nfr-to-architecture-mapping
-description: "Translates non-functional requirements (availability, latency, throughput, security, compliance) into concrete architectural decisions and components, instead of leaving NFRs as vague adjectives nobody designed against. Use when a spec lists NFRs but the architecture hasn't been explicitly checked against each one."
+description: Translates non-functional requirements (availability, latency, throughput, security, compliance) into
+  concrete architectural decisions and components, instead of leaving NFRs as vague adjectives nobody designed against.
+  Use when a spec lists NFRs but the architecture hasn't been explicitly checked against each one.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # NFR to Architecture Mapping
 

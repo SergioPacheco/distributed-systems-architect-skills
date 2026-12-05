@@ -1,7 +1,14 @@
 ---
 name: backward-compatibility-strategy
-description: "Designs API contract and data schema changes so old clients, consumers, and readers keep working unmodified while new ones roll out — using additive-only changes, dual-write/dual-read windows, and compatibility-mode enforcement in CI, rather than coordinating a flag-day cutover across every consumer. Use when changing a shared API contract, a database schema touched by multiple services, or an event schema with independently-deployed consumers."
+description: Designs API contract and data schema changes so old clients, consumers, and readers keep working unmodified
+  while new ones roll out — using additive-only changes, dual-write/dual-read windows, and compatibility-mode enforcement
+  in CI, rather than coordinating a flag-day cutover across every consumer. Use when changing a shared API contract,
+  a database schema touched by multiple services, or an event schema with independently-deployed consumers.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Backward Compatibility Strategy
 

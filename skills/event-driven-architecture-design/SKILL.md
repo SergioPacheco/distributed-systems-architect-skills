@@ -1,7 +1,14 @@
 ---
 name: event-driven-architecture-design
-description: "Designs systems where services communicate via published events rather than direct calls, covering event schema design, choreography vs. orchestration, delivery guarantees, and broker topology. Use when decoupling services temporally, fanning out one business fact to many consumers, or replacing brittle synchronous call chains with asynchronous event flows."
+description: Designs systems where services communicate via published events rather than direct calls, covering
+  event schema design, choreography vs. orchestration, delivery guarantees, and broker topology. Use when decoupling
+  services temporally, fanning out one business fact to many consumers, or replacing brittle synchronous call chains
+  with asynchronous event flows.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Event-Driven Architecture Design
 

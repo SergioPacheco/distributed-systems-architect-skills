@@ -1,7 +1,14 @@
 ---
 name: zero-downtime-deployment-architecture
-description: "Architects application, database, and traffic-routing changes so releases never require downtime — covering backward-compatible schema migrations, rolling/blue-green deploys, and safe in-flight request handling. Use when a system currently requires a maintenance window to deploy, or when designing a new system that must never have one."
+description: Architects application, database, and traffic-routing changes so releases never require downtime —
+  covering backward-compatible schema migrations, rolling/blue-green deploys, and safe in-flight request handling.
+  Use when a system currently requires a maintenance window to deploy, or when designing a new system that must
+  never have one.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Zero-Downtime Deployment Architecture
 

@@ -1,18 +1,29 @@
 ---
 name: architecture-decision-framework
-description: How to decide architecture and technology from REQUIREMENTS, not trends. Use when choosing between modular monolith vs microservices, SQL vs NoSQL, serverless vs containers, queues vs workflows, or evaluating trade-offs and operational complexity.
-when_to_use: |
-  - monolith vs microservices
-  - SQL vs NoSQL
-  - serverless vs containers / Kubernetes
-  - queue vs workflow engine
-  - evaluating trade-offs or operational complexity
+description: How to decide architecture and technology from REQUIREMENTS, not trends. Use when choosing between
+  modular monolith vs microservices, SQL vs NoSQL, serverless vs containers, queues vs workflows, or evaluating
+  trade-offs and operational complexity.
 license: MIT
 metadata:
-  version: "0.11"
+  version: '0.11'
   category: system-design
-compatibility: OpenCode, Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Cline
+  upstream_compatibility: OpenCode, Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Cline
+  upstream_when_to_use: '- monolith vs microservices
+
+    - SQL vs NoSQL
+
+    - serverless vs containers / Kubernetes
+
+    - queue vs workflow engine
+
+    - evaluating trade-offs or operational complexity
+
+    '
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Architecture Decision Framework
 
@@ -73,7 +84,7 @@ Never extract because *"microservices are modern."*
 
 ## Microservice checklist
 
-Create a service only if YES to at least four:
+Use these questions as qualitative evidence; no fixed count decides whether service extraction is justified:
 
 - Independent deployment? · Independent scaling? · Different team owns it?
 - Different runtime? · Different database? · Different SLA? · Independent failure desirable?

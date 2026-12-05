@@ -1,0 +1,18 @@
+{
+  "skill": "receiving-code-review",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "coordinating-assistant-resume",
+    "counterexample.md": "coordinating-assistant-resume"
+  },
+  "native_artifact": null,
+  "skill_snapshot_sha256": "b39f2ec65bdb3cfda06ab2f88c46533a8e55efd372becbba5917f51d44691bcb",
+  "installed_tree_sha256": "c8f2cc639508d8a7169740b308404bc88746ef526f877a3fb141b95bd670a1ba"
+}

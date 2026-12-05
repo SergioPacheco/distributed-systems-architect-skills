@@ -1,7 +1,13 @@
 ---
 name: discover-architecture-problem
-description: Frame a business problem before selecting architecture or technology. Use when a request starts with a proposed solution, an unclear business outcome, a modernization initiative, or a request to define scope and success criteria.
+description: Frame a business problem before selecting architecture or technology. Use when a request starts with
+  a proposed solution, an unclear business outcome, a modernization initiative, or a request to define scope and
+  success criteria.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Discover Architecture Problem
 

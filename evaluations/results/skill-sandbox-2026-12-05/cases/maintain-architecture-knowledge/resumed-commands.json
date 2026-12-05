@@ -1,0 +1,31 @@
+[
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/9432a02f5ee6/skills-lab-87/maintain-architecture-knowledge/.kiro/skills/maintain-architecture-knowledge/scripts/artifact.py",
+      "validate",
+      "--input",
+      "/workspace/scratch/9432a02f5ee6/skills-lab-87/maintain-architecture-knowledge/resumed-artifact.json",
+      "--strict",
+      "--report",
+      "/workspace/scratch/9432a02f5ee6/skills-lab-87/maintain-architecture-knowledge/resumed-validation.json"
+    ],
+    "returncode": 0,
+    "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+    "stderr": ""
+  },
+  {
+    "command": [
+      "/opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python3",
+      "/workspace/scratch/9432a02f5ee6/skills-lab-87/maintain-architecture-knowledge/.kiro/skills/maintain-architecture-knowledge/scripts/artifact.py",
+      "render",
+      "--input",
+      "/workspace/scratch/9432a02f5ee6/skills-lab-87/maintain-architecture-knowledge/resumed-artifact.json",
+      "--output",
+      "/workspace/scratch/9432a02f5ee6/skills-lab-87/maintain-architecture-knowledge/resumed-artifact.md"
+    ],
+    "returncode": 0,
+    "stdout": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.\n",
+    "stderr": ""
+  }
+]

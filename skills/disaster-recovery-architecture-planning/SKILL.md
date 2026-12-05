@@ -1,7 +1,14 @@
 ---
 name: disaster-recovery-architecture-planning
-description: "Defines per-tier RTO/RPO targets and designs the backup, replication, and failover architecture needed to actually meet them when a whole region, data store, or environment is lost — not just a single node. Use when a system has never had its recovery time quantified, after a near-miss outage, or as a compliance requirement (SOC 2, ISO 27001, banking regulation)."
+description: Defines per-tier RTO/RPO targets and designs the backup, replication, and failover architecture needed
+  to actually meet them when a whole region, data store, or environment is lost — not just a single node. Use when
+  a system has never had its recovery time quantified, after a near-miss outage, or as a compliance requirement
+  (SOC 2, ISO 27001, banking regulation).
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Disaster Recovery Architecture Planning
 

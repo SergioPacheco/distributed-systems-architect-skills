@@ -1,0 +1,18 @@
+{
+  "skill": "zero-downtime-deployment-architecture",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "coordinating-assistant-resume",
+    "counterexample.md": "coordinating-assistant-resume"
+  },
+  "native_artifact": null,
+  "skill_snapshot_sha256": "1d2902de12c8a282cc50eaf1dab1ba6f1c5d5b39a8b13dbc00f00c1c00b7d8cb",
+  "installed_tree_sha256": "5fc1ebb6fce93d7bbe55ba1f49e8f9a8a9bad0a3a22716ab2aa8710e28e25f45"
+}

@@ -1,7 +1,14 @@
 ---
 name: service-mesh-evaluation
-description: "Decides whether a service mesh (sidecar proxies handling mTLS, retries, traffic shifting, and observability for service-to-service traffic) is worth its operational cost for a given system, and if so, which capabilities to actually turn on. Use when service-to-service traffic concerns are being reimplemented per-language/per-service, or when someone proposes adopting Istio/Linkerd and the team needs a grounded yes/no."
+description: Decides whether a service mesh (sidecar proxies handling mTLS, retries, traffic shifting, and observability
+  for service-to-service traffic) is worth its operational cost for a given system, and if so, which capabilities
+  to actually turn on. Use when service-to-service traffic concerns are being reimplemented per-language/per-service,
+  or when someone proposes adopting Istio/Linkerd and the team needs a grounded yes/no.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Service Mesh Evaluation
 

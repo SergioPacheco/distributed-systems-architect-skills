@@ -1,7 +1,13 @@
 ---
 name: capacity-planning-and-scaling-model
-description: "Models expected load growth and translates it into concrete scaling triggers, resource headroom targets, and a scaling plan per tier, so capacity decisions are made from data instead of reacting to an outage. Use when planning for a known growth event, or when a system's current headroom is unknown."
+description: Models expected load growth and translates it into concrete scaling triggers, resource headroom targets,
+  and a scaling plan per tier, so capacity decisions are made from data instead of reacting to an outage. Use when
+  planning for a known growth event, or when a system's current headroom is unknown.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Capacity Planning and Scaling Model
 

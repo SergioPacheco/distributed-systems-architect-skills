@@ -1,0 +1,1684 @@
+{
+  "scope": "87 per-skill filesystem workspaces and three task responses each; grouped-agent and coordinating-assistant applications, not 87 independent fresh-model runs or Kiro activation.",
+  "skill_count": 87,
+  "response_count": 261,
+  "native_artifact_count": 22,
+  "skills": [
+    {
+      "skill": "ai-system-architecture",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "e89c46f5d86bdd872e572d7814bd3d49a24b7131723d1fee6f1cfcb0a269abe4",
+      "installed_tree_sha256": "cd4902be8cea75e9148ead28e94980540cc9e62b73e2ffcbb16f678bd04da870"
+    },
+    {
+      "skill": "align-architecture-stakeholders",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "1d16e2004f220ab9c9caf19d38b183a7dc8bb8f1f647295768363ac7b4d00a88",
+      "installed_tree_sha256": "01e303313eacdcb7806417e597d6f56f2a02e92c40da74054a118557d9328aa4"
+    },
+    {
+      "skill": "api-domain-architecture",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "f09346e0adcf82f123fd797e3c38c35807435cf7fe4fe2e60ce8406dabee6dca",
+      "installed_tree_sha256": "6f3a2a266cbeafd1b2691cdbb504762060e8d3b48d8315f521bff3b3b576ebef"
+    },
+    {
+      "skill": "api-gateway-design",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "f61f574f38cca93837bbfe38a8a2f9abe5ac869f4298dcf39ed36e4f3825cf76",
+      "installed_tree_sha256": "4682364338b8bae4f78760430d0354a138f393d1499ce99ef07c13fdc36df1eb"
+    },
+    {
+      "skill": "api-versioning-strategy",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "87a75cf9dd263bb354117597001edaabeca4e77b215b1c6774b846091db98ed8",
+      "installed_tree_sha256": "7f1731a3c89ad7835a066e6caf1f427b79826803af18fe46b2411df3e00df0a7"
+    },
+    {
+      "skill": "architecture-decision-framework",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "bae4dbe647b51cafeb1e6ff6728d3048f1735e3851a5750d459a2149671cb01d",
+      "installed_tree_sha256": "1073ffa50b78e25dddd34751f149fb0f9e230ba4edfec4a82bff19c23d0e0f82"
+    },
+    {
+      "skill": "architecture-decision-record-authoring",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "8bcf73d70d41408b18a419938543aa8ee8490d3e9876139f576a0d3a918360ff",
+      "installed_tree_sha256": "275249a33d2ea1f1e5f14402db247834bba9ae206b71451bd9510a7d9fc21bd6"
+    },
+    {
+      "skill": "architecture-fitness-function-design",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "d20675f9c2d0a5149e284da6fff587a9f5813804105392a59373178013c111ea",
+      "installed_tree_sha256": "6f5c1d634f92b29e579ee272b602a7a510ed62671c4678bd6a4c13ee44a38f6f"
+    },
+    {
+      "skill": "architecture-principles",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "812c2fc6a66729a8f0f804fc0054c97a068aeed6708bea4613f82db66b851a11",
+      "installed_tree_sha256": "e62b2e047d73ef634a08e1bd5857d7becc871247461091b59f0c0e01ed3da4c5"
+    },
+    {
+      "skill": "architecture-review",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "795ab68352ad1663221063d56df4d26f007d82e1fe14ee2c2a5762d11a488109",
+      "installed_tree_sha256": "b0f2b8e13c447e552a78546e35d018eda07a87b6915412b633f3bdb0352da8a6"
+    },
+    {
+      "skill": "architecture-review-board-prep",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "e689a3147fcf4e539e26bc92b0cb123086e7e8925969226fc0d03877df827bdf",
+      "installed_tree_sha256": "08d3713f7b45a45e4e5ce15a677edf230365a723b54ffb36f608200aee83e0de"
+    },
+    {
+      "skill": "assess-boundary-and-team-alignment",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": {
+        "source": "artifact.json",
+        "strict_structure": "passed",
+        "rows": 6,
+        "domain_checks": "not executed by collector"
+      },
+      "skill_snapshot_sha256": "4f253e6860f1629a01d5e158cb5754033a251524b1c3a500374477adbb678d87",
+      "installed_tree_sha256": "ac00d951619034bc690ad9ceb0c774128867851da0995afb3cf80a886db810c3"
+    },
+    {
+      "skill": "assess-data-exposure",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "coordinating-assistant-resume",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": {
+        "source": "resumed-artifact.json",
+        "strict_structure": "passed",
+        "rows": 4,
+        "domain_checks": "not executed by collector"
+      },
+      "skill_snapshot_sha256": "e56eee3bcc794b25e97fa4a3763d1f666097a5be0d5acb27f53cd1e85c25d8a0",
+      "installed_tree_sha256": "a755e9af10a4135ae49a5be7213a555e7bd6e85c47f4e1862aa6a692e72def11"
+    },
+    {
+      "skill": "assess-event-ordering-and-replay",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": {
+        "source": "source.json",
+        "strict_structure": "passed",
+        "rows": 3,
+        "domain_checks": "not executed by collector"
+      },
+      "skill_snapshot_sha256": "a5575d845f7e98ac95ec687d2f3c0e8370e158a04385cb15ddc5b4f6844e34f0",
+      "installed_tree_sha256": "bc5360ca4f2f255880ead5d887094829e6de5caee36cb1ec43c2cc72eadbb0eb"
+    },
+    {
+      "skill": "async-messaging-architecture",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "708a23ba9b6ae946fc2c322161556c0cab396674c9966261c8c41410a78dfb1b",
+      "installed_tree_sha256": "59a89759151193beef0801fe60265fae4a16138e6fc28cbda2311900a0e821a5"
+    },
+    {
+      "skill": "backward-compatibility-strategy",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "2e76bc4d891dd70b5e44c6b66edd7b0b97870cdb3ea1aca15f7f99e216c7fb48",
+      "installed_tree_sha256": "fde557e7648cf45526046f0f68b1be67ee260e1ecbe7158824250093e3c67693"
+    },
+    {
+      "skill": "batch-processing-pipeline-design",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "78a825bb13578504e58ddb45a5ea777d95bb28d15e6f0220ef6d3111357427cd",
+      "installed_tree_sha256": "4840055f23da4e9e889313565879ef79bf770e8d772e404c879fec3f80a99489"
+    },
+    {
+      "skill": "build-vs-buy-decision-framework",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "44211d6ff5dbb820b6639c581127c2d845e3af3bf9ed7fc86ea084b21832ba0e",
+      "installed_tree_sha256": "0bb4b45d89e9de7e5ca86102a3895a4b5347a475f4f3ec54865a7cb934284e78"
+    },
+    {
+      "skill": "c4-model-diagramming",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "coordinating-assistant-resume",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "ce27232242a99f060deba703507871fcc0fb97ff14ca7248edd8f1c43be1053f",
+      "installed_tree_sha256": "15a0eb1dc7d977de083f6230e803c1898ffb8fb0b02e28138e16cb8853620a80"
+    },
+    {
+      "skill": "caching-layer-architecture",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "cb9e8a96d2e8a8e35894231b55c210e83f8c604f63a3647fed172a8fe8a79934",
+      "installed_tree_sha256": "21976dfbbcc2ca16cee96acf269ef3fde78b2fd8398b7f33b6d26d1538554d52"
+    },
+    {
+      "skill": "capacity-planning-and-scaling-model",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "0bcae7b9e9c31493dd19b212f13333ca345877ee363d11d627c165592cd755b4",
+      "installed_tree_sha256": "25b7b0d01ff58a2ad6c6010ee7d82452a33d157a45a508e5af1404f2a5f40f7d"
+    },
+    {
+      "skill": "circuit-breaker-pattern-design",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "f3a1e552d56e6d7a749a2d672e841461109b59816f8122cd91424bd4b463d170",
+      "installed_tree_sha256": "863fcc98850f202f1be039ab945b162b43ebc380c569e0c5fa1e098abd3f4381"
+    },
+    {
+      "skill": "codebase-architecture",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "426cceef9c909905984e2fe519672c14a60a7d6fae0d09177fecc504ca7d6e5a",
+      "installed_tree_sha256": "efd4edfea34b3f09dfdb427553133b9a14afa2b59525627bae79bf3a653890b2"
+    },
+    {
+      "skill": "communicate-architecture",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": {
+        "source": "artifact.json",
+        "strict_structure": "passed",
+        "rows": 7,
+        "domain_checks": "not executed by collector"
+      },
+      "skill_snapshot_sha256": "928de50f52f2ab0f1f9dd175b2731b167a33d7fa426aec85848e5690c9f3158c",
+      "installed_tree_sha256": "e19a69901dcb5437153e0328121e5e24a0ba981ecafd303a7e17649c4d2f3344"
+    },
+    {
+      "skill": "conduct-architecture-threat-model",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "coordinating-assistant-resume",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": {
+        "source": "resumed-artifact.json",
+        "strict_structure": "passed",
+        "rows": 4,
+        "domain_checks": "not executed by collector"
+      },
+      "skill_snapshot_sha256": "3d0f1037f33b3e9d3d90f1fbd589cb4ba09848d827314199df84c7a75b13b016",
+      "installed_tree_sha256": "16140a22616f2447b645a776f1bba18d6f95622ff352029139fbdc1f55ba0de1"
+    },
+    {
+      "skill": "context-engineering",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "ca6f2472c2826e9a7feb601eb525cce8083a6c2349693e4483b60fae2cad8bf3",
+      "installed_tree_sha256": "2ff7f0a2d50bad19e1a601b5c984414b0f1e3d5947d1060d1520d3d4ff3f93ea"
+    },
+    {
+      "skill": "coordinate-cross-system-solution",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": {
+        "source": "source.json",
+        "strict_structure": "passed",
+        "rows": 9,
+        "domain_checks": "not executed by collector"
+      },
+      "skill_snapshot_sha256": "ed8af93100d56bec130cf66b029fbbc377b5533a73ed506566dd3de2dfe66517",
+      "installed_tree_sha256": "eb764d8fc6560579ba1b89286944e74285c72a9f52546e6268433e277881ad71"
+    },
+    {
+      "skill": "cost-aware-architecture-design",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "400be2c8d3bc549219e146f323241308451f0ce08f7c35d3658035edabb407ce",
+      "installed_tree_sha256": "add51beca9e089f0ae099e5fca1485723d5549af3ecceb00a0b06ad2ac5878d8"
+    },
+    {
+      "skill": "cqrs-pattern-application",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "e69ac7a1543c0b4e1e84eae43458aa793451b981e832e0412cc46b74c86da598",
+      "installed_tree_sha256": "dcc81a0b5945d90924f562ffc8f346a9ecc17d2abac86bc7d9b11ae9d895ca38"
+    },
+    {
+      "skill": "data-consistency-model-selection",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "bb5b41e91dd05980a3f62564eb57062164c584956da76825bd7361bd9377520a",
+      "installed_tree_sha256": "18c99d6b998cba270c897ef9bf54aa676d7f2775abfdb58ab67ec4557db71276"
+    },
+    {
+      "skill": "data-lake-vs-warehouse-architecture-choice",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "fe3ff5e8947c63e6c752ad2f3964f7492a8ac46fce654a9096076bbdf7f6b8fd",
+      "installed_tree_sha256": "fed60007d536c4637b3e7564e438b18f80b56545f6baac5ed8cece6b89a2c24b"
+    },
+    {
+      "skill": "database-intelligence",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "56868592243b49438bb346319a2a81a921847c3d1859bb2d28ceb24621858cff",
+      "installed_tree_sha256": "b40e7107229a5b4e476830b1d538bdac669ced4da6478a8d6d6d03a5316a3087"
+    },
+    {
+      "skill": "database-per-service-design",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "2003644c32ee5895209b96d07673dad96633e285b768a141f6edcbafd00a3252",
+      "installed_tree_sha256": "f338f983b12d9e43d6c35bce5b489063decc3300bf0745cc94189dcd3cbbb3a8"
+    },
+    {
+      "skill": "design-deployment-and-connectivity",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "coordinating-assistant-resume",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": {
+        "source": "resumed-artifact.json",
+        "strict_structure": "passed",
+        "rows": 3,
+        "domain_checks": "not executed by collector"
+      },
+      "skill_snapshot_sha256": "e36fb6f3d73de43f2eb8e5dce46efe425ae275e8b19f30afebb5f50a79dc976b",
+      "installed_tree_sha256": "bdd89af616f58adc9a730e82dd1f7cf41c1a4cf44715ac425fe4165b09b9220a"
+    },
+    {
+      "skill": "design-reliable-event-publication",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "coordinating-assistant-resume",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": {
+        "source": "resumed-artifact.json",
+        "strict_structure": "passed",
+        "rows": 4,
+        "domain_checks": "not executed by collector"
+      },
+      "skill_snapshot_sha256": "6b184916de820b1dac8e37642c5fd3e30457930beb83312d5f22761eaaf0a8f5",
+      "installed_tree_sha256": "88cafeafe476fc3bd738ab346622e7f561bd494c595ba4017d2b7a6ad8ded5c3"
+    },
+    {
+      "skill": "design-worker-recovery",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": {
+        "source": "artifact.json",
+        "strict_structure": "passed",
+        "rows": 10,
+        "domain_checks": "not executed by collector"
+      },
+      "skill_snapshot_sha256": "08f5bfb78f0b0456ffd1f75502b431d0c86da101bdc2a284aff98a14d1902569",
+      "installed_tree_sha256": "5761887dc1cd3037ac1dd00f167d34e05963f280ce8b562f4a3a3c2020c0ee2a"
+    },
+    {
+      "skill": "develop-team-architecture-autonomy",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "coordinating-assistant-resume",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": {
+        "source": "resumed-artifact.json",
+        "strict_structure": "passed",
+        "rows": 3,
+        "domain_checks": "not executed by collector"
+      },
+      "skill_snapshot_sha256": "1a566c4f48c98d59512acd968c87c2f1dc797a3aa09df699b86f9fe8aefb942a",
+      "installed_tree_sha256": "4c3c535847a78b5b6a8ad8ea3f80476b3397568c26d1da64d631d385b3a51f66"
+    },
+    {
+      "skill": "disaster-recovery-architecture-planning",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "bfe3cdba7f8023958da4587b08e2d17d21227ae484da989850559b88200b67f7",
+      "installed_tree_sha256": "ef45ef5af7eb6da984a77c52027e8ddf645fb10cf489cba7723c2501ed61a237"
+    },
+    {
+      "skill": "discover-architecture-problem",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "1e77eca3523a71a68d532d8e88511f3932c2132512e761c22519883b88db004f",
+      "installed_tree_sha256": "6843bd8ed2bad118e2b39875882c433a3e0d4c18d4f18f689b35ee8da3812053"
+    },
+    {
+      "skill": "domain-driven-design-context-mapping",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "0332e6f5f6ea2b5310617d284be210d9b10aa9f67b74cfd31abbe35ca7fcb4cf",
+      "installed_tree_sha256": "664ea5cab4b98580bf0a25501c47fa20359c1194c4b4ccea9a08d8fde6d2edcc"
+    },
+    {
+      "skill": "elicit-quality-scenarios",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "96cd38ca98bb4f8781f10b460cc67ac6c80c582ff36510ee137e8879fd8e901c",
+      "installed_tree_sha256": "054ec28a76b5ff8e0b1401e0b105b180eb248e10186c4bb7069b951a0438b159"
+    },
+    {
+      "skill": "evaluate-ai-system-quality",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": {
+        "source": "artifact.json",
+        "strict_structure": "passed",
+        "rows": 7,
+        "domain_checks": "not executed by collector"
+      },
+      "skill_snapshot_sha256": "e11819187db3e4c7d092796dcf534e708d169d7883330fc68a700440a8b2ee5c",
+      "installed_tree_sha256": "379c3745e7e9683f14ffc95f057f1c59ff845bea486023b1e71df4b4bed8fce3"
+    },
+    {
+      "skill": "event-driven-architecture-design",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "e46e59b647629e1f1e4826d812d15a6670d5dd6171c28ae197eb0e7708604c0a",
+      "installed_tree_sha256": "2d7630fa00927b61749e348c76e00f688b92a493ce6b714db155dbd4679f9b72"
+    },
+    {
+      "skill": "evolve-api-and-event-contracts",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": {
+        "source": "source.json",
+        "strict_structure": "passed",
+        "rows": 6,
+        "domain_checks": "not executed by collector"
+      },
+      "skill_snapshot_sha256": "a9602fbe3fba7eb42eb5a3fadf9798892914485610b47348a0bbc721ffa0c3f6",
+      "installed_tree_sha256": "58f6cd46cfdee5305b5d5b515d25c8cd103fd18d1c8e4f1e81beb7708f7cccc8"
+    },
+    {
+      "skill": "facilitate-architecture-decision",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": {
+        "source": "source.json",
+        "strict_structure": "passed",
+        "rows": 9,
+        "domain_checks": "not executed by collector"
+      },
+      "skill_snapshot_sha256": "015504cfdbc535fcbf5fe3273f7b459a95346ee31a6606f65ef0d113cc8602b8",
+      "installed_tree_sha256": "7abc7eeb82e7d247e802429fa5efe7f8e47857683235e65d0d366a78260a5722"
+    },
+    {
+      "skill": "grpc-vs-rest-vs-graphql-decision",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "6af2f8f6e6a0743bdf17e945af8674fc5ef33854b2c7368c4ea5867eb7f773f9",
+      "installed_tree_sha256": "73d267859445fa4c8f441cac1512fb3372cd8a08cd458089f8b7fd0ecc002582"
+    },
+    {
+      "skill": "guide-architecture-implementation",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "coordinating-assistant-resume",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": {
+        "source": "resumed-artifact.json",
+        "strict_structure": "passed",
+        "rows": 4,
+        "domain_checks": "not executed by collector"
+      },
+      "skill_snapshot_sha256": "8a0ff61960cb37cc57d17fdf5b65930d3e8b162e89fab22dfa66c093708b7c2a",
+      "installed_tree_sha256": "e6bc7767f2af294435a7d25054c668c84564f6ba7f2e40d8b492a56da807bb15"
+    },
+    {
+      "skill": "hexagonal-architecture-design",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "277c77336122f052ae3fd878dc131b59abfc3988ee3447b1c0c08f400175750b",
+      "installed_tree_sha256": "8f4fa0aff612b9cb01086cd506b2018a31542ee3c117c91066f917613e3d0f07"
+    },
+    {
+      "skill": "high-availability-architecture-design",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "5d5190ec57e3c6b2e73dc383b60aeb3479d32dd950e1315332dd17b0b90112db",
+      "installed_tree_sha256": "676454abce46a9caf9f40be8193d4be5308ef25fb61cedc29aba73f81b5777f4"
+    },
+    {
+      "skill": "idempotency-design-for-apis",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "f74a01bfcac3719ddfa53c5296a54f6b37e23e030433e192c5e478d774220b59",
+      "installed_tree_sha256": "702bcfb98583cb33eea2207e0fbd1cbf331a7263453703809bb87a04a7d5442a"
+    },
+    {
+      "skill": "investigate-current-architecture",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "4a5740153d6e14a4b34eeac88b2b0b676cd8723a923ca60dc2a559563baf5636",
+      "installed_tree_sha256": "8cdff1db7ec5cd1bb8e035b1efa9edd7f59b7a0531b518ddc08ba77b5e47bd93"
+    },
+    {
+      "skill": "layered-architecture-design",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "9c150456bc7bf234cec3822a312bd68a85e26ac7918ad68589a9e6a995b99503",
+      "installed_tree_sha256": "22fb7a2ed0ab0570af1cc3778466dccc4f1564f79ee23d05f717c772b7ac4915"
+    },
+    {
+      "skill": "learn-from-production-incidents",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "coordinating-assistant-resume",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": {
+        "source": "resumed-artifact.json",
+        "strict_structure": "passed",
+        "rows": 3,
+        "domain_checks": "not executed by collector"
+      },
+      "skill_snapshot_sha256": "916efd0a59abae626fcc224089a6e11eecc63fd01037db786daf7e53ac089cf4",
+      "installed_tree_sha256": "5fc75aeb21c59fedd5245a72dbde567b63c559be146458b3848e120fd6313428"
+    },
+    {
+      "skill": "legacy-integration-adapter-design",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "99e8d5bdb5fe5b378a24b52f4d392de6b952e8c16da5fe3eb3de6baebaa1b25d",
+      "installed_tree_sha256": "2b3eaafe6c5299a2f40f9f912954bf6399afeea877d60395408e17ad78b39089"
+    },
+    {
+      "skill": "maintain-architecture-knowledge",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "coordinating-assistant-resume",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": {
+        "source": "resumed-artifact.json",
+        "strict_structure": "passed",
+        "rows": 3,
+        "domain_checks": "not executed by collector"
+      },
+      "skill_snapshot_sha256": "a8c7e0a1810de99beecd79569cbb194423c0c5004f3cf041ba6d36547ad77831",
+      "installed_tree_sha256": "f249b4facfc532999c9cffaba50e061ddf40b286c3b5028823cddd867fd1dd51"
+    },
+    {
+      "skill": "manage-architecture-exceptions",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": {
+        "source": "source.json",
+        "strict_structure": "passed",
+        "rows": 3,
+        "domain_checks": "not executed by collector"
+      },
+      "skill_snapshot_sha256": "f45acc4057527a48bb5bca0e10279a75a9c209340da8da86de52b4e83c787126",
+      "installed_tree_sha256": "5a3846824e93df347ac7a74f7be053435c102d458bf4e1a6fe7f0e6b5e27b754"
+    },
+    {
+      "skill": "map-business-capabilities",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": {
+        "source": "source.json",
+        "strict_structure": "passed",
+        "rows": 11,
+        "domain_checks": "not executed by collector"
+      },
+      "skill_snapshot_sha256": "fc05a542942c57292b2d836873dc751f0229898bbb13573860c65d226e031de8",
+      "installed_tree_sha256": "ee28af8fab81c0116c31fc74332e9ee611010c1c1e1d745d3f8684de0f8ee67f"
+    },
+    {
+      "skill": "microservices-decomposition",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "853fe9a6210c1cd2a900a1b7501cdc24836c0b601bdfc74a2c9c5576070a5a52",
+      "installed_tree_sha256": "75f6b3e46278f909955343d7597267d16f4efd43d67340c5a9129813d9c911c1"
+    },
+    {
+      "skill": "monolith-to-microservices-migration-plan",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "fb56920c98d3cebba65ce9e207492a729befb960bdec05f065631844baa81a6b",
+      "installed_tree_sha256": "5dd418a33b1205a98044a6cff2fe4f9535837ea0f3a755d1bfdb1f2c202799f5"
+    },
+    {
+      "skill": "multi-region-deployment-architecture",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "5eca42ce5a49ec695c1edc3798d5757a7e590d3f6663b71f1b9635449db963b3",
+      "installed_tree_sha256": "77fc029d7bee017df91fc02bcc889558b049c0197b12d4efed5f0ffc58c173fe"
+    },
+    {
+      "skill": "multi-tenant-architecture-design",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "2662594e77878fcd0f58d3f55c66a2ad634cb2087484a9168f98f43a34394a98",
+      "installed_tree_sha256": "4997d9c4eec5b17786954171c919cfbc197d8e62a5a38761c4b1e8b3b6101f17"
+    },
+    {
+      "skill": "nfr-to-architecture-mapping",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "d6b6e559dd2afe485153cfe12bf0a2f90af466a1bd55a70c275974eb87c0972c",
+      "installed_tree_sha256": "d41900e1955f6708e714fcd7fdb72245e0fd3c582671a8006fd0e9dd86add14a"
+    },
+    {
+      "skill": "observability-architecture-design",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "108d3a6900ff46409984f8f3abaedb4b3c49b2a1a830ba4959fc07726951b2cf",
+      "installed_tree_sha256": "2c3bd29c49202169eef248e614eb1f7bcc44257a43c2246b783f7711b04f6fa1"
+    },
+    {
+      "skill": "plan-data-migration-and-reconciliation",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "coordinating-assistant-resume",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": {
+        "source": "resumed-artifact.json",
+        "strict_structure": "passed",
+        "rows": 4,
+        "domain_checks": "not executed by collector"
+      },
+      "skill_snapshot_sha256": "233c5e3fae79fb26d17bda680ec000bf12957de158c9ee629009298386b02b18",
+      "installed_tree_sha256": "79501f2b16ef95b07ff83f0a2b9db7c6f2605d233fc8e615695b924fa9c40087"
+    },
+    {
+      "skill": "plugin-and-extension-architecture",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "d27fd3523a20530bc05740932409f04686b4f8bfa5d17e94ccc59174bb73bcd5",
+      "installed_tree_sha256": "fcb02f898263faa6cfef695dae8bd71fcf7bce906c1e49d74e3096670435332e"
+    },
+    {
+      "skill": "prioritize-architecture-debt",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": {
+        "source": "artifact.json",
+        "strict_structure": "passed",
+        "rows": 10,
+        "domain_checks": "not executed by collector"
+      },
+      "skill_snapshot_sha256": "cabb1cddd0c9793b8686cb7433645e8f4263209bdf1a5c7b2e3d3ed4803801f6",
+      "installed_tree_sha256": "d96f55eacf9a29509d873950649afdb4ac042194a1fec19a6e94e0acfa872ae2"
+    },
+    {
+      "skill": "production-engineering",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "cda52fc4c64237967b3c775b319c9a71d1dbdf5a0744cf2a01f50c954983e92a",
+      "installed_tree_sha256": "488afe8aa9546e8c104e94e8b2b0302a5508aa040809e4c805da7923a6a8a0dc"
+    },
+    {
+      "skill": "rate-limiting-strategy-design",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "5915ab4870e7a1a244d0848fc4255599b34cfedc64aad40a4b210f8c56ac5bb4",
+      "installed_tree_sha256": "a5bb1f47c8e4a97082bd0c4aad3291afb8d813759b3a1081e361f72486853770"
+    },
+    {
+      "skill": "receiving-code-review",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "b39f2ec65bdb3cfda06ab2f88c46533a8e55efd372becbba5917f51d44691bcb",
+      "installed_tree_sha256": "c8f2cc639508d8a7169740b308404bc88746ef526f877a3fb141b95bd670a1ba"
+    },
+    {
+      "skill": "review-architecture-outcomes",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "coordinating-assistant-resume",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": {
+        "source": "resumed-artifact.json",
+        "strict_structure": "passed",
+        "rows": 3,
+        "domain_checks": "not executed by collector"
+      },
+      "skill_snapshot_sha256": "5d293e7fca68b2a5cc7a9d9063bdb4acfab4adac0b420b3cfff2c7cd39b29620",
+      "installed_tree_sha256": "f7f7a26ec1f4ca9f310c0359debe5acde5552d3ffa374a05ea9af644ed66afa2"
+    },
+    {
+      "skill": "saga-pattern-for-distributed-transactions",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "aef22ef1874999efa4ac719616feeb91f7da61de4e66bd84e47e175884533497",
+      "installed_tree_sha256": "82a9d0d843f2f96639344f0845a23947bf8ab0c0f2ab575bb2149eab4bdf5088"
+    },
+    {
+      "skill": "scalability-distributed-systems",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "ccf68670a2425d1e6a87d8cee481e908ebed49befbb34d7a51318efe955a99b7",
+      "installed_tree_sha256": "1b3f177bbcd036d96359cf30789afc2ce16d9b87a8ff0b0cb3debabe1f69f8e7"
+    },
+    {
+      "skill": "security-architecture-review",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "00a1696e5c180dfdc772d7b977e58de15906205027bbd66bcc604d2f3cf5aa16",
+      "installed_tree_sha256": "e6aa95789c5f73ce72c2aa7ced1d60db73a59250a4b91fe3cfb4979406e9b896"
+    },
+    {
+      "skill": "security-by-design",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "65cbce01cdd5689fabd1d94d8857c28df6c9fd84bd717627404d954f02a1f268",
+      "installed_tree_sha256": "cb75301cedd70f616db029334bc7c9e78fb46ded5266d6e04627fb0bd2591438"
+    },
+    {
+      "skill": "sequence-diagram-authoring",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "3eb9cfc3e3f4adcf9961f38eafd9f49f4f3baa34d9ae779cf7721061f49f1f67",
+      "installed_tree_sha256": "285774ad713985cb21faea48c4e7fc0a324e437b91630a06caa42bdd42f71ecc"
+    },
+    {
+      "skill": "serverless-architecture-fit-assessment",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "0f543652d45b7a16a9c2aef9a0216537a70f0d3594e72d86f6c64d3268eb34ee",
+      "installed_tree_sha256": "93cd7e2b1fe7d107ac529aa97b33dac23f7b9926ba56d7f5cdea2a01d6336642"
+    },
+    {
+      "skill": "service-mesh-evaluation",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "0b2780d5d972693c190791deae1c3cc31abdfa3417bf5838ac2601d53e3fb57a",
+      "installed_tree_sha256": "aa98a0fa73fc9fc55121f0af5f40f03acd89a22820bc74c8fa9d9bcc8e3172e8"
+    },
+    {
+      "skill": "strangler-fig-migration-pattern",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "50feb5d323b71b22c0cb387e768ce2a41269a2e6383f21a059f513b8e8be6696",
+      "installed_tree_sha256": "ec2bdc0ec65145d5fcfd7c57eaeb77190edffd1445b272913b7b670480ae5ce3"
+    },
+    {
+      "skill": "system-context-diagram-authoring",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "d918e2c727a8f8e7095768ec9fcff17161d95e702b12320adfc49d5c023a85d0",
+      "installed_tree_sha256": "e58643fc9b5ed1a4aaf886cd43eb4342723e092bd566412a29d5332308732fc8"
+    },
+    {
+      "skill": "systematic-debugging",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "33741213fe0b75b596dd35f87fec9efe0455338f2e656b54f25afeb76c742348",
+      "installed_tree_sha256": "554aff73835e1f3a769459eed397cd7e5180a575682f3895d0792ce5764e23dc"
+    },
+    {
+      "skill": "technology-radar-evaluation",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "coordinating-assistant-resume",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "5700871ad1e965d10a7e77a2db409cde326ddc2351d1815ac1c6dbc4f56dd1ab",
+      "installed_tree_sha256": "72af51c4ac29682e3ee571bb397d470b7feb47dbb3176871238f279b5def7a05"
+    },
+    {
+      "skill": "test-driven-development",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "coordinating-assistant-resume",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "23d341511feb69360110feb8f50aba6d0f5466301cb60d135fe6586bf5d8750b",
+      "installed_tree_sha256": "258f7bf56b0a1b36fc4004491afaa017d51744b4a6814a3961ebbe9e7c340717"
+    },
+    {
+      "skill": "validate-architecture-hypotheses",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "3422d0c8d6273b1482150f2a3998cf3f27ca6f63dbb90779114ef10241216172",
+      "installed_tree_sha256": "fb464173113089ebbeafe3609263c8eaab1b37a5ea2e312d3ee0d6eabf1629c4"
+    },
+    {
+      "skill": "vendor-lock-in-risk-assessment",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "f7901bccb8acd438b05b8cdb3f558aa351e01d83c46637ff1075690edd9fe768",
+      "installed_tree_sha256": "7c4e4d5f76c0a45b2db3ef9cda7f72c2ac7ad0103867ba21d790c69090a8656c"
+    },
+    {
+      "skill": "verification-before-completion",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "coordinating-assistant-resume",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "8971496a935b959943c48543c5df5dc688d49b985507334957307c7a45b50b06",
+      "installed_tree_sha256": "c76db0fc529dd141fc8af727eeacfaa75bcf65e2a35af81b87361b8e9db11cba"
+    },
+    {
+      "skill": "verify-java-architecture-rules",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "grouped-agent",
+        "counterexample.md": "grouped-agent"
+      },
+      "native_artifact": {
+        "source": "source.json",
+        "strict_structure": "passed",
+        "rows": 5,
+        "domain_checks": "not executed by collector"
+      },
+      "skill_snapshot_sha256": "171d70e3293e6344e4ba7cb2d1b304b41d783bbb2b62c9765c38537207b556bd",
+      "installed_tree_sha256": "f43e02c6ffc6c5d5364725064507093720abd7ec30d405772537d1aa88cf157c"
+    },
+    {
+      "skill": "zero-downtime-deployment-architecture",
+      "task_files": {
+        "normal.md": true,
+        "missing-information.md": true,
+        "counterexample.md": true
+      },
+      "response_files_complete": true,
+      "domain_review": "Coordinating-assistant review; not independently certified.",
+      "normal_author": "grouped-agent",
+      "edge_authors": {
+        "missing-information.md": "coordinating-assistant-resume",
+        "counterexample.md": "coordinating-assistant-resume"
+      },
+      "native_artifact": null,
+      "skill_snapshot_sha256": "1d2902de12c8a282cc50eaf1dab1ba6f1c5d5b39a8b13dbc00f00c1c00b7d8cb",
+      "installed_tree_sha256": "5fc1ebb6fce93d7bbe55ba1f49e8f9a8a9bad0a3a22716ab2aa8710e28e25f45"
+    }
+  ]
+}

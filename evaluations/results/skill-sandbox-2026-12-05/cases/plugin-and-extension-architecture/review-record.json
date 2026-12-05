@@ -1,0 +1,18 @@
+{
+  "skill": "plugin-and-extension-architecture",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "grouped-agent",
+    "counterexample.md": "grouped-agent"
+  },
+  "native_artifact": null,
+  "skill_snapshot_sha256": "d27fd3523a20530bc05740932409f04686b4f8bfa5d17e94ccc59174bb73bcd5",
+  "installed_tree_sha256": "fcb02f898263faa6cfef695dae8bd71fcf7bce906c1e49d74e3096670435332e"
+}

@@ -1,7 +1,13 @@
 ---
 name: caching-layer-architecture
-description: "Designs multi-tier caching (client, CDN, application, database) with an explicit invalidation strategy per tier, so caches speed the system up without serving stale or inconsistent data. Use when latency or database load is a problem, or when an existing cache is causing subtle staleness bugs."
+description: Designs multi-tier caching (client, CDN, application, database) with an explicit invalidation strategy
+  per tier, so caches speed the system up without serving stale or inconsistent data. Use when latency or database
+  load is a problem, or when an existing cache is causing subtle staleness bugs.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Caching Layer Architecture
 

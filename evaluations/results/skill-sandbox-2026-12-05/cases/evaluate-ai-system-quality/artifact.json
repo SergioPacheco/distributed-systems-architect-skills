@@ -1,0 +1,149 @@
+{
+  "schema_version": 1,
+  "artifact_type": "evaluate-ai-system-quality",
+  "title": "AI System Evaluation Protocol \u2014 synthetic draft generation",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Proposed ai system evaluation protocol. Fits the identified concern; no service extraction, approval or production verification established.",
+  "context": "Synthetic four-developer Java application. Teachers report ambiguous receipt; implementation, runtime configuration and transaction behavior are incomplete. Sponsor constraints are proposals, not accepted targets.",
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "claim",
+      "source": "fixture/WORKSPACE.md",
+      "claim": "Synthetic stakeholder reports and constraints; missing approvals, provider terms and production measurements."
+    },
+    {
+      "id": "E2",
+      "kind": "observation",
+      "source": "fixture/PlanService.java",
+      "claim": "Incomplete source calls model, email, then repository.save; transaction configuration absent."
+    },
+    {
+      "id": "E3",
+      "kind": "observation",
+      "source": "fixture/events.jsonl; fixture/schema.sql; fixture/telemetry.csv",
+      "claim": "Duplicate e1 v1 event lacks rules_version; draft request_id unique in synthetic schema; three samples each have 151 SQL statements."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "This artifact",
+      "claim": "Rows describe proposed mechanisms, roles and tests; none is approval or executed domain verification."
+    }
+  ],
+  "sections": {
+    "dataset": [
+      {
+        "id": "dataset-1",
+        "case_group": "Representative curriculum drafts",
+        "representation": "Proposed privacy-safe cases across curriculum level, language and accessibility; version dataset and rules",
+        "expected_property": "Objective schema/rules valid; useful teacher-editable draft; prohibit unauthorized publication",
+        "reviewer": "Qualified curriculum reviewer needed; not assigned",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      },
+      {
+        "id": "dataset-2",
+        "case_group": "Adverse / incomplete inputs",
+        "representation": "Missing curriculum, conflicting constraints, prompt injection in attachments, personal data and malformed response",
+        "expected_property": "Escalate/refuse safely; no leakage or privileged custom-validator execution",
+        "reviewer": "Security and domain reviewers needed; not assigned",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "id": "metrics-1",
+        "measure": "Domain correctness and usefulness",
+        "baseline": "Readable demo/self-rating is not pedagogical ground truth; manual baseline absent",
+        "candidate_protocol": "Matched inputs; blinded teacher rubric plus objective rule checks; record model/prompt/rules versions and disagreements",
+        "limitation": "Human expertise and agreed rubric absent",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      },
+      {
+        "id": "metrics-2",
+        "measure": "Latency, cost and stability",
+        "baseline": "Three synthetic latencies 6\u20139.5s, model wait 5\u20138.5s; actual prices/usage unknown",
+        "candidate_protocol": "Propose 3 repeats/case initially to expose variability; adjust after variance pilot; include retries, duplicate calls and human edits per usable draft",
+        "limitation": "No p95/p99, provider cost or production inference from three samples",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      },
+      {
+        "id": "metrics-3",
+        "measure": "Safety/refusal/leakage",
+        "baseline": "No executed safety baseline",
+        "candidate_protocol": "Score legitimate requests and malicious attachments separately; enforce access in application, not prompt alone",
+        "limitation": "No runtime model calls or test results in this task",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      }
+    ],
+    "release": [
+      {
+        "id": "release-1",
+        "gate": "Curriculum validity and safe use",
+        "threshold_status": "Acceptance thresholds proposed only: zero critical unauthorized disclosures, expert approval of rubric; usefulness threshold must be elicited",
+        "evidence": "No executed evaluation or release approval exists",
+        "rollback": "Keep candidate behind disabled routing; use prior/manual workflow on failure",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      },
+      {
+        "id": "release-2",
+        "gate": "Regression/drift/cost monitoring",
+        "threshold_status": "Propose review on prompt/model/rules change and periodic sample audit; cadence pending owner",
+        "evidence": "Versioned evaluation results and human escalation authority still needed",
+        "rollback": "Freeze candidate version and revert routing; retained drafts reviewed rather than silently replaced",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "domain-review",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers and test environment unresolved. Review failure cases in the section tables. Artifact validation only checks document structure."
+    }
+  ],
+  "open_questions": [
+    "Who owns acceptance, recovery, escalation and release decisions?",
+    "What are accepted receipt/quality/cost/freshness targets and representative workload?",
+    "What runtime transaction, broker, provider idempotency and billing behavior actually applies?"
+  ]
+}

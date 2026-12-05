@@ -1,7 +1,14 @@
 ---
 name: database-per-service-design
-description: "Designs data ownership so each service owns its own schema/database exclusively, with all cross-service data access going through APIs or events instead of shared tables. Use when decomposing a monolith's shared database, when two services are coupled through direct table access, or when one service's schema migration is blocked by another team's queries against its tables."
+description: Designs data ownership so each service owns its own schema/database exclusively, with all cross-service
+  data access going through APIs or events instead of shared tables. Use when decomposing a monolith's shared database,
+  when two services are coupled through direct table access, or when one service's schema migration is blocked by
+  another team's queries against its tables.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Database-Per-Service Design
 

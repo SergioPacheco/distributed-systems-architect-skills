@@ -1,7 +1,13 @@
 ---
 name: idempotency-design-for-apis
-description: "Designs APIs and message handlers so retries and duplicate deliveries produce the same result instead of duplicate side effects, using idempotency keys and a dedup store where operations aren't naturally idempotent. Use when a client-facing write endpoint, payment flow, or message consumer must be safe under at-least-once delivery."
+description: Designs APIs and message handlers so retries and duplicate deliveries produce the same result instead
+  of duplicate side effects, using idempotency keys and a dedup store where operations aren't naturally idempotent.
+  Use when a client-facing write endpoint, payment flow, or message consumer must be safe under at-least-once delivery.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Idempotency Design for APIs
 

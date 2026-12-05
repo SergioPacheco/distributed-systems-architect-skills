@@ -1,0 +1,23 @@
+{
+  "skill": "map-business-capabilities",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "coordinating-assistant-resume",
+    "counterexample.md": "coordinating-assistant-resume"
+  },
+  "native_artifact": {
+    "source": "source.json",
+    "strict_structure": "passed",
+    "rows": 11,
+    "domain_checks": "not executed by collector"
+  },
+  "skill_snapshot_sha256": "fc05a542942c57292b2d836873dc751f0229898bbb13573860c65d226e031de8",
+  "installed_tree_sha256": "ee28af8fab81c0116c31fc74332e9ee611010c1c1e1d745d3f8684de0f8ee67f"
+}

@@ -29,11 +29,16 @@ def write_new(path, text):
         file.write(text)
 
 
-def skeleton(schema, title):
-    return {'schema_version': 1, 'artifact_type': schema['skill'], 'title': title,
+def skeleton(schema, title, seed_rows=False):
+    data = {'schema_version': 1, 'artifact_type': schema['skill'], 'title': title,
             'status': 'draft', 'fictional': False, 'summary': 'UNKNOWN', 'context': 'UNKNOWN',
             'evidence': [], 'sections': {s['id']: [] for s in schema['sections']},
             'checks': [], 'open_questions': ['Identify missing evidence, owners and acceptance criteria.']}
+    if seed_rows:
+        for i, section in enumerate(schema['sections']):
+            data['sections'][section['id']] = [{'id': f'ROW-{i+1}',
+                **{column: 'UNKNOWN' for column in section['columns']}, 'evidence_ids': []}]
+    return data
 
 
 def validate(data, schema, strict=False):
@@ -167,6 +172,8 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     sub = parser.add_subparsers(dest='command', required=True)
     init = sub.add_parser('init'); init.add_argument('--output', required=True); init.add_argument('--title', required=True)
+    init.add_argument('--seed-rows', action='store_true', help='Show field names with UNKNOWN values; strict completeness still fails')
+    sub.add_parser('describe', help='Print this skill artifact field contract')
     for name in ['render', 'validate']:
         cmd = sub.add_parser(name); cmd.add_argument('--input', required=True); cmd.add_argument('--strict', action='store_true')
         if name == 'render': cmd.add_argument('--output', required=True)
@@ -175,12 +182,15 @@ def main(argv=None):
     schema_path = Path(__file__).resolve().parents[1] / 'references' / 'artifact-schema.json'
     try:
         schema = load_json(schema_path)
+        if args.command == 'describe':
+            print(json.dumps(schema, indent=2)); return 0
         if args.command == 'init':
-            write_new(args.output, json.dumps(skeleton(schema, args.title), indent=2) + '\n'); return 0
+            write_new(args.output, json.dumps(skeleton(schema, args.title, args.seed_rows), indent=2) + '\n'); return 0
         data = load_json(args.input)
         errors = validate(data, schema, strict=args.strict)
         if args.command == 'validate':
-            if args.report: write_new(args.report, json.dumps({'valid': not errors, 'scope': 'structure-only; evidence authenticity not checked', 'errors': errors}, indent=2) + '\n')
+            if args.report: write_new(args.report, json.dumps({'valid': not errors, 'scope': 'structure-only; evidence authenticity not checked', 'errors': errors,
+                'completeness_issues': validate(data, schema, strict=True)}, indent=2) + '\n')
         if errors:
             print('\n'.join(errors), file=sys.stderr); return 1
         if args.command == 'render': write_new(args.output, render(data, schema))

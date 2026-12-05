@@ -1,0 +1,18 @@
+{
+  "skill": "security-architecture-review",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "grouped-agent",
+    "counterexample.md": "grouped-agent"
+  },
+  "native_artifact": null,
+  "skill_snapshot_sha256": "00a1696e5c180dfdc772d7b977e58de15906205027bbd66bcc604d2f3cf5aa16",
+  "installed_tree_sha256": "e6aa95789c5f73ce72c2aa7ced1d60db73a59250a4b91fe3cfb4979406e9b896"
+}

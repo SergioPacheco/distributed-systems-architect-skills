@@ -1,0 +1,905 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "skills/ai-system-architecture/references/usage-contract.md",
+      "sha256": "4ce9f81b411e9ecc072bc5651cd3ce311f2ade4686c5bbf359ea61320904d9f6",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/ai-system-architecture/assets/response-template.md",
+      "sha256": "6e0ae5de9dddfd9a389de31c5c1da18b3120425802108ec76db710b678817a44",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/ai-system-architecture/LICENSE",
+      "sha256": "352e854df64d88fe988b971a00a7918450061bd35befa614dfca7488de7d53aa",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/api-domain-architecture/references/usage-contract.md",
+      "sha256": "073e3ffaca107b38a06f37c051497d4635a289769ee6a887e3a31e19d5cddef2",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/api-domain-architecture/assets/response-template.md",
+      "sha256": "56043397b13997827d6ee3db7dc9c817e9b79873f4f2751abbe8a3490a9dd730",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/api-domain-architecture/LICENSE",
+      "sha256": "352e854df64d88fe988b971a00a7918450061bd35befa614dfca7488de7d53aa",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/api-gateway-design/references/usage-contract.md",
+      "sha256": "b410cc63a85f9a541ba0453a398ea16955b5a27f31fe7f0268d3617fb3b3a7a3",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/api-gateway-design/assets/response-template.md",
+      "sha256": "1931a979f1f55cfa4ed95429a06f1a386fedc57873d13846fae1ff2c753fea0c",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/api-gateway-design/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/api-versioning-strategy/references/usage-contract.md",
+      "sha256": "8e86a0f2b24522b455763d86020ac831af64109c45a7f633277c686e567a0555",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/api-versioning-strategy/assets/response-template.md",
+      "sha256": "4ab54ad7e6926bf88dae28b746864f4e7680b2681c6647cb530f196801c6ba7c",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/api-versioning-strategy/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/architecture-decision-framework/references/usage-contract.md",
+      "sha256": "af766515c8572e83ee8d5f60176cf93d1291afb8d0c87874a01ab907fb8aa725",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/architecture-decision-framework/assets/response-template.md",
+      "sha256": "355898e9b2ff8699df2c4a175ef08e1e2051c1900ae100df34bd323cd3701906",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/architecture-decision-framework/LICENSE",
+      "sha256": "352e854df64d88fe988b971a00a7918450061bd35befa614dfca7488de7d53aa",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/architecture-decision-record-authoring/references/usage-contract.md",
+      "sha256": "9acda51cba1228905029e6413588ab3737e0506d89e3cdb048153f297578312b",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/architecture-decision-record-authoring/assets/response-template.md",
+      "sha256": "64859de9c7d891e7c289b6facc7ba0db155e5d2e19985fa15868b82dd545b51a",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/architecture-decision-record-authoring/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/architecture-fitness-function-design/references/usage-contract.md",
+      "sha256": "5ba8b0efdc5684dfc4e3bd8250174f3568ad3f89fe288a2eed5eb35b99f84cbb",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/architecture-fitness-function-design/assets/response-template.md",
+      "sha256": "56e4de15a75c83d39c1b1d44b677a7ef305e80114d4beadd4a281446e726a924",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/architecture-fitness-function-design/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/architecture-principles/references/usage-contract.md",
+      "sha256": "4c67e4c19cfff1e7c2214a905eeedaa572fff04bf3d58ffa176d082408a15f21",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/architecture-principles/assets/response-template.md",
+      "sha256": "a926c5902068dd9caa6a61209c24d6d79589622386b3b20f01f23f8332d36b3f",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/architecture-principles/LICENSE",
+      "sha256": "352e854df64d88fe988b971a00a7918450061bd35befa614dfca7488de7d53aa",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/architecture-review/references/usage-contract.md",
+      "sha256": "ec42427b778d03fbdaca867dc680552efd41c840e7e302320f9033239c6f7453",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/architecture-review/assets/response-template.md",
+      "sha256": "c95815fde2a620a65e66c802eda573ba9bf64c42888e339dfb9bc4f5766d09f6",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/architecture-review/LICENSE",
+      "sha256": "352e854df64d88fe988b971a00a7918450061bd35befa614dfca7488de7d53aa",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/architecture-review-board-prep/references/usage-contract.md",
+      "sha256": "880c0a180f947821e9821c77ee319107eded0efa6d6113a23513abc493418075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/architecture-review-board-prep/assets/response-template.md",
+      "sha256": "8ddf5d5b78fccd3379dfd00a8b92ffaf6bd7092039aab422ed2c920aade2c509",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/architecture-review-board-prep/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/async-messaging-architecture/references/usage-contract.md",
+      "sha256": "49cf9227e1042f43c5e81053506e2f37aa64a55f52b846e0008ee9a3c50f1831",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/async-messaging-architecture/assets/response-template.md",
+      "sha256": "58fad158e5b0faa48340cd0fc6f697966c68eb9152e7ca66d670d329591f9723",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/async-messaging-architecture/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/backward-compatibility-strategy/references/usage-contract.md",
+      "sha256": "2f66e468c93ca978c01b2d08277d33c66c67470f3f9b0789e8415dfc19c57ca1",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/backward-compatibility-strategy/assets/response-template.md",
+      "sha256": "554dcbbcb5cb665530ad3028f9d5047e49b2a54bc60277598adfc993ec6782f9",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/backward-compatibility-strategy/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/batch-processing-pipeline-design/references/usage-contract.md",
+      "sha256": "8dd02eb170be6985dc5bdedd4aa6631c5c2703f3b5f91eb7e0fe335d646e3c49",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/batch-processing-pipeline-design/assets/response-template.md",
+      "sha256": "7ffacb45f4a3264001afa0ca1e54ebccd47df91dca100c71f317a03b98a59196",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/batch-processing-pipeline-design/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/build-vs-buy-decision-framework/references/usage-contract.md",
+      "sha256": "447e9bbdd0ff1c353cc4b6302da563e0cd3579bb21d6468dd89ea73477a22483",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/build-vs-buy-decision-framework/assets/response-template.md",
+      "sha256": "ed59c064097f9d5f6eb04371178d66c9087a7cadffc52e1993ead5631250f147",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/build-vs-buy-decision-framework/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/c4-model-diagramming/references/usage-contract.md",
+      "sha256": "709a62a5fa896bfb0e39887359b2e4e864af4738647c2cfc98c865d820eee2db",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/c4-model-diagramming/assets/response-template.md",
+      "sha256": "5a20ab5a00805285dcf3383fe7122c8b005d6b1372709308a6221d5c2b1516b6",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/c4-model-diagramming/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/caching-layer-architecture/references/usage-contract.md",
+      "sha256": "85c05b748f8ae669fff5e8d5d1c802c1d4ca6c2f227bae3fb209028aca9cb668",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/caching-layer-architecture/assets/response-template.md",
+      "sha256": "4429626e690b8bb55bb519e36160f5603a800de0b35e8447ad262d9642c04f76",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/caching-layer-architecture/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/capacity-planning-and-scaling-model/references/usage-contract.md",
+      "sha256": "ef7c6449f977427e5f20c6cbdd12e309fd2a0e9c71bc8a73a70a292d6427e396",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/capacity-planning-and-scaling-model/assets/response-template.md",
+      "sha256": "a61641d549a48ad3a8b08ed2fde7ae412e37bc2052b8f3650a9fae2c4f261655",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/capacity-planning-and-scaling-model/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/circuit-breaker-pattern-design/references/usage-contract.md",
+      "sha256": "dfbc76d0b75e9faeef018dba56c0915b8ade49a8126b51e9a6e40ed16324d1fd",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/circuit-breaker-pattern-design/assets/response-template.md",
+      "sha256": "b4accc897d3188498305f0946bc50270555661aba3b82b0f5325237a35601bfd",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/circuit-breaker-pattern-design/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/codebase-architecture/references/usage-contract.md",
+      "sha256": "bf488584406492c1742cffc032cbc3c86cccb652567c6a115ae47520a3e0b155",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/codebase-architecture/assets/response-template.md",
+      "sha256": "19e9f3a86ae613bcb06014aa4ca2858aab058caab3446f25a250cfcc1d1d2461",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/codebase-architecture/LICENSE",
+      "sha256": "352e854df64d88fe988b971a00a7918450061bd35befa614dfca7488de7d53aa",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/context-engineering/references/usage-contract.md",
+      "sha256": "41bddedc317e35f8caa304784e4381fc51fc34c57196dcd608e9e32e545d93b5",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/context-engineering/assets/response-template.md",
+      "sha256": "362c31b7ee50127a1005bbff8f740582c34493185d2502ed682fa76b3893aba6",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/context-engineering/LICENSE",
+      "sha256": "352e854df64d88fe988b971a00a7918450061bd35befa614dfca7488de7d53aa",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/cost-aware-architecture-design/references/usage-contract.md",
+      "sha256": "85954f950014a3c3f24e7f351f5d54bffd79781f940b17c7c10c3baa34917cf1",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/cost-aware-architecture-design/assets/response-template.md",
+      "sha256": "49afc54613260f0d02a51b7b9c258d5a5a4066bce7c668016f3a26c5307e89f4",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/cost-aware-architecture-design/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/cqrs-pattern-application/references/usage-contract.md",
+      "sha256": "3161bf408f10f9c5b33a1fe9dcf05b4d77f21ab441e768135607cdc7759972a4",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/cqrs-pattern-application/assets/response-template.md",
+      "sha256": "bb097f0e779887282607b70ca88213721173882e36090ddaebc597d979a81ccf",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/cqrs-pattern-application/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/data-consistency-model-selection/references/usage-contract.md",
+      "sha256": "9d23523a8f084575ff307124973f64ee48b58b29622d7c7cc8c4f43533eadfa1",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/data-consistency-model-selection/assets/response-template.md",
+      "sha256": "687f4c31b16c1be1acb915129e10b6f231660f45204263ed243c7857ecf840fe",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/data-consistency-model-selection/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/data-lake-vs-warehouse-architecture-choice/references/usage-contract.md",
+      "sha256": "39c2250cb667927510b4c9a0fc5a07009b7ccc5452e13a9dbf23a0b91278b153",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/data-lake-vs-warehouse-architecture-choice/assets/response-template.md",
+      "sha256": "41e6979c61c6b1113e6aff51564d7d322a3345a9947d9e9a79a61d7a20a8962a",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/data-lake-vs-warehouse-architecture-choice/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/database-intelligence/references/usage-contract.md",
+      "sha256": "6623d4edd66d0705aa64e3c689cb4a1161fb728f10ff86b6934f807c45ab45b8",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/database-intelligence/assets/response-template.md",
+      "sha256": "4f7c6eafb6a950aec1681fdbf763866c823696c5b31533a4428125dc6a2413ad",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/database-intelligence/LICENSE",
+      "sha256": "352e854df64d88fe988b971a00a7918450061bd35befa614dfca7488de7d53aa",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/database-per-service-design/references/usage-contract.md",
+      "sha256": "ca627f025ff8b5f7457c1b91d6004027326407c04f5c94c34d157bf9327ca12a",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/database-per-service-design/assets/response-template.md",
+      "sha256": "f4993394776029b29da7abfd4b433142b79ba3eabd12b79354d3a954d345dce1",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/database-per-service-design/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/disaster-recovery-architecture-planning/references/usage-contract.md",
+      "sha256": "a9910b7db6ea5b6d8fc0d60bee9f2066660f38488e87ff60285c3c5edb739d3f",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/disaster-recovery-architecture-planning/assets/response-template.md",
+      "sha256": "46425c9c8781f3f46f1f92ccbba71d362d2d6f3a5d05993b457c76f19b1ca745",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/disaster-recovery-architecture-planning/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/domain-driven-design-context-mapping/references/usage-contract.md",
+      "sha256": "d96c95ae273ea6ba8c49380a81e2b16b4ad42a94b338ce4b2425e5295f6f8a57",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/domain-driven-design-context-mapping/assets/response-template.md",
+      "sha256": "c438164b9babd02646256587b8a740ffe7087f41fc36594044a659c9355d2d27",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/domain-driven-design-context-mapping/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/event-driven-architecture-design/references/usage-contract.md",
+      "sha256": "df4d9c65783cbc193def6289606eb7e54116d7877fb590e80937414c7f10269f",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/event-driven-architecture-design/assets/response-template.md",
+      "sha256": "ab5b7079f35ab3bb12def216d9c4dc5fa900f4cb1b1ac919a884fe8bf5e7ae24",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/event-driven-architecture-design/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/grpc-vs-rest-vs-graphql-decision/references/usage-contract.md",
+      "sha256": "f2657d609bf4881c043752bd6f084caca592a18a89a73b591be538646fa18c74",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/grpc-vs-rest-vs-graphql-decision/assets/response-template.md",
+      "sha256": "b0c99072ef07e3ace14ea42302b694a0b5be024930b1a1ab034280234984e3a7",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/grpc-vs-rest-vs-graphql-decision/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/hexagonal-architecture-design/references/usage-contract.md",
+      "sha256": "a7a17e8ad6cdc61143786dbb0f9866903330e4f42c0502c63a97b0a98fd0fa71",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/hexagonal-architecture-design/assets/response-template.md",
+      "sha256": "23e6a7a487d7b87bad8cf032b93f2b0a003a55fae9290bdb5c54bd05777821a3",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/hexagonal-architecture-design/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/high-availability-architecture-design/references/usage-contract.md",
+      "sha256": "e11e2126cad6eed76409bd8ffdc2ce6e491187b535de3960b8e815a992ae26b9",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/high-availability-architecture-design/assets/response-template.md",
+      "sha256": "05d4f51c336e60f01853887d5138714dd222edcc5bb277774ee9640c945c9674",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/high-availability-architecture-design/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/idempotency-design-for-apis/references/usage-contract.md",
+      "sha256": "efa33d347d1d16115cc9c4d59af4c41dad3ac07ea0867c0de82530d0ec0401ee",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/idempotency-design-for-apis/assets/response-template.md",
+      "sha256": "df0ee72013bd831e4d13d6509bc0dace58caeb4a7266f55dd5c64c4d6a10100a",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/idempotency-design-for-apis/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/layered-architecture-design/references/usage-contract.md",
+      "sha256": "39c254f7d1ebf04c884623a56b25f2bb1511345ac03edb22178435f9260518fd",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/layered-architecture-design/assets/response-template.md",
+      "sha256": "f78d9d433969bfd3505cc5585b59cea7751bdf1dd7c60d9bbf772f4cce976ac7",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/layered-architecture-design/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/legacy-integration-adapter-design/references/usage-contract.md",
+      "sha256": "75414619cc029acea766bfbf108a9936c4f6cf4477da8d2ef18e19501e8d8d5a",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/legacy-integration-adapter-design/assets/response-template.md",
+      "sha256": "99eb4a131b5ab9382f92630b63344a5a7417aaf9c3d5344bddfb444b84b2509c",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/legacy-integration-adapter-design/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/microservices-decomposition/references/usage-contract.md",
+      "sha256": "fce423924866d8f59b5d54556f514cf21abd77f73b1a8607a7c5ec41491fb998",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/microservices-decomposition/assets/response-template.md",
+      "sha256": "c6ba1f2d037752cf590a248bed5c8216387d58337377831e67b3c65636963b2c",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/microservices-decomposition/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/monolith-to-microservices-migration-plan/references/usage-contract.md",
+      "sha256": "e2b953ac0ba02ca47260f7f2691ef31a0f48ed3d8b5e89286cf4b1f903a8e176",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/monolith-to-microservices-migration-plan/assets/response-template.md",
+      "sha256": "1f142bacce2b35800343f13995e210068e072695fc7b8324b1f6ee3c07074ab4",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/monolith-to-microservices-migration-plan/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/multi-region-deployment-architecture/references/usage-contract.md",
+      "sha256": "8ae72a7f730f2085255caefbdc7e5a4785971240b346b024340680d945f828ec",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/multi-region-deployment-architecture/assets/response-template.md",
+      "sha256": "8bb2202560463cc92529ae9455e167288ac6c6d5a889bf0220d8006622020c1e",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/multi-region-deployment-architecture/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/multi-tenant-architecture-design/references/usage-contract.md",
+      "sha256": "c304d13272335a2f2fbec335c5565e0c2c26d483250db95b8443316014491690",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/multi-tenant-architecture-design/assets/response-template.md",
+      "sha256": "a9a40cc5aefaa8d8cf49d0b414ac3fefc6b6602b6b51dc2a42cc52d7a48183fa",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/multi-tenant-architecture-design/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/nfr-to-architecture-mapping/references/usage-contract.md",
+      "sha256": "2ec058fa64a21b881b49aab9848b8e63221940238f4e5a7888baa5dcacec998d",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/nfr-to-architecture-mapping/assets/response-template.md",
+      "sha256": "196ab01810d0879657954445cfb85dd4a18b575cdcdd5479183c8acde6333937",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/nfr-to-architecture-mapping/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/observability-architecture-design/references/usage-contract.md",
+      "sha256": "3c077156921994de5e8034813fc2c08bc022d7287efcebeed13988b6c73004f4",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/observability-architecture-design/assets/response-template.md",
+      "sha256": "046c607824eaaa1ab4be5aa37b1a286b066508ed6045e0d20be09e21cf992559",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/observability-architecture-design/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/plugin-and-extension-architecture/references/usage-contract.md",
+      "sha256": "8203162f0f5478758e7cf2f2add5200ef7360407bb8736f23eae445cc209206f",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/plugin-and-extension-architecture/assets/response-template.md",
+      "sha256": "3465564691917e6cb323f97970cc3e236d2017f8985904b25c6f3548689a3948",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/plugin-and-extension-architecture/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/production-engineering/references/usage-contract.md",
+      "sha256": "098c72baa3aee1e2503ffd8dae84e40a7dd15f91f117f0e880850e6f093ea1c6",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/production-engineering/assets/response-template.md",
+      "sha256": "b93dcef3e572c92110a6d9e80416c1c6ea7f8bdc0369448cc0e7313b766674ad",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/production-engineering/LICENSE",
+      "sha256": "352e854df64d88fe988b971a00a7918450061bd35befa614dfca7488de7d53aa",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/rate-limiting-strategy-design/references/usage-contract.md",
+      "sha256": "121f6d4d705fc67c64c5e91549d3ebfee619c2387a88204293ac77508590099b",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/rate-limiting-strategy-design/assets/response-template.md",
+      "sha256": "ff0d3a3d5694dafbbed146cafc9086089b4f9d53173bf598883ec1d598e906df",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/rate-limiting-strategy-design/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/receiving-code-review/references/usage-contract.md",
+      "sha256": "5a45d88876641fe4c23e54af72de620069c1c23be4ae7bffb89a408de0cd997f",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/receiving-code-review/assets/response-template.md",
+      "sha256": "ea53bc0efd9f324d81a2fffce40aa2bd5758921597f771454926eb209cd6d6ba",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/receiving-code-review/LICENSE",
+      "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/saga-pattern-for-distributed-transactions/references/usage-contract.md",
+      "sha256": "e15649790a5cc2a1319b85b69ddc3df8c7ea715b446cca9e06f45fbf26778987",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/saga-pattern-for-distributed-transactions/assets/response-template.md",
+      "sha256": "45aa6400074f0c002861faece6457e26f7ecd944b2d461a0f528009a06f78875",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/saga-pattern-for-distributed-transactions/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/scalability-distributed-systems/references/usage-contract.md",
+      "sha256": "24d18577ac53bb0e7f7252e8d288d453588c57823833dfe1426c34fe6c316806",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/scalability-distributed-systems/assets/response-template.md",
+      "sha256": "7ae8d19ddbf89eaaabf62526b3a97c9d9e05f16de3f316d9637258522b6440a0",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/scalability-distributed-systems/LICENSE",
+      "sha256": "352e854df64d88fe988b971a00a7918450061bd35befa614dfca7488de7d53aa",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/security-architecture-review/references/usage-contract.md",
+      "sha256": "a1e3f245c8eec8c7ce7171054bf49a18f005eb3a2d2a194083d9c48ab3cc27f9",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/security-architecture-review/assets/response-template.md",
+      "sha256": "d6674c22554da7e3f2da8d05f7e25419414968da9acf79836aad6cace9592a2e",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/security-architecture-review/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/security-by-design/references/usage-contract.md",
+      "sha256": "a86aa38977b11cf8e76f77cfe84a1643f6d44a18d6afcd8b074b671d912bb041",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/security-by-design/assets/response-template.md",
+      "sha256": "dbf1f9302bd8fd55904dce26f51a9e30ecf30c85f3edf2ae7e27fca115c06412",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/security-by-design/LICENSE",
+      "sha256": "352e854df64d88fe988b971a00a7918450061bd35befa614dfca7488de7d53aa",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/sequence-diagram-authoring/references/usage-contract.md",
+      "sha256": "86d6de23beb1d6910ec120c037994d0473ddeb3b025c772297674422b5ac6701",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/sequence-diagram-authoring/assets/response-template.md",
+      "sha256": "9727dd0454914b17efa7ad5482c94cd19db46c04210e8cb286acd6b0749ec12c",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/sequence-diagram-authoring/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/serverless-architecture-fit-assessment/references/usage-contract.md",
+      "sha256": "79570edf97eafd1babc5b1d886b98d28c3f966976afe31bda7a8841ef574f978",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/serverless-architecture-fit-assessment/assets/response-template.md",
+      "sha256": "0c128ca122ab8849d8c4925de0f624416f690aabdda334f076eab4be531087bf",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/serverless-architecture-fit-assessment/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/service-mesh-evaluation/references/usage-contract.md",
+      "sha256": "109378757d933fb140a03190bf91c0daf5b6045c5c16e13cae0565202b901623",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/service-mesh-evaluation/assets/response-template.md",
+      "sha256": "4a2d0c23f5c1ac3bfcbf5a516883ad67519035d24d606b2fd9bff6eaf6dc4f01",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/service-mesh-evaluation/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/strangler-fig-migration-pattern/references/usage-contract.md",
+      "sha256": "7cfd0b8244f7153a832ee75a6d1bb37aaf26ee670d929745b30742374932445e",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/strangler-fig-migration-pattern/assets/response-template.md",
+      "sha256": "b28b84a7ac09beb333b3377c2c279f718413fc2d3d4b27afa3eee87b897cac5b",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/strangler-fig-migration-pattern/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/system-context-diagram-authoring/references/usage-contract.md",
+      "sha256": "3576a0535950b999d0ef5552ee20838c5dece5cdbf89285453041ba1b65b41e7",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/system-context-diagram-authoring/assets/response-template.md",
+      "sha256": "43f747c950b525805b01763e1882871d1b00254ed97e8753e3ecb591faef5c85",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/system-context-diagram-authoring/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/systematic-debugging/references/usage-contract.md",
+      "sha256": "9fe30a5fd218b9f6f77f92d9e55dc8c09c023e78b470019ab3f003ca995f5f8b",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/systematic-debugging/assets/response-template.md",
+      "sha256": "5784910c806ae4851c82c03c7f38d4f26a5f6c62ef86f3c71c21bb035b56c147",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/systematic-debugging/LICENSE",
+      "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/technology-radar-evaluation/references/usage-contract.md",
+      "sha256": "809c4c86e9dcb4d0f442811738c13f99a9d5b6e5ac5b1c691852901dcbb77de9",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/technology-radar-evaluation/assets/response-template.md",
+      "sha256": "28f0553b201d60a5c5b332b35bd861f356505ee543a9e7239d9a71205b1b3927",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/technology-radar-evaluation/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/test-driven-development/references/usage-contract.md",
+      "sha256": "c573ece4f7ff0a7e3e7c396874f46468bf71eb22c3a732f7f55285e0304b021f",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/test-driven-development/assets/response-template.md",
+      "sha256": "a46819b35f92bfdb81a92f5e2451c23d0b74e8451c81d78f3334cacb68ba71a6",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/test-driven-development/LICENSE",
+      "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/vendor-lock-in-risk-assessment/references/usage-contract.md",
+      "sha256": "efb380145e98ac1a83b63090582cdac9d963d1f9560f30d1fc4a4280d1bebda3",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/vendor-lock-in-risk-assessment/assets/response-template.md",
+      "sha256": "95d0eb25926cad13d100fcc5f4e97e873612a232a7298edcd033d745513fadaa",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/vendor-lock-in-risk-assessment/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/verification-before-completion/references/usage-contract.md",
+      "sha256": "421a39d3549fb7db4226b30368b766e1a8718d2272ccb707b8be68b1d2110992",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/verification-before-completion/assets/response-template.md",
+      "sha256": "09fad24e038cb74bcf3a77c306cbd1ddd4c3f30dde1aba60949bbe1b2c0ba1a9",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/verification-before-completion/LICENSE",
+      "sha256": "a37e0e9697144819e1d965176ac4ae5bc3fa02d11e7812036bbcadf6dafe2400",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/zero-downtime-deployment-architecture/references/usage-contract.md",
+      "sha256": "642172947b43d5edf78632a7f1ff314da180d52cf5e84845f42b86b4aa310668",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/zero-downtime-deployment-architecture/assets/response-template.md",
+      "sha256": "036ef1ae9fc06d85e56f0140d218d913cf7fdf3be13d7fabcfe86a99e53e781b",
+      "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/zero-downtime-deployment-architecture/LICENSE",
+      "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
+      "purpose": "Portable local support or preserved upstream license"
+    }
+  ]
+}

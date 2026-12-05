@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "artifact_type": "facilitate-architecture-decision",
+  "title": "facilitate-architecture-decision \u2014 teaching-plan proposal",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Bounded facilitate-architecture-decision applied to supplied teaching-plan evidence; implementation, approval and runtime validation remain outstanding.",
+  "context": "Synthetic educational application maintained by four developers. Scope is planning acceptance, generation and findable drafts, with adjacent reporting/validator requests only where relevant. No stakeholder meeting, external communication or production operation occurred.",
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "claim",
+      "source": "fixture/WORKSPACE.md",
+      "claim": "Teachers report ambiguous receipt and repeat clicks; one can review later if drafts remain findable. Sponsor proposes Kafka/services, three weeks, uninterrupted access and no infrastructure cost increase; no approval exists."
+    },
+    {
+      "id": "E2",
+      "kind": "observation",
+      "source": "fixture/PlanService.java",
+      "claim": "Incomplete static excerpt checks login, generates, sends email, then parses/saves; commit and provider behavior are unknown."
+    },
+    {
+      "id": "E3",
+      "kind": "observation",
+      "source": "fixture/events.jsonl and fixture/schema.sql",
+      "claim": "Duplicate e1 PlanCompleted v1 lacks rules_version; draft.request_id is unique in synthetic schema, not a guarantee of remote effect deduplication."
+    },
+    {
+      "id": "E4",
+      "kind": "claim",
+      "source": "fixture/WORKSPACE.md and fixture/old-architecture.md",
+      "claim": "Annual reporting and custom validators are requests; old async/after-commit document has unknown revision and conflicts with visible source ordering."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "This workspace analysis",
+      "claim": "Rows marked proposed describe options, responsibilities and planned verification; no assignment, agreement or executed application check is claimed."
+    }
+  ],
+  "sections": {
+    "options": [
+      {
+        "id": "options-1",
+        "option": "No architecture change; clarify receipt/process",
+        "benefit": "Lowest implementation and operations cost",
+        "tradeoff": "Reported ambiguity remains; no measured baseline",
+        "evidence_needed": "User comprehension and repeat-submission baseline",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      },
+      {
+        "id": "options-2",
+        "option": "Improve current Java application with durable receipt and retry-safe boundaries",
+        "benefit": "Targets teacher uncertainty; preserves small-team deployment model",
+        "tradeoff": "Requires transaction/provider investigation; shared scaling remains",
+        "evidence_needed": "Authorization policy, transaction behavior, provider idempotency, acceptance criteria and cost",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      },
+      {
+        "id": "options-3",
+        "option": "Kafka plus microservice extraction",
+        "benefit": "Potential independent scaling/replay if genuine requirements emerge",
+        "tradeoff": "Adds broker, compatibility, backups and ownership overhead; three-week/no-cost fit unproved",
+        "evidence_needed": "Measured load, replay/fan-out need, operations skills, migration/exit cost and explicit authority",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      }
+    ],
+    "rights": [
+      {
+        "id": "rights-1",
+        "decision": "Receipt/findability and pedagogical quality acceptance",
+        "authority": "Process/teaching owner unknown",
+        "position": "One teacher accepts later review; not organization-wide agreement",
+        "agreement_status": "No accepted target or approval evidence",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      },
+      {
+        "id": "rights-2",
+        "decision": "Architecture and risk acceptance",
+        "authority": "Technical decision authority unknown",
+        "position": "Sponsor proposes Kafka/services, three weeks and uninterrupted access",
+        "agreement_status": "No decision meeting or approved architecture",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      },
+      {
+        "id": "rights-3",
+        "decision": "Infrastructure budget and release permission",
+        "authority": "Budget/release owners unknown",
+        "position": "No infrastructure cost increase requested",
+        "agreement_status": "Not approved; constraint compatibility unresolved",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      }
+    ],
+    "followup": [
+      {
+        "id": "followup-1",
+        "recommendation": "Recommend a bounded current-application improvement proposal",
+        "condition": "Confirm teacher outcome, cost baseline, provider behavior and access policy before implementation",
+        "dissent": "No actual dissent recorded; sponsor preference differs from this recommendation",
+        "review_trigger": "Revisit if measured scale/replay requirements exceed application capacity",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      },
+      {
+        "id": "followup-2",
+        "recommendation": "Prepare ADR review without claiming a meeting",
+        "condition": "Agenda: outcomes, criteria, evidence gaps, options, incompatible constraints, accountable actions",
+        "dissent": "Ask stakeholders to record actual positions; do not infer consent from silence",
+        "review_trigger": "Revisit after baseline and crash/duplicate rehearsal evidence",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      },
+      {
+        "id": "followup-3",
+        "recommendation": "Delay platform adoption decision",
+        "condition": "Compare reliability, delivery time, operations cost, quality and reversibility; weights require owner agreement",
+        "dissent": "No architecture exception or conditionally accepted risk exists",
+        "review_trigger": "Review when authority and accepted success thresholds are documented",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "C1",
+      "result": "planned",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "P1"
+      ],
+      "notes": "Inspect transaction/provider contracts and rehearse duplicates, v1 compatibility, external-success/local-failure and lease expiry in an authorized environment. Structural script checks are separate."
+    }
+  ],
+  "open_questions": [
+    "Who has architecture, teaching-quality, budget and release authority? No owner was assigned.",
+    "What accepted receipt/quality outcomes, load, cost baseline and provider idempotency/retention contracts apply?",
+    "Can three weeks, uninterrupted access and no added infrastructure cost all hold after actual deployment and workload investigation?"
+  ]
+}

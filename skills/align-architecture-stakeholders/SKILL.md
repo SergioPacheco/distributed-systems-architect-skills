@@ -1,7 +1,13 @@
 ---
 name: align-architecture-stakeholders
-description: Clarify stakeholders, decision rights, conflicting goals and unresolved architecture trade-offs. Use for architecture workshops, cross-team decisions, competing cost/availability targets, review preparation, or disagreement about scope and responsibility.
+description: Clarify stakeholders, decision rights, conflicting goals and unresolved architecture trade-offs. Use
+  for architecture workshops, cross-team decisions, competing cost/availability targets, review preparation, or
+  disagreement about scope and responsibility.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Align Architecture Stakeholders
 

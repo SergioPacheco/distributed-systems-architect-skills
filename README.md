@@ -1,6 +1,6 @@
 # Distributed Systems Architect Skills
 
-A curated collection of 87 skills (60 upstream imports and 27 original workflows) for evidence-based architecture decisions, distributed systems, and engineering review. All repository documentation is in English. Imported skill folders are preserved without content modifications, including their supporting resources.
+A curated collection of 87 skills (60 source-based adaptations and 27 original workflows) for evidence-based architecture decisions, distributed systems, and engineering review. All repository documentation is in English. Pinned upstream entry points are preserved as source snapshots; intentional usability adaptations, local resources and current hashes are tracked separately.
 
 ## Purpose and the architect's responsibility
 
@@ -13,11 +13,20 @@ The goal is to turn a business problem into an agreed, implementable decision an
 
 ## Implementation status
 
-The plan has started ([delivery status](docs/IMPLEMENTATION-STATUS.md)): [initial audit](docs/INITIAL-AUDIT.md), [capability baseline](docs/CAPABILITY-BASELINE.md), and machine-readable [capabilities](catalog/capabilities.json) / [skills](catalog/skills.json). There are 60 imported skills and 27 original workflows. The 22 new artifact packages include standalone scripts, references, schemas, templates and populated examples. All capability-level validation remains partial; see the delivery status for actual test evidence. Run `python3 scripts/validate_catalog.py` and `python3 -m unittest discover -s tests -v` after installing the development requirements.
+The plan has started ([delivery status](docs/IMPLEMENTATION-STATUS.md)): [initial audit](docs/INITIAL-AUDIT.md), [capability baseline](docs/CAPABILITY-BASELINE.md), and machine-readable [capabilities](catalog/capabilities.json) / [skills](catalog/skills.json). There are 60 source-based adapted skills and 27 original workflows. The 22 new artifact packages include standalone scripts, references, schemas, templates and populated examples. All capability-level validation remains partial; see the delivery status for actual test evidence. Run `python3 scripts/validate_catalog.py` and `python3 -m unittest discover -s tests -v` after installing the development requirements.
 
 ## Roadmap
 
 See the [full-lifecycle coverage and delivery plan](docs/FULL-COVERAGE-PLAN.md): capability map, copy/adapt/create criteria, delivery waves, Kiro integration, evaluation, and release gates. This is a plan, not completed coverage.
+
+## Find, prepare and test a skill
+
+```bash
+python3 scripts/skillkit.py search "worker recovery"
+python3 scripts/skillkit.py prepare design-worker-recovery --output work/recovery-v1
+```
+
+See [the sandbox/usability guide](docs/SANDBOX-AND-USABILITY.md) and [the recorded 87-skill run](evaluations/results/skill-sandbox-2026-12-05/README.md). Every skill has a portable usage contract. Installation is selective, dry-run by default, and tested in disposable directories; actual Kiro activation remains untested.
 
 ## Construct architecture artifacts
 
@@ -141,7 +150,7 @@ Do not load all skills at once. These are opinionated guides, not evidence that 
 
 ## Provenance and licensing
 
-See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [licenses/](licenses/), and [UPSTREAM.json](UPSTREAM.json) for exact source commits and file hashes. Each imported skill remains subject to its upstream MIT license. This repository does not replace those licenses with a blanket license. Original skills and curation documentation are licensed under [LICENSE](LICENSE). Original file revisions and hashes are tracked separately in [catalog/originals.json](catalog/originals.json).
+See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [licenses/](licenses/), and [UPSTREAM.json](UPSTREAM.json) for exact source commits and file hashes. Each source-based skill remains subject to its upstream MIT license. See [adaptation records](catalog/adaptations.json), [local support](catalog/local-support.json) and [source snapshots](vendor/upstream-snapshots/) to distinguish current content from pinned originals. This repository does not replace those licenses with a blanket license. Original skills and curation documentation are licensed under [LICENSE](LICENSE). Original file revisions and hashes are tracked separately in [catalog/originals.json](catalog/originals.json).
 
 The `eralmansouri/skills` project was considered but not copied because no explicit license was found in the inspected checkout. It is listed only as a reference in the notices.
 

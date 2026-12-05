@@ -1,0 +1,18 @@
+{
+  "skill": "security-by-design",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "grouped-agent",
+    "counterexample.md": "grouped-agent"
+  },
+  "native_artifact": null,
+  "skill_snapshot_sha256": "65cbce01cdd5689fabd1d94d8857c28df6c9fd84bd717627404d954f02a1f268",
+  "installed_tree_sha256": "cb75301cedd70f616db029334bc7c9e78fb46ded5266d6e04627fb0bd2591438"
+}

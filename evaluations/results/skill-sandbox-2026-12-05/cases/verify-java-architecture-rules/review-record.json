@@ -1,0 +1,23 @@
+{
+  "skill": "verify-java-architecture-rules",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "grouped-agent",
+    "counterexample.md": "grouped-agent"
+  },
+  "native_artifact": {
+    "source": "source.json",
+    "strict_structure": "passed",
+    "rows": 5,
+    "domain_checks": "not executed by collector"
+  },
+  "skill_snapshot_sha256": "171d70e3293e6344e4ba7cb2d1b304b41d783bbb2b62c9765c38537207b556bd",
+  "installed_tree_sha256": "f43e02c6ffc6c5d5364725064507093720abd7ec30d405772537d1aa88cf157c"
+}

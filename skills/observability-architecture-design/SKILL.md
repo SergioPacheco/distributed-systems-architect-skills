@@ -1,7 +1,14 @@
 ---
 name: observability-architecture-design
-description: "Architects logging, metrics, and tracing as a coherent system so engineers can diagnose unfamiliar production failures quickly, instead of bolting on ad hoc log statements after each incident. Use when designing or auditing a system's observability before it goes to production, or after an incident revealed a diagnostic blind spot."
+description: Architects logging, metrics, and tracing as a coherent system so engineers can diagnose unfamiliar
+  production failures quickly, instead of bolting on ad hoc log statements after each incident. Use when designing
+  or auditing a system's observability before it goes to production, or after an incident revealed a diagnostic
+  blind spot.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Observability Architecture Design
 

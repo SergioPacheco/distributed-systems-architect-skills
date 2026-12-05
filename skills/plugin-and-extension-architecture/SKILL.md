@@ -1,7 +1,13 @@
 ---
 name: plugin-and-extension-architecture
-description: "Designs extension points — plugin APIs, hooks, or an SDK — so third parties or other teams can extend a system's behavior without forking or modifying core code. Use when a system needs to support variable, growing, or third-party-authored behavior without every addition requiring a core code change and redeploy."
+description: Designs extension points — plugin APIs, hooks, or an SDK — so third parties or other teams can extend
+  a system's behavior without forking or modifying core code. Use when a system needs to support variable, growing,
+  or third-party-authored behavior without every addition requiring a core code change and redeploy.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Plugin and Extension Architecture
 

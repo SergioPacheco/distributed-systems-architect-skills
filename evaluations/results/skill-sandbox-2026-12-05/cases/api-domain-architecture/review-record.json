@@ -1,0 +1,18 @@
+{
+  "skill": "api-domain-architecture",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "coordinating-assistant-resume",
+    "counterexample.md": "coordinating-assistant-resume"
+  },
+  "native_artifact": null,
+  "skill_snapshot_sha256": "f09346e0adcf82f123fd797e3c38c35807435cf7fe4fe2e60ce8406dabee6dca",
+  "installed_tree_sha256": "6f3a2a266cbeafd1b2691cdbb504762060e8d3b48d8315f521bff3b3b576ebef"
+}

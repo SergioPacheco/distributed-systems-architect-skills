@@ -1,7 +1,14 @@
 ---
 name: sequence-diagram-authoring
-description: "Produces a sequence diagram that accurately models the order of calls, synchronous vs. asynchronous interactions, and failure/alternative paths between components over time. Use when a request/response or message flow across multiple components needs to be communicated precisely, especially for a saga, an API interaction, or an onboarding explanation."
+description: Produces a sequence diagram that accurately models the order of calls, synchronous vs. asynchronous
+  interactions, and failure/alternative paths between components over time. Use when a request/response or message
+  flow across multiple components needs to be communicated precisely, especially for a saga, an API interaction,
+  or an onboarding explanation.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Sequence Diagram Authoring
 

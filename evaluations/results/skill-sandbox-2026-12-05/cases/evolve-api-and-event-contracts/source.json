@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "artifact_type": "evolve-api-and-event-contracts",
+  "title": "API and Event Contract Evolution Plan",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "The workflow fits a bounded proposal for this synthetic case; no production mechanism, approval or executed domain verification is established.",
+  "context": "Four developers; sponsor requests Kafka/microservices, three weeks, uninterrupted access and flat infrastructure cost. Source emails before save; historical document differs. Actual topology, transaction configuration and authority are unknown.",
+  "evidence": [
+    {
+      "id": "F1",
+      "kind": "observation",
+      "source": "fixture/WORKSPACE.md",
+      "claim": "Synthetic brief: no architecture, quality target, exception or release approved; provider semantics, retention and topology unknown."
+    },
+    {
+      "id": "F2",
+      "kind": "observation",
+      "source": "fixture/PlanService.java and fixture/schema.sql",
+      "claim": "Incomplete source calls model, email then save; synthetic schema has unique drafts.request_id; neither proves deployed transaction behavior."
+    },
+    {
+      "id": "F3",
+      "kind": "observation",
+      "source": "fixture/events.jsonl and fixture/old-architecture.md",
+      "claim": "e1 PlanCompleted v1 appears twice without rules_version; historical revision-unknown document claims ActiveMQ and email after commit."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "This local task analysis",
+      "claim": "All suggested controls and reviewers are proposed, with no organizational approval or runtime test."
+    }
+  ],
+  "sections": {
+    "changes": [
+      {
+        "id": "R1",
+        "contract": "PlanCompleted v1 \u2192 proposed v2",
+        "change": "Add rules_version without assuming historic meaning",
+        "semantic_risk": "Missing policy version is unknown, not current rules; explicit null differs from absent",
+        "strategy": "Consumer-first dual reader, quarantine unsupported semantics; retain original historical payload",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "P1"
+        ]
+      }
+    ],
+    "matrix": [
+      {
+        "id": "R2",
+        "producer_version": "v1 historical",
+        "consumer_version": "v1 existing email consumer",
+        "expected_behavior": "Current behavior claimed, duplicate e1 may repeat email",
+        "test_status": "Not executed",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "P1"
+        ]
+      },
+      {
+        "id": "R3",
+        "producer_version": "v1 historical",
+        "consumer_version": "v2 proposed reader",
+        "expected_behavior": "Accept envelope, preserve unknown policy; replay side effects disabled",
+        "test_status": "Not executed",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "P1"
+        ]
+      },
+      {
+        "id": "R4",
+        "producer_version": "v2 proposed",
+        "consumer_version": "v1 existing reader",
+        "expected_behavior": "Forward compatibility unknown: test extra fields/enums and semantic handling",
+        "test_status": "Not executed",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "P1"
+        ]
+      },
+      {
+        "id": "R5",
+        "producer_version": "v2 proposed",
+        "consumer_version": "v2 proposed reader",
+        "expected_behavior": "Validate explicit policy identity and consumer deduplication",
+        "test_status": "Not executed",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "P1"
+        ]
+      }
+    ],
+    "retirement": [
+      {
+        "id": "R6",
+        "old_version": "v1",
+        "usage_evidence": "Historic duplicate sample only; consumer inventory and usage unknown",
+        "exit_condition": "No retirement until owners, replay horizon and zero-old-client telemetry support agreed window",
+        "rollback": "Retain v1 reader/upcaster; pause v2 producer on incompatibility; rollback cannot unsend mail or infer historic policy",
+        "evidence_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "C1",
+      "result": "planned",
+      "evidence_ids": [
+        "F1",
+        "F2",
+        "F3",
+        "P1"
+      ],
+      "notes": "Responsible owner must validate proposed invariants with real configuration, positive/negative cases and failure-boundary evidence; artifact script checks only document structure."
+    }
+  ],
+  "open_questions": [
+    "Which producer/consumer versions exist, what semantics change, and what historical/long-lived clients constrain retirement?",
+    "Who owns operational execution and rollback? No ownership transfer is approved.",
+    "Which deployed versions, retention horizon and transaction/provider behavior can be evidenced?"
+  ]
+}

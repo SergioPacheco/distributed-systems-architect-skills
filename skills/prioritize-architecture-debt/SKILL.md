@@ -1,7 +1,12 @@
 ---
 name: prioritize-architecture-debt
-description: Prioritize architectural debt using observed impact, risk, effort uncertainty and dependencies rather than fashion or unsupported scores. Use when preparing or reviewing architecture debt and evolution roadmap.
+description: Prioritize architectural debt using observed impact, risk, effort uncertainty and dependencies rather
+  than fashion or unsupported scores. Use when preparing or reviewing architecture debt and evolution roadmap.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Architecture Debt and Evolution Roadmap
 
@@ -30,7 +35,8 @@ Read [the domain reference](references/design-checklist.md) for failure cases, d
 
 ```bash
 # Run from this skill folder; outputs must not already exist.
-python3 scripts/artifact.py init --title "Architecture Debt and Evolution Roadmap" --output ./artifacts/draft.json
+python3 scripts/artifact.py describe
+python3 scripts/artifact.py init --title "Architecture Debt and Evolution Roadmap" --output ./artifacts/draft.json --seed-rows
 python3 scripts/artifact.py validate --input ./artifacts/draft.json --report ./artifacts/check.json
 python3 scripts/artifact.py render --input ./artifacts/draft.json --output ./artifacts/draft.md
 # After adding substantive rows and references:

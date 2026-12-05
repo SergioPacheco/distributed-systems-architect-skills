@@ -1,7 +1,13 @@
 ---
 name: grpc-vs-rest-vs-graphql-decision
-description: "Picks the right API style — gRPC, REST, or GraphQL — per use case based on latency needs, client diversity, payload shape flexibility, and team/tooling maturity, instead of defaulting to whichever style is currently fashionable. Use when designing a new API or when an existing API style is causing friction for its actual consumers."
+description: Picks the right API style — gRPC, REST, or GraphQL — per use case based on latency needs, client diversity,
+  payload shape flexibility, and team/tooling maturity, instead of defaulting to whichever style is currently fashionable.
+  Use when designing a new API or when an existing API style is causing friction for its actual consumers.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # gRPC vs. REST vs. GraphQL Decision
 

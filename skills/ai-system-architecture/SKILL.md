@@ -1,16 +1,24 @@
 ---
 name: ai-system-architecture
-description: How to architect AI/LLM PRODUCTS, not just call a model. Use when building agents, RAG, memory hierarchies, tool calling, MCP, model routing, prompt caching, guardrails, evaluation, sandboxing, human-in-the-loop, AI observability.
-when_to_use: |
-  - building AI agents, RAG, memory hierarchies
-  - tool calling, MCP, model routing
-  - guardrails, evaluation, sandboxing, human-in-the-loop, AI observability
+description: How to architect AI/LLM PRODUCTS, not just call a model. Use when building agents, RAG, memory hierarchies,
+  tool calling, MCP, model routing, prompt caching, guardrails, evaluation, sandboxing, human-in-the-loop, AI observability.
 license: MIT
 metadata:
-  version: "0.11"
+  version: '0.11'
   category: system-design
-compatibility: OpenCode, Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Cline
+  upstream_compatibility: OpenCode, Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Cline
+  upstream_when_to_use: '- building AI agents, RAG, memory hierarchies
+
+    - tool calling, MCP, model routing
+
+    - guardrails, evaluation, sandboxing, human-in-the-loop, AI observability
+
+    '
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # AI System Architecture
 

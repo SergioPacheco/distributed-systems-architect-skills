@@ -1,0 +1,18 @@
+{
+  "skill": "systematic-debugging",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "grouped-agent",
+    "counterexample.md": "grouped-agent"
+  },
+  "native_artifact": null,
+  "skill_snapshot_sha256": "33741213fe0b75b596dd35f87fec9efe0455338f2e656b54f25afeb76c742348",
+  "installed_tree_sha256": "554aff73835e1f3a769459eed397cd7e5180a575682f3895d0792ce5764e23dc"
+}

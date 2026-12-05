@@ -1,16 +1,24 @@
 ---
 name: security-by-design
-description: How to make security an architectural PROPERTY. Use for auth, authorization, secrets, encryption, injection/XSS/CSRF/SSRF, rate limiting, multi-tenancy isolation, AI/prompt-injection security, compliance, audit logs, security review.
-when_to_use: |
-  - authentication, authorization, secrets, encryption
-  - SQL injection, XSS, CSRF, SSRF, rate limiting
-  - multi-tenancy isolation, AI prompt-injection, compliance
+description: How to make security an architectural PROPERTY. Use for auth, authorization, secrets, encryption, injection/XSS/CSRF/SSRF,
+  rate limiting, multi-tenancy isolation, AI/prompt-injection security, compliance, audit logs, security review.
 license: MIT
 metadata:
-  version: "0.11"
+  version: '0.11'
   category: system-design
-compatibility: OpenCode, Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Cline
+  upstream_compatibility: OpenCode, Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Cline
+  upstream_when_to_use: '- authentication, authorization, secrets, encryption
+
+    - SQL injection, XSS, CSRF, SSRF, rate limiting
+
+    - multi-tenancy isolation, AI prompt-injection, compliance
+
+    '
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Security by Design
 

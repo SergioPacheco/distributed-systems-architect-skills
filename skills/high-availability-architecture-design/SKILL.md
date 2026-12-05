@@ -1,7 +1,13 @@
 ---
 name: high-availability-architecture-design
-description: "Designs a system to keep serving traffic correctly through routine failures (node crashes, AZ outages, dependency timeouts) by eliminating single points of failure and automating failover. Use when defining an uptime SLO and the redundancy architecture needed to hit it, or when reviewing a design for hidden SPOFs."
+description: Designs a system to keep serving traffic correctly through routine failures (node crashes, AZ outages,
+  dependency timeouts) by eliminating single points of failure and automating failover. Use when defining an uptime
+  SLO and the redundancy architecture needed to hit it, or when reviewing a design for hidden SPOFs.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # High Availability Architecture Design
 

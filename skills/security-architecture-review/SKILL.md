@@ -1,7 +1,14 @@
 ---
 name: security-architecture-review
-description: "Systematically reviews a system's architecture for authentication/authorization gaps, trust-boundary violations, and unencrypted sensitive data paths before it ships. Use when a new system or major feature is being designed, before a security-sensitive launch, or as a recurring architecture-level (not just code-level) security check."
+description: Systematically reviews a system's architecture for authentication/authorization gaps, trust-boundary
+  violations, and unencrypted sensitive data paths before it ships. Use when a new system or major feature is being
+  designed, before a security-sensitive launch, or as a recurring architecture-level (not just code-level) security
+  check.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Security Architecture Review
 

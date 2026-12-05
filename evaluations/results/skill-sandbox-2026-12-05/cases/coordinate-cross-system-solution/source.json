@@ -1,0 +1,192 @@
+{
+  "schema_version": 1,
+  "artifact_type": "coordinate-cross-system-solution",
+  "title": "coordinate-cross-system-solution \u2014 teaching-plan proposal",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Bounded coordinate-cross-system-solution applied to supplied teaching-plan evidence; implementation, approval and runtime validation remain outstanding.",
+  "context": "Synthetic educational application maintained by four developers. Scope is planning acceptance, generation and findable drafts, with adjacent reporting/validator requests only where relevant. No stakeholder meeting, external communication or production operation occurred.",
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "claim",
+      "source": "fixture/WORKSPACE.md",
+      "claim": "Teachers report ambiguous receipt and repeat clicks; one can review later if drafts remain findable. Sponsor proposes Kafka/services, three weeks, uninterrupted access and no infrastructure cost increase; no approval exists."
+    },
+    {
+      "id": "E2",
+      "kind": "observation",
+      "source": "fixture/PlanService.java",
+      "claim": "Incomplete static excerpt checks login, generates, sends email, then parses/saves; commit and provider behavior are unknown."
+    },
+    {
+      "id": "E3",
+      "kind": "observation",
+      "source": "fixture/events.jsonl and fixture/schema.sql",
+      "claim": "Duplicate e1 PlanCompleted v1 lacks rules_version; draft.request_id is unique in synthetic schema, not a guarantee of remote effect deduplication."
+    },
+    {
+      "id": "E4",
+      "kind": "claim",
+      "source": "fixture/WORKSPACE.md and fixture/old-architecture.md",
+      "claim": "Annual reporting and custom validators are requests; old async/after-commit document has unknown revision and conflicts with visible source ordering."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "This workspace analysis",
+      "claim": "Rows marked proposed describe options, responsibilities and planned verification; no assignment, agreement or executed application check is claimed."
+    }
+  ],
+  "sections": {
+    "boundaries": [
+      {
+        "id": "boundaries-1",
+        "from": "Teacher UI / application",
+        "to": "Planning module",
+        "contract": "Proposed authenticated POST acceptance + GET status; teacher/org object policy and request identity",
+        "ownership": "Application role proposed; actual accountable owner unknown",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      },
+      {
+        "id": "boundaries-2",
+        "from": "Planning module",
+        "to": "Model provider",
+        "contract": "Source calls generate before persistence; quota, billing and idempotency contract unknown",
+        "ownership": "Application integration role proposed; provider responsibility not agreed",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      },
+      {
+        "id": "boundaries-3",
+        "from": "Planning module",
+        "to": "Notification provider",
+        "contract": "Source emailTeacher precedes save; proposed durable outbox after local completion, with remote dedup/reconciliation",
+        "ownership": "Notification/support role unresolved; local transaction cannot guarantee email atomicity",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      }
+    ],
+    "dependencies": [
+      {
+        "id": "dependencies-1",
+        "deliverable": "Request identity/status and access contract vNext",
+        "provider": "Proposed application/domain owner",
+        "consumer": "UI and worker implementers",
+        "status": "Proposed; no committed date. Sponsor three-week request is not agreement",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      },
+      {
+        "id": "dependencies-2",
+        "deliverable": "PlanCompleted v1-compatible parsing with unknown rules_version",
+        "provider": "Proposed event owner",
+        "consumer": "Historic email-sending consumers",
+        "status": "Required before additive producer rollout; no agreement or test",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      },
+      {
+        "id": "dependencies-3",
+        "deliverable": "Provider idempotency, billing and timeout behavior evidence",
+        "provider": "Provider contract owner unknown",
+        "consumer": "Generation recovery implementation",
+        "status": "Unresolved prerequisite; no vendor date supplied",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      }
+    ],
+    "cutover": [
+      {
+        "id": "cutover-1",
+        "stage": "Integration rehearsal before production",
+        "validation": "Planned duplicate submission, external success/local failure, expired lease and v1 replay checks",
+        "failure_owner": "Proposed application/integration support roles; assignment absent",
+        "rollback_limit": "Already billed model calls or sent emails cannot be retracted by rollback",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      },
+      {
+        "id": "cutover-2",
+        "stage": "Compatible consumer then producer rollout",
+        "validation": "Planned old/new matrix; reconcile accepted requests to drafts and notification intents",
+        "failure_owner": "Release/operator owner unknown",
+        "rollback_limit": "Keep tolerant readers and original v1 events through rollback and replay window",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      },
+      {
+        "id": "cutover-3",
+        "stage": "Bounded cutover and recovery",
+        "validation": "Planned readiness and pending-age gates; stop if state reconciliation fails",
+        "failure_owner": "Decision authority and support escalation unresolved",
+        "rollback_limit": "No hard cutover date; return to prior compatible writer without replaying external effects",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "C1",
+      "result": "planned",
+      "evidence_ids": [
+        "E2",
+        "E3",
+        "P1"
+      ],
+      "notes": "Inspect transaction/provider contracts and rehearse duplicates, v1 compatibility, external-success/local-failure and lease expiry in an authorized environment. Structural script checks are separate."
+    }
+  ],
+  "open_questions": [
+    "Who has architecture, teaching-quality, budget and release authority? No owner was assigned.",
+    "What accepted receipt/quality outcomes, load, cost baseline and provider idempotency/retention contracts apply?",
+    "Can three weeks, uninterrupted access and no added infrastructure cost all hold after actual deployment and workload investigation?"
+  ]
+}

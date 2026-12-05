@@ -1,0 +1,12 @@
+C4Component
+  Container_Boundary(app, "Application: generate flow") {
+    Component(service, "Generation service", "Java method", "Coordinates source invocation order; parser is internal")
+    Component(access, "Access client", "Java boundary", "checkLoggedIn shown; object authorization unverified")
+    Component(model, "Model client", "Java boundary", "Implementation unavailable")
+    Component(email, "Notification client", "Java boundary", "Invoked before repository.save")
+    Component(repo, "Repository", "Java boundary", "save return is not commit evidence")
+  }
+  Rel(service, access, "Checks login")
+  Rel(service, model, "Generates response")
+  Rel(service, email, "Sends readiness notification")
+  Rel(service, repo, "Parses and invokes save after notification")

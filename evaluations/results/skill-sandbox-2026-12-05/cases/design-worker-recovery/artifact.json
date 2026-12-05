@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "artifact_type": "design-worker-recovery",
+  "title": "Worker Recovery and Concurrency Protocol \u2014 synthetic draft generation",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Proposed worker recovery and concurrency protocol. Fits the identified concern; no service extraction, approval or production verification established.",
+  "context": "Synthetic four-developer Java application. Teachers report ambiguous receipt; implementation, runtime configuration and transaction behavior are incomplete. Sponsor constraints are proposals, not accepted targets.",
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "claim",
+      "source": "fixture/WORKSPACE.md",
+      "claim": "Synthetic stakeholder reports and constraints; missing approvals, provider terms and production measurements."
+    },
+    {
+      "id": "E2",
+      "kind": "observation",
+      "source": "fixture/PlanService.java",
+      "claim": "Incomplete source calls model, email, then repository.save; transaction configuration absent."
+    },
+    {
+      "id": "E3",
+      "kind": "observation",
+      "source": "fixture/events.jsonl; fixture/schema.sql; fixture/telemetry.csv",
+      "claim": "Duplicate e1 v1 event lacks rules_version; draft request_id unique in synthetic schema; three samples each have 151 SQL statements."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "This artifact",
+      "claim": "Rows describe proposed mechanisms, roles and tests; none is approval or executed domain verification."
+    }
+  ],
+  "sections": {
+    "states": [
+      {
+        "id": "states-1",
+        "from_state": "Absent",
+        "event": "Accept request",
+        "atomic_condition": "Proposed unique client idempotency key and atomic insert; acknowledge after commit",
+        "to_state": "QUEUED",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      },
+      {
+        "id": "states-2",
+        "from_state": "QUEUED or RETRY_WAIT due",
+        "event": "Claim",
+        "atomic_condition": "Atomic compare-and-update state/version, assign unique fencing token and lease; persist attempt count",
+        "to_state": "RUNNING",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      },
+      {
+        "id": "states-3",
+        "from_state": "RUNNING",
+        "event": "Complete",
+        "atomic_condition": "Current token + expected version + valid ownership; transaction saves unique draft, DONE and outbox intent",
+        "to_state": "DONE",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      },
+      {
+        "id": "states-4",
+        "from_state": "RUNNING expired",
+        "event": "Recovery",
+        "atomic_condition": "Invalidate old token atomically; persisted retry budget/deadline checked",
+        "to_state": "RETRY_WAIT or NEEDS_REVIEW",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      },
+      {
+        "id": "states-5",
+        "from_state": "RUNNING",
+        "event": "Permanent malformed input or exhausted deadline",
+        "atomic_condition": "Token-checked terminal transition and diagnostic quarantine record",
+        "to_state": "FAILED or NEEDS_REVIEW",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      }
+    ],
+    "ownership": [
+      {
+        "id": "ownership-1",
+        "claim": "PostgreSQL conditional claim; broker acknowledgement is not ownership",
+        "expiry_policy": "30-second proposal unsafe without tail bounds; 90-second report unmeasured. Proposed timeout 120s, lease 150s, heartbeat 20s for simulation only; measure and approve before use",
+        "completion_guard": "Completion CAS requires current token/version and unexpired ownership; rejected stale completions cannot overwrite terminal state",
+        "external_limit": "Lease expiry cannot stop remote execution; unknown provider idempotency/billing leaves duplicate call risk",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      }
+    ],
+    "recovery": [
+      {
+        "id": "recovery-1",
+        "failure": "Two workers race / heartbeat stops during model call",
+        "action": "One atomic claim wins; sweeper invalidates expired token; old worker cannot commit",
+        "budget": "Persist attempts, max 3 total and 10-minute deadline as unapproved starting proposal",
+        "verification": "Planned race, expiry during call and stale completion checks",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      },
+      {
+        "id": "recovery-2",
+        "failure": "Response lost after provider success",
+        "action": "Persist UNKNOWN_OUTCOME, reconcile by provider request identity if supported; require recovery authority before blind costly replay",
+        "budget": "Unknown provider lookup/idempotency; bound retries and money budget after elicitation",
+        "verification": "Planned lost-response test; no exactly-once billing claim",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      },
+      {
+        "id": "recovery-3",
+        "failure": "Commit succeeds before broker ack",
+        "action": "Redelivery finds DONE and acknowledges; dispatch outbox separately",
+        "budget": "Do not reset deadline/attempt count on restart",
+        "verification": "Planned commit-before-ack failure check",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      },
+      {
+        "id": "recovery-4",
+        "failure": "Retry schedule commit / ack gap; poison input",
+        "action": "Persist next_attempt_at then ack; sweeper redispatches stranded due work; quarantine poison input",
+        "budget": "Exponential backoff+jitter within persisted total budget; manual replay authorized by unresolved role",
+        "verification": "Planned restart, stranded work and quarantine/replay checks",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "domain-review",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers and test environment unresolved. Review failure cases in the section tables. Artifact validation only checks document structure."
+    }
+  ],
+  "open_questions": [
+    "Who owns acceptance, recovery, escalation and release decisions?",
+    "What are accepted receipt/quality/cost/freshness targets and representative workload?",
+    "What runtime transaction, broker, provider idempotency and billing behavior actually applies?"
+  ]
+}

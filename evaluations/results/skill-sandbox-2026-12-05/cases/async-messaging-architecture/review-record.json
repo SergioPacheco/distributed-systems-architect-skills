@@ -1,0 +1,18 @@
+{
+  "skill": "async-messaging-architecture",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "coordinating-assistant-resume",
+    "counterexample.md": "coordinating-assistant-resume"
+  },
+  "native_artifact": null,
+  "skill_snapshot_sha256": "708a23ba9b6ae946fc2c322161556c0cab396674c9966261c8c41410a78dfb1b",
+  "installed_tree_sha256": "59a89759151193beef0801fe60265fae4a16138e6fc28cbda2311900a0e821a5"
+}

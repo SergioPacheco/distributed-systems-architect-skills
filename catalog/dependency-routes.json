@@ -1,0 +1,61 @@
+{
+  "scope": "Local navigation alternatives, not equivalent implementations or automatic dependency activation. Missing specialist details may still need external evidence.",
+  "routes": {
+    "architecture-diagram-maintenance-workflow": [
+      "maintain-architecture-knowledge"
+    ],
+    "technical-debt-tracking": [
+      "prioritize-architecture-debt"
+    ],
+    "capacity-and-scale-requirements": [
+      "elicit-quality-scenarios",
+      "capacity-planning-and-scaling-model"
+    ],
+    "sla-definition-workshop": [
+      "elicit-quality-scenarios"
+    ],
+    "requirement-change-impact-analysis": [
+      "facilitate-architecture-decision",
+      "guide-architecture-implementation"
+    ],
+    "capacity-testing-and-headroom-planning": [
+      "capacity-planning-and-scaling-model",
+      "validate-architecture-hypotheses"
+    ],
+    "autoscaling-policy-design": [
+      "capacity-planning-and-scaling-model",
+      "design-deployment-and-connectivity"
+    ],
+    "resource-contention-diagnosis": [
+      "systematic-debugging",
+      "observability-architecture-design"
+    ],
+    "chaos-engineering-experiment-design": [
+      "validate-architecture-hypotheses"
+    ],
+    "distributed-tracing-debugging": [
+      "systematic-debugging",
+      "observability-architecture-design"
+    ],
+    "log-correlation-across-services": [
+      "observability-architecture-design"
+    ],
+    "secrets-and-credential-management": [
+      "security-by-design",
+      "assess-data-exposure"
+    ],
+    "canary-release-validation-testing": [
+      "zero-downtime-deployment-architecture",
+      "validate-architecture-hypotheses"
+    ],
+    "blue-green-deployment-strategy": [
+      "zero-downtime-deployment-architecture"
+    ],
+    "canary-deployment-strategy": [
+      "zero-downtime-deployment-architecture"
+    ],
+    "zero-downtime-schema-migration": [
+      "plan-data-migration-and-reconciliation"
+    ]
+  }
+}

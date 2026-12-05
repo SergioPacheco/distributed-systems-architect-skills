@@ -1,16 +1,25 @@
 ---
 name: api-domain-architecture
-description: How to design APIs around BUSINESS DOMAINS, not database tables. Use when designing REST/GraphQL/gRPC/WebSocket endpoints, commands vs resources, auth, validation, idempotency, pagination, versioning, error contracts, caching, rate limits.
-when_to_use: |
-  - designing REST / GraphQL / gRPC / WebSocket APIs
-  - commands vs resources, authentication, authorization, validation
-  - idempotency, pagination, versioning, error contracts, caching, rate limits
+description: How to design APIs around BUSINESS DOMAINS, not database tables. Use when designing REST/GraphQL/gRPC/WebSocket
+  endpoints, commands vs resources, auth, validation, idempotency, pagination, versioning, error contracts, caching,
+  rate limits.
 license: MIT
 metadata:
-  version: "0.11"
+  version: '0.11'
   category: system-design
-compatibility: OpenCode, Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Cline
+  upstream_compatibility: OpenCode, Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Cline
+  upstream_when_to_use: '- designing REST / GraphQL / gRPC / WebSocket APIs
+
+    - commands vs resources, authentication, authorization, validation
+
+    - idempotency, pagination, versioning, error contracts, caching, rate limits
+
+    '
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # API & Domain Architecture
 

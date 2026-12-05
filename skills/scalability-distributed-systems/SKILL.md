@@ -1,16 +1,25 @@
 ---
 name: scalability-distributed-systems
-description: How to build systems that survive PRODUCTION. Use when designing horizontal scaling, statelessness, caching, queues, event-driven architecture, CQRS, sagas, outbox, circuit breakers, bulkheads, graceful degradation, multi-region, zero-downtime deploys.
-when_to_use: |
-  - horizontal scaling, statelessness, caching strategies
-  - queues, event-driven architecture, CQRS, saga, outbox
-  - circuit breakers, bulkheads, graceful degradation, multi-region, zero-downtime deploys
+description: How to build systems that survive PRODUCTION. Use when designing horizontal scaling, statelessness,
+  caching, queues, event-driven architecture, CQRS, sagas, outbox, circuit breakers, bulkheads, graceful degradation,
+  multi-region, zero-downtime deploys.
 license: MIT
 metadata:
-  version: "0.11"
+  version: '0.11'
   category: system-design
-compatibility: OpenCode, Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Cline
+  upstream_compatibility: OpenCode, Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot, Windsurf, Cline
+  upstream_when_to_use: '- horizontal scaling, statelessness, caching strategies
+
+    - queues, event-driven architecture, CQRS, saga, outbox
+
+    - circuit breakers, bulkheads, graceful degradation, multi-region, zero-downtime deploys
+
+    '
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Scalability & Distributed Systems
 

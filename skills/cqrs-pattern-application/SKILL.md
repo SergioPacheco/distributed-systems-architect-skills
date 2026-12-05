@@ -1,7 +1,14 @@
 ---
 name: cqrs-pattern-application
-description: "Splits a service's write model from its read model so each can be scaled, denormalized, and evolved independently, instead of one schema serving both. Use when read and write workloads have very different shapes, when a single normalized schema can't serve all query patterns efficiently, or when read scaling is being bottlenecked by write-model locking."
+description: Splits a service's write model from its read model so each can be scaled, denormalized, and evolved
+  independently, instead of one schema serving both. Use when read and write workloads have very different shapes,
+  when a single normalized schema can't serve all query patterns efficiently, or when read scaling is being bottlenecked
+  by write-model locking.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # CQRS Pattern Application
 

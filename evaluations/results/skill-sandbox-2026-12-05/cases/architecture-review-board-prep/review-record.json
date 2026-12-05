@@ -1,0 +1,18 @@
+{
+  "skill": "architecture-review-board-prep",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "grouped-agent",
+    "counterexample.md": "grouped-agent"
+  },
+  "native_artifact": null,
+  "skill_snapshot_sha256": "e689a3147fcf4e539e26bc92b0cb123086e7e8925969226fc0d03877df827bdf",
+  "installed_tree_sha256": "08d3713f7b45a45e4e5ce15a677edf230365a723b54ffb36f608200aee83e0de"
+}

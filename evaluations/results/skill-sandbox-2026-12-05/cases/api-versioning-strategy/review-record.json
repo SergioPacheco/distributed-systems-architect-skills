@@ -1,0 +1,18 @@
+{
+  "skill": "api-versioning-strategy",
+  "task_files": {
+    "normal.md": true,
+    "missing-information.md": true,
+    "counterexample.md": true
+  },
+  "response_files_complete": true,
+  "domain_review": "Coordinating-assistant review; not independently certified.",
+  "normal_author": "grouped-agent",
+  "edge_authors": {
+    "missing-information.md": "grouped-agent",
+    "counterexample.md": "grouped-agent"
+  },
+  "native_artifact": null,
+  "skill_snapshot_sha256": "87a75cf9dd263bb354117597001edaabeca4e77b215b1c6774b846091db98ed8",
+  "installed_tree_sha256": "7f1731a3c89ad7835a066e6caf1f427b79826803af18fe46b2411df3e00df0a7"
+}

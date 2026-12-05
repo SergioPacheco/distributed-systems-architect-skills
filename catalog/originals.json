@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "SergioPacheco/distributed-systems-architect-skills",
-  "revision": "artifact-suite-v1",
+  "revision": "sandbox-usability-v1",
   "license": "MIT",
   "skills": [
     "discover-architecture-problem",
@@ -39,7 +39,11 @@
     },
     {
       "path": "skills/discover-architecture-problem/SKILL.md",
-      "sha256": "6d2d734058a9a57de6f73043655b0cfcbb3ebd93f9a9771ffdc22dcf67f6114f"
+      "sha256": "1e77eca3523a71a68d532d8e88511f3932c2132512e761c22519883b88db004f"
+    },
+    {
+      "path": "skills/discover-architecture-problem/references/usage-contract.md",
+      "sha256": "d797ebbbad20be370ed13532e5648cc36d23c2700e4d580f5c994403f7259987"
     },
     {
       "path": "skills/discover-architecture-problem/references/output-template.md",
@@ -55,7 +59,11 @@
     },
     {
       "path": "skills/align-architecture-stakeholders/SKILL.md",
-      "sha256": "2fc97dbdd3913dca487450431e330d023df8bf126634aaf79708a19367c51eb8"
+      "sha256": "1d16e2004f220ab9c9caf19d38b183a7dc8bb8f1f647295768363ac7b4d00a88"
+    },
+    {
+      "path": "skills/align-architecture-stakeholders/references/usage-contract.md",
+      "sha256": "4c89c25a691a2adfc4022934255650a381b39909d97f5cc9f38d8326890cbc2b"
     },
     {
       "path": "skills/align-architecture-stakeholders/references/output-template.md",
@@ -71,7 +79,11 @@
     },
     {
       "path": "skills/investigate-current-architecture/SKILL.md",
-      "sha256": "e2dd198f86ca98b0ad99ba0d910813f05f6506b7048d00fbf2d6df219d589bb2"
+      "sha256": "4a5740153d6e14a4b34eeac88b2b0b676cd8723a923ca60dc2a559563baf5636"
+    },
+    {
+      "path": "skills/investigate-current-architecture/references/usage-contract.md",
+      "sha256": "3163899f37da9fb198878d33a256254b6f40664819e71f1b2400ec7d65655d5e"
     },
     {
       "path": "skills/investigate-current-architecture/references/output-template.md",
@@ -87,7 +99,11 @@
     },
     {
       "path": "skills/elicit-quality-scenarios/SKILL.md",
-      "sha256": "322ecc70f743aaff26d6e8e1e3a9d8b887293e6922867b72334f61b33be7bfc5"
+      "sha256": "96cd38ca98bb4f8781f10b460cc67ac6c80c582ff36510ee137e8879fd8e901c"
+    },
+    {
+      "path": "skills/elicit-quality-scenarios/references/usage-contract.md",
+      "sha256": "baae4ee51e9c9003eef0e01ed80bd821d2ac34ab87a22d7f965ea3e2a16f4284"
     },
     {
       "path": "skills/elicit-quality-scenarios/references/output-template.md",
@@ -103,7 +119,11 @@
     },
     {
       "path": "skills/validate-architecture-hypotheses/SKILL.md",
-      "sha256": "248d8ea6b47619de5213ca2291175f76572283dd01f9eb0c09b78fdbb5a67488"
+      "sha256": "3422d0c8d6273b1482150f2a3998cf3f27ca6f63dbb90779114ef10241216172"
+    },
+    {
+      "path": "skills/validate-architecture-hypotheses/references/usage-contract.md",
+      "sha256": "7e1373c790c127bafe868bf1ba8a6448932df9bc76222c6d87d4cae337860a64"
     },
     {
       "path": "skills/validate-architecture-hypotheses/references/output-template.md",
@@ -119,7 +139,7 @@
     },
     {
       "path": "skills/design-reliable-event-publication/SKILL.md",
-      "sha256": "be4925c7a023b7437e2b560946cf7007bf39bbc40c63795c15ea6917b9e057d9"
+      "sha256": "6b184916de820b1dac8e37642c5fd3e30457930beb83312d5f22761eaaf0a8f5"
     },
     {
       "path": "skills/design-reliable-event-publication/assets/template.md",
@@ -132,6 +152,10 @@
     {
       "path": "skills/design-reliable-event-publication/assets/example.md",
       "sha256": "aa20ad9f322d19cb641eeb8cf5b65e69cd543b6fe1d3ca450269011bd7761190"
+    },
+    {
+      "path": "skills/design-reliable-event-publication/references/usage-contract.md",
+      "sha256": "939f126bfcee8afa8b49b88be36ba739f8aa178712eba1680325a6208339fb2f"
     },
     {
       "path": "skills/design-reliable-event-publication/references/design-checklist.md",
@@ -147,7 +171,7 @@
     },
     {
       "path": "skills/design-reliable-event-publication/scripts/artifact.py",
-      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+      "sha256": "e7285df610128df636fbdfcc9d9338fab485687dd0cb65e80d75608c0a392320"
     },
     {
       "path": "skills/design-worker-recovery/LICENSE",
@@ -155,7 +179,7 @@
     },
     {
       "path": "skills/design-worker-recovery/SKILL.md",
-      "sha256": "47f6debd9d02ff03a5c542bb1c6bc4fc6378ff1a471fe32733b2a2b06a878e08"
+      "sha256": "201a23451aa156d794801c18adb98d523d384642f5235ddac52dc67bfdbb73c8"
     },
     {
       "path": "skills/design-worker-recovery/assets/template.md",
@@ -168,6 +192,10 @@
     {
       "path": "skills/design-worker-recovery/assets/example.md",
       "sha256": "1d16f313881b0731df7935788f50fdd3b39939d7c436b2499c68726325497803"
+    },
+    {
+      "path": "skills/design-worker-recovery/references/usage-contract.md",
+      "sha256": "141393570ec5f7955db7ad726bc8ba9a1c138b18e1d50a78b210f2910deab492"
     },
     {
       "path": "skills/design-worker-recovery/references/design-checklist.md",
@@ -183,7 +211,7 @@
     },
     {
       "path": "skills/design-worker-recovery/scripts/artifact.py",
-      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+      "sha256": "e7285df610128df636fbdfcc9d9338fab485687dd0cb65e80d75608c0a392320"
     },
     {
       "path": "skills/assess-event-ordering-and-replay/LICENSE",
@@ -191,7 +219,7 @@
     },
     {
       "path": "skills/assess-event-ordering-and-replay/SKILL.md",
-      "sha256": "02de7118266fdc3b012139c5832540eaef2a4c7a5b7ec5acbf0985766a7104d4"
+      "sha256": "d8a9411ae0183f8ad3bed89783f67432140318eca13c8c8f87663507454be05f"
     },
     {
       "path": "skills/assess-event-ordering-and-replay/assets/template.md",
@@ -204,6 +232,10 @@
     {
       "path": "skills/assess-event-ordering-and-replay/assets/example.md",
       "sha256": "e39c4dee9997f95463ec80bff2a9bc598e5ff4b4613b4a5af59a77f0034243c5"
+    },
+    {
+      "path": "skills/assess-event-ordering-and-replay/references/usage-contract.md",
+      "sha256": "7afdc537e7847eb66ca0c772471bd11fba7340ce4d01c963f60e8d8d73d1ffa0"
     },
     {
       "path": "skills/assess-event-ordering-and-replay/references/design-checklist.md",
@@ -219,7 +251,7 @@
     },
     {
       "path": "skills/assess-event-ordering-and-replay/scripts/artifact.py",
-      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+      "sha256": "e7285df610128df636fbdfcc9d9338fab485687dd0cb65e80d75608c0a392320"
     },
     {
       "path": "skills/plan-data-migration-and-reconciliation/LICENSE",
@@ -227,7 +259,7 @@
     },
     {
       "path": "skills/plan-data-migration-and-reconciliation/SKILL.md",
-      "sha256": "f5b2a4b753b53250777523bff6d0413c635600a6998814fe049acaacd9e01b87"
+      "sha256": "233c5e3fae79fb26d17bda680ec000bf12957de158c9ee629009298386b02b18"
     },
     {
       "path": "skills/plan-data-migration-and-reconciliation/assets/template.md",
@@ -240,6 +272,10 @@
     {
       "path": "skills/plan-data-migration-and-reconciliation/assets/example.md",
       "sha256": "69ab7c6a0e3dbc52f81471832fe1f4b3df6d4502aea8f2f568e6e33278dcba38"
+    },
+    {
+      "path": "skills/plan-data-migration-and-reconciliation/references/usage-contract.md",
+      "sha256": "f356239153b8b843c75768a566b703361800824e744d6903ad3506b4f3b8df6f"
     },
     {
       "path": "skills/plan-data-migration-and-reconciliation/references/design-checklist.md",
@@ -255,7 +291,7 @@
     },
     {
       "path": "skills/plan-data-migration-and-reconciliation/scripts/artifact.py",
-      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+      "sha256": "e7285df610128df636fbdfcc9d9338fab485687dd0cb65e80d75608c0a392320"
     },
     {
       "path": "skills/evolve-api-and-event-contracts/LICENSE",
@@ -263,7 +299,7 @@
     },
     {
       "path": "skills/evolve-api-and-event-contracts/SKILL.md",
-      "sha256": "b80ea98eaf02f3fe01c0585393153406239a72e84b2e44b604c23629ee2df924"
+      "sha256": "57f1cadfbf9c27bf95b71bfc673bb8eecfffe09ec32e9f09a5c1b3d5e274621a"
     },
     {
       "path": "skills/evolve-api-and-event-contracts/assets/template.md",
@@ -276,6 +312,10 @@
     {
       "path": "skills/evolve-api-and-event-contracts/assets/example.md",
       "sha256": "46d0804f091ad4f702c0312dbc689f47836ce0d4b3acf53464446f56c7bcd4af"
+    },
+    {
+      "path": "skills/evolve-api-and-event-contracts/references/usage-contract.md",
+      "sha256": "e333fcc905dc4f5b0e28a601cf701375c0a019ffb2869360974c8b932c3dc875"
     },
     {
       "path": "skills/evolve-api-and-event-contracts/references/design-checklist.md",
@@ -291,7 +331,7 @@
     },
     {
       "path": "skills/evolve-api-and-event-contracts/scripts/artifact.py",
-      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+      "sha256": "e7285df610128df636fbdfcc9d9338fab485687dd0cb65e80d75608c0a392320"
     },
     {
       "path": "skills/conduct-architecture-threat-model/LICENSE",
@@ -299,7 +339,7 @@
     },
     {
       "path": "skills/conduct-architecture-threat-model/SKILL.md",
-      "sha256": "cd94fbcacebb55a7cec4fa367801a7d35df023830356d16e2bdce71b559570cc"
+      "sha256": "3d0f1037f33b3e9d3d90f1fbd589cb4ba09848d827314199df84c7a75b13b016"
     },
     {
       "path": "skills/conduct-architecture-threat-model/assets/template.md",
@@ -312,6 +352,10 @@
     {
       "path": "skills/conduct-architecture-threat-model/assets/example.md",
       "sha256": "f7c583b15d69fbf929de3ed6edac8c102732a0e46c1e7035f6637ce3763f9e3e"
+    },
+    {
+      "path": "skills/conduct-architecture-threat-model/references/usage-contract.md",
+      "sha256": "ab663db520e952f4f309a242344f1115fe84ed9889598b75683a8469d596abf8"
     },
     {
       "path": "skills/conduct-architecture-threat-model/references/design-checklist.md",
@@ -327,7 +371,7 @@
     },
     {
       "path": "skills/conduct-architecture-threat-model/scripts/artifact.py",
-      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+      "sha256": "e7285df610128df636fbdfcc9d9338fab485687dd0cb65e80d75608c0a392320"
     },
     {
       "path": "skills/assess-data-exposure/LICENSE",
@@ -335,7 +379,7 @@
     },
     {
       "path": "skills/assess-data-exposure/SKILL.md",
-      "sha256": "0a326ca4ea4661d6553de8937ee79d05c4b0232a68d2c3fb64d41b7b4ade7bcc"
+      "sha256": "e56eee3bcc794b25e97fa4a3763d1f666097a5be0d5acb27f53cd1e85c25d8a0"
     },
     {
       "path": "skills/assess-data-exposure/assets/template.md",
@@ -348,6 +392,10 @@
     {
       "path": "skills/assess-data-exposure/assets/example.md",
       "sha256": "2c5411292b2faf16e8263414eed8b80f19f6dfbf28bd30d0e305a90085b24549"
+    },
+    {
+      "path": "skills/assess-data-exposure/references/usage-contract.md",
+      "sha256": "c3272bfae610881604e4cb43440189818e7e9928f2b2470d2bb87243211ce467"
     },
     {
       "path": "skills/assess-data-exposure/references/design-checklist.md",
@@ -363,7 +411,7 @@
     },
     {
       "path": "skills/assess-data-exposure/scripts/artifact.py",
-      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+      "sha256": "e7285df610128df636fbdfcc9d9338fab485687dd0cb65e80d75608c0a392320"
     },
     {
       "path": "skills/assess-boundary-and-team-alignment/LICENSE",
@@ -371,7 +419,7 @@
     },
     {
       "path": "skills/assess-boundary-and-team-alignment/SKILL.md",
-      "sha256": "23811bf67fd4727b72d45009d21a858040c773e7e1232f49760e5cca40e8dfc3"
+      "sha256": "064bc0f8ba54b482310fb89cce13f9e8cdbe44b11409fd5449276ca37e66ca8a"
     },
     {
       "path": "skills/assess-boundary-and-team-alignment/assets/template.md",
@@ -384,6 +432,10 @@
     {
       "path": "skills/assess-boundary-and-team-alignment/assets/example.md",
       "sha256": "8bd6608e1dde2928754a748ee094898daf0a757bb194156e30f0f9b43f136915"
+    },
+    {
+      "path": "skills/assess-boundary-and-team-alignment/references/usage-contract.md",
+      "sha256": "e97ee89a79bdc3b3a8ae23b2043faf5cb9c51eae28e6293d5da8c8508f60e3cd"
     },
     {
       "path": "skills/assess-boundary-and-team-alignment/references/design-checklist.md",
@@ -399,7 +451,7 @@
     },
     {
       "path": "skills/assess-boundary-and-team-alignment/scripts/artifact.py",
-      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+      "sha256": "e7285df610128df636fbdfcc9d9338fab485687dd0cb65e80d75608c0a392320"
     },
     {
       "path": "skills/facilitate-architecture-decision/LICENSE",
@@ -407,7 +459,7 @@
     },
     {
       "path": "skills/facilitate-architecture-decision/SKILL.md",
-      "sha256": "32be2a9ef2a5c498a07c4de83062755235e9379619abe80b12293cf32c27361f"
+      "sha256": "6ea7feaddf1f8c4f76848ff5a82c4d6961b594b3694d7c4326031f4015d20204"
     },
     {
       "path": "skills/facilitate-architecture-decision/assets/template.md",
@@ -420,6 +472,10 @@
     {
       "path": "skills/facilitate-architecture-decision/assets/example.md",
       "sha256": "79077af3d3abb2afaaaa4c8b764b5f0d68b1639957c8e25b4dd21c06336f6491"
+    },
+    {
+      "path": "skills/facilitate-architecture-decision/references/usage-contract.md",
+      "sha256": "1508bea727f5a8d5b79e55056007108619dbba3cadab997d0425ff6aed159f79"
     },
     {
       "path": "skills/facilitate-architecture-decision/references/design-checklist.md",
@@ -435,7 +491,7 @@
     },
     {
       "path": "skills/facilitate-architecture-decision/scripts/artifact.py",
-      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+      "sha256": "e7285df610128df636fbdfcc9d9338fab485687dd0cb65e80d75608c0a392320"
     },
     {
       "path": "skills/design-deployment-and-connectivity/LICENSE",
@@ -443,7 +499,7 @@
     },
     {
       "path": "skills/design-deployment-and-connectivity/SKILL.md",
-      "sha256": "82415e7aa33797cea1356c1663512fb5d9b625a3f8d1ddf3c938c89e9f984a3f"
+      "sha256": "e36fb6f3d73de43f2eb8e5dce46efe425ae275e8b19f30afebb5f50a79dc976b"
     },
     {
       "path": "skills/design-deployment-and-connectivity/assets/topology-example.md",
@@ -466,6 +522,10 @@
       "sha256": "cb6edddf33cf19908b19c494f8d4b9f503982715b0ac7040480f3ec0cc311980"
     },
     {
+      "path": "skills/design-deployment-and-connectivity/references/usage-contract.md",
+      "sha256": "d469b4b6171ff02ecdd9dbed7a4d840dd7c864e244a31cd5811d0d29aaf0b192"
+    },
+    {
       "path": "skills/design-deployment-and-connectivity/references/design-checklist.md",
       "sha256": "2a8dd885b5fe00df3c67a71fb9dd800649689d9653210db6ab3a03197a2c5732"
     },
@@ -479,7 +539,7 @@
     },
     {
       "path": "skills/design-deployment-and-connectivity/scripts/artifact.py",
-      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+      "sha256": "e7285df610128df636fbdfcc9d9338fab485687dd0cb65e80d75608c0a392320"
     },
     {
       "path": "skills/design-deployment-and-connectivity/scripts/topology.py",
@@ -491,7 +551,7 @@
     },
     {
       "path": "skills/guide-architecture-implementation/SKILL.md",
-      "sha256": "1a972487d9d249008079d5167174f440669883c767e69ec469fdcc213acbda8a"
+      "sha256": "8a0ff61960cb37cc57d17fdf5b65930d3e8b162e89fab22dfa66c093708b7c2a"
     },
     {
       "path": "skills/guide-architecture-implementation/assets/template.md",
@@ -504,6 +564,10 @@
     {
       "path": "skills/guide-architecture-implementation/assets/example.md",
       "sha256": "28aa56fec0efea04f8a070bcaef5d2559512ce2438759c83dab5805a581b0db8"
+    },
+    {
+      "path": "skills/guide-architecture-implementation/references/usage-contract.md",
+      "sha256": "978a083ddd31fd9fa5a255552f47786d5c81f279732178901401f49077d89e66"
     },
     {
       "path": "skills/guide-architecture-implementation/references/design-checklist.md",
@@ -519,7 +583,7 @@
     },
     {
       "path": "skills/guide-architecture-implementation/scripts/artifact.py",
-      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+      "sha256": "e7285df610128df636fbdfcc9d9338fab485687dd0cb65e80d75608c0a392320"
     },
     {
       "path": "skills/verify-java-architecture-rules/LICENSE",
@@ -527,7 +591,7 @@
     },
     {
       "path": "skills/verify-java-architecture-rules/SKILL.md",
-      "sha256": "7cd81884e5f22e44b831da7d488b3ac7adf0fb3309251d6dff14d14335c5abec"
+      "sha256": "20f2a9137e655c194a674fdaa12df3008a58098e382208b9cdb7c220f3c676ce"
     },
     {
       "path": "skills/verify-java-architecture-rules/assets/ArchitectureRulesTest.java.template",
@@ -546,6 +610,10 @@
       "sha256": "60c63b5e86c08e510ed1d0e34dda4fdfccda7ccfefea442926130603050d5be8"
     },
     {
+      "path": "skills/verify-java-architecture-rules/references/usage-contract.md",
+      "sha256": "5d660aef537838d62ab7357a947335673b632b725328955a0f92df0757cc55b2"
+    },
+    {
       "path": "skills/verify-java-architecture-rules/references/design-checklist.md",
       "sha256": "86df9300acff743b4347faa7560096e39a99f4d2d67cd36ebe002cb047da456c"
     },
@@ -559,7 +627,7 @@
     },
     {
       "path": "skills/verify-java-architecture-rules/scripts/artifact.py",
-      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+      "sha256": "e7285df610128df636fbdfcc9d9338fab485687dd0cb65e80d75608c0a392320"
     },
     {
       "path": "skills/review-architecture-outcomes/LICENSE",
@@ -567,7 +635,7 @@
     },
     {
       "path": "skills/review-architecture-outcomes/SKILL.md",
-      "sha256": "a1a7b3626d1c3705db69eef9c7234e36416c8cbb61c6f828d7a044a164d47f81"
+      "sha256": "5d293e7fca68b2a5cc7a9d9063bdb4acfab4adac0b420b3cfff2c7cd39b29620"
     },
     {
       "path": "skills/review-architecture-outcomes/assets/template.md",
@@ -580,6 +648,10 @@
     {
       "path": "skills/review-architecture-outcomes/assets/example.md",
       "sha256": "c821f61bedced6f66108c75521426193ff554dd4339f6659f0f036b36dade5a5"
+    },
+    {
+      "path": "skills/review-architecture-outcomes/references/usage-contract.md",
+      "sha256": "56d6c3655f0ae3e8fbbc5b49a379a272e69350ceff4d939344c8ba2c84016ebc"
     },
     {
       "path": "skills/review-architecture-outcomes/references/design-checklist.md",
@@ -595,7 +667,7 @@
     },
     {
       "path": "skills/review-architecture-outcomes/scripts/artifact.py",
-      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+      "sha256": "e7285df610128df636fbdfcc9d9338fab485687dd0cb65e80d75608c0a392320"
     },
     {
       "path": "skills/learn-from-production-incidents/LICENSE",
@@ -603,7 +675,7 @@
     },
     {
       "path": "skills/learn-from-production-incidents/SKILL.md",
-      "sha256": "82d7cc979a8608e6218a34e7fc6c71ae05740dbb6e8429e8ac4ae2ef9549a4b7"
+      "sha256": "916efd0a59abae626fcc224089a6e11eecc63fd01037db786daf7e53ac089cf4"
     },
     {
       "path": "skills/learn-from-production-incidents/assets/template.md",
@@ -616,6 +688,10 @@
     {
       "path": "skills/learn-from-production-incidents/assets/example.md",
       "sha256": "b8638d5b1f7ea18382a8ad53c00927aa6d62d8d36cef469559de7590bf1fb1ce"
+    },
+    {
+      "path": "skills/learn-from-production-incidents/references/usage-contract.md",
+      "sha256": "c944ab9edd817893177122e6cdb0ab81a35e368841dc586f886806c98a0c7e2e"
     },
     {
       "path": "skills/learn-from-production-incidents/references/design-checklist.md",
@@ -631,7 +707,7 @@
     },
     {
       "path": "skills/learn-from-production-incidents/scripts/artifact.py",
-      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+      "sha256": "e7285df610128df636fbdfcc9d9338fab485687dd0cb65e80d75608c0a392320"
     },
     {
       "path": "skills/prioritize-architecture-debt/LICENSE",
@@ -639,7 +715,7 @@
     },
     {
       "path": "skills/prioritize-architecture-debt/SKILL.md",
-      "sha256": "99ae70c24918f4089a2a71102d339e87d1da3ebd775b9a85bb38be902fbbc77f"
+      "sha256": "32ccb64f0a7be0e916dcc300b2e9348a6211417ec92d20d815adf278952b68cf"
     },
     {
       "path": "skills/prioritize-architecture-debt/assets/template.md",
@@ -652,6 +728,10 @@
     {
       "path": "skills/prioritize-architecture-debt/assets/example.md",
       "sha256": "674fb3ee2730d13492380c37d6a9be610c74c9e531fd70e15cff74d95d2d5ab8"
+    },
+    {
+      "path": "skills/prioritize-architecture-debt/references/usage-contract.md",
+      "sha256": "c74690f00f10ff549e37c356dccf85c07b19f30998a46b8a5a50ea298be69229"
     },
     {
       "path": "skills/prioritize-architecture-debt/references/design-checklist.md",
@@ -667,7 +747,7 @@
     },
     {
       "path": "skills/prioritize-architecture-debt/scripts/artifact.py",
-      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+      "sha256": "e7285df610128df636fbdfcc9d9338fab485687dd0cb65e80d75608c0a392320"
     },
     {
       "path": "skills/communicate-architecture/LICENSE",
@@ -675,7 +755,7 @@
     },
     {
       "path": "skills/communicate-architecture/SKILL.md",
-      "sha256": "8252a76805f8884c72bfc6c952068cbe134879b93301cf644639ca4f118a0df6"
+      "sha256": "13b9e457e1bc395c11db22d791225e3b54c8bb5ae7604ce49ba60a101f70f6ef"
     },
     {
       "path": "skills/communicate-architecture/assets/template.md",
@@ -688,6 +768,10 @@
     {
       "path": "skills/communicate-architecture/assets/example.md",
       "sha256": "b122fc54be6615b4917067fe9453c2a809d7a75362e3e70dbdec552426be15e4"
+    },
+    {
+      "path": "skills/communicate-architecture/references/usage-contract.md",
+      "sha256": "3b5e4fa66d83c39b9345915e8f5fcab60e0c9b1b92b22ac5a86214110fad6d0b"
     },
     {
       "path": "skills/communicate-architecture/references/design-checklist.md",
@@ -703,7 +787,7 @@
     },
     {
       "path": "skills/communicate-architecture/scripts/artifact.py",
-      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+      "sha256": "e7285df610128df636fbdfcc9d9338fab485687dd0cb65e80d75608c0a392320"
     },
     {
       "path": "skills/manage-architecture-exceptions/LICENSE",
@@ -711,7 +795,7 @@
     },
     {
       "path": "skills/manage-architecture-exceptions/SKILL.md",
-      "sha256": "6edad10b3b97d1ead1a641df65a1af51547d2457a47e092f2ab01870472845fc"
+      "sha256": "6ea70334e7d4a943b40ffa16913c88289eb9a7b5f4d736ada99ab40440fa4409"
     },
     {
       "path": "skills/manage-architecture-exceptions/assets/template.md",
@@ -724,6 +808,10 @@
     {
       "path": "skills/manage-architecture-exceptions/assets/example.md",
       "sha256": "8a382d33f7503322979e26764c8abb23365336baa0b49ee104c45f9cb6269dda"
+    },
+    {
+      "path": "skills/manage-architecture-exceptions/references/usage-contract.md",
+      "sha256": "e5f7f8ca02a045140fa8b77bd6ec34f466d94b8ece8c6ddff2229d0dcba13532"
     },
     {
       "path": "skills/manage-architecture-exceptions/references/design-checklist.md",
@@ -739,7 +827,7 @@
     },
     {
       "path": "skills/manage-architecture-exceptions/scripts/artifact.py",
-      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+      "sha256": "e7285df610128df636fbdfcc9d9338fab485687dd0cb65e80d75608c0a392320"
     },
     {
       "path": "skills/map-business-capabilities/LICENSE",
@@ -747,7 +835,7 @@
     },
     {
       "path": "skills/map-business-capabilities/SKILL.md",
-      "sha256": "b95a428eab051f6327466319b7e0ac9f89a89180f279e085e33265eb35d83210"
+      "sha256": "da71ca49fdf7bb7873df64b0df9c33b3403caa6bbfa45c21413e6c7b458f8f27"
     },
     {
       "path": "skills/map-business-capabilities/assets/template.md",
@@ -760,6 +848,10 @@
     {
       "path": "skills/map-business-capabilities/assets/example.md",
       "sha256": "3a34f8e84b35a9ac2604726a3392ef0c96c4b90a10fc0b3309d20530db745523"
+    },
+    {
+      "path": "skills/map-business-capabilities/references/usage-contract.md",
+      "sha256": "53e298f2cf086f7612f5b809a764f746641db838876f045d5fbdfd51a6d80084"
     },
     {
       "path": "skills/map-business-capabilities/references/design-checklist.md",
@@ -775,7 +867,7 @@
     },
     {
       "path": "skills/map-business-capabilities/scripts/artifact.py",
-      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+      "sha256": "e7285df610128df636fbdfcc9d9338fab485687dd0cb65e80d75608c0a392320"
     },
     {
       "path": "skills/coordinate-cross-system-solution/LICENSE",
@@ -783,7 +875,7 @@
     },
     {
       "path": "skills/coordinate-cross-system-solution/SKILL.md",
-      "sha256": "eedb021d2c700da49e86e201ed1e7781635b1835911bebf26d27402702d646c3"
+      "sha256": "ffd742004cab1900aef72598f815db2916bd3b21d7df80e7c57959dda11f4399"
     },
     {
       "path": "skills/coordinate-cross-system-solution/assets/template.md",
@@ -796,6 +888,10 @@
     {
       "path": "skills/coordinate-cross-system-solution/assets/example.md",
       "sha256": "df1823e3058cb7b08c32d09e25243ae944f686693f13ccde8ae74d3d9f97f53e"
+    },
+    {
+      "path": "skills/coordinate-cross-system-solution/references/usage-contract.md",
+      "sha256": "8e57a8f3bf415b2f139da6b9994b7b6d0168d11585a5df42ecdd878ba10df706"
     },
     {
       "path": "skills/coordinate-cross-system-solution/references/design-checklist.md",
@@ -811,7 +907,7 @@
     },
     {
       "path": "skills/coordinate-cross-system-solution/scripts/artifact.py",
-      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+      "sha256": "e7285df610128df636fbdfcc9d9338fab485687dd0cb65e80d75608c0a392320"
     },
     {
       "path": "skills/evaluate-ai-system-quality/LICENSE",
@@ -819,7 +915,7 @@
     },
     {
       "path": "skills/evaluate-ai-system-quality/SKILL.md",
-      "sha256": "66d9b2eb68a3be7db65d9f09e3be71c64841fd97f51cf1f3523c930e1f144ea8"
+      "sha256": "d238ae1e38828cab59c5e2e87abc917af32b6e72f6df1373ebe93e984f7f9b92"
     },
     {
       "path": "skills/evaluate-ai-system-quality/assets/template.md",
@@ -832,6 +928,10 @@
     {
       "path": "skills/evaluate-ai-system-quality/assets/example.md",
       "sha256": "4e0eb2c3c559a8cc23fc8b895f2913f036b73507a9b3ef733bff89c58c2e0b54"
+    },
+    {
+      "path": "skills/evaluate-ai-system-quality/references/usage-contract.md",
+      "sha256": "2064d7c91dbdc23306f61edb544d640ad0cdf31442f6b1caca97209438853d9f"
     },
     {
       "path": "skills/evaluate-ai-system-quality/references/design-checklist.md",
@@ -847,7 +947,7 @@
     },
     {
       "path": "skills/evaluate-ai-system-quality/scripts/artifact.py",
-      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+      "sha256": "e7285df610128df636fbdfcc9d9338fab485687dd0cb65e80d75608c0a392320"
     },
     {
       "path": "skills/develop-team-architecture-autonomy/LICENSE",
@@ -855,7 +955,7 @@
     },
     {
       "path": "skills/develop-team-architecture-autonomy/SKILL.md",
-      "sha256": "606e230cba61d5ad33f5fc506aa30f88a663555259e111fcdf9dca66377417d3"
+      "sha256": "1a566c4f48c98d59512acd968c87c2f1dc797a3aa09df699b86f9fe8aefb942a"
     },
     {
       "path": "skills/develop-team-architecture-autonomy/assets/template.md",
@@ -868,6 +968,10 @@
     {
       "path": "skills/develop-team-architecture-autonomy/assets/example.md",
       "sha256": "dc91edfeff151166bc2ccad1dda553770a549ce70e5f16d8a913239795251b78"
+    },
+    {
+      "path": "skills/develop-team-architecture-autonomy/references/usage-contract.md",
+      "sha256": "3b3f47598ac5eda24677cb3c05edb660a61b7e97ea71a21f22d32c047183e7c1"
     },
     {
       "path": "skills/develop-team-architecture-autonomy/references/design-checklist.md",
@@ -883,7 +987,7 @@
     },
     {
       "path": "skills/develop-team-architecture-autonomy/scripts/artifact.py",
-      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+      "sha256": "e7285df610128df636fbdfcc9d9338fab485687dd0cb65e80d75608c0a392320"
     },
     {
       "path": "skills/maintain-architecture-knowledge/LICENSE",
@@ -891,7 +995,7 @@
     },
     {
       "path": "skills/maintain-architecture-knowledge/SKILL.md",
-      "sha256": "c2285dce14aa8d516fb64f36844d67e6905242e8f68d2c65d68f8ee494039b99"
+      "sha256": "a8c7e0a1810de99beecd79569cbb194423c0c5004f3cf041ba6d36547ad77831"
     },
     {
       "path": "skills/maintain-architecture-knowledge/assets/template.md",
@@ -904,6 +1008,10 @@
     {
       "path": "skills/maintain-architecture-knowledge/assets/example.md",
       "sha256": "ad838d283a59326cf2105ae0bdfd37319ae754e3b42f36c5552d38ef489b80a3"
+    },
+    {
+      "path": "skills/maintain-architecture-knowledge/references/usage-contract.md",
+      "sha256": "7461546cce1d6950827476072b60ee6efdeb6341797f4a399d24e08df8298ca4"
     },
     {
       "path": "skills/maintain-architecture-knowledge/references/design-checklist.md",
@@ -919,7 +1027,7 @@
     },
     {
       "path": "skills/maintain-architecture-knowledge/scripts/artifact.py",
-      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+      "sha256": "e7285df610128df636fbdfcc9d9338fab485687dd0cb65e80d75608c0a392320"
     }
   ]
 }

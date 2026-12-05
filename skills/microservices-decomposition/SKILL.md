@@ -1,7 +1,13 @@
 ---
 name: microservices-decomposition
-description: "Splits a monolith or greenfield system into microservices along bounded-context and data-ownership lines rather than arbitrary technical layers. Use when a team is designing service boundaries for a new system or extracting services from an existing monolith and needs a defensible, not-guessed, decomposition."
+description: Splits a monolith or greenfield system into microservices along bounded-context and data-ownership
+  lines rather than arbitrary technical layers. Use when a team is designing service boundaries for a new system
+  or extracting services from an existing monolith and needs a defensible, not-guessed, decomposition.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Microservices Decomposition
 

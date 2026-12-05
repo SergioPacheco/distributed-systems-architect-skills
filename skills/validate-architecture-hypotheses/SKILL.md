@@ -1,7 +1,13 @@
 ---
 name: validate-architecture-hypotheses
-description: Design and interpret falsifiable architecture experiments before costly commitments. Use for uncertain capacity, provider behavior, failure recovery, migration feasibility, performance claims, or proof-of-concept planning and result review.
+description: Design and interpret falsifiable architecture experiments before costly commitments. Use for uncertain
+  capacity, provider behavior, failure recovery, migration feasibility, performance claims, or proof-of-concept
+  planning and result review.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Validate Architecture Hypotheses
 

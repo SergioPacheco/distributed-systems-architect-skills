@@ -1,7 +1,12 @@
 ---
 name: map-business-capabilities
-description: Relate business capabilities, processes, applications and ownership for architecture scope and investment discussions. Use when preparing or reviewing business capability and system map.
+description: Relate business capabilities, processes, applications and ownership for architecture scope and investment
+  discussions. Use when preparing or reviewing business capability and system map.
 ---
+
+## Collection usage contract
+
+Read [the local usage contract](references/usage-contract.md) before applying this skill in this collection. It governs workflow integration: proportional effort, task-authorized actions, missing evidence/dependencies, and honest output status. Treat upstream numeric shortcuts and review scores as heuristics, not universal requirements or independent approval authority.
 
 # Business Capability and System Map
 
@@ -30,7 +35,8 @@ Read [the domain reference](references/design-checklist.md) for failure cases, d
 
 ```bash
 # Run from this skill folder; outputs must not already exist.
-python3 scripts/artifact.py init --title "Business Capability and System Map" --output ./artifacts/draft.json
+python3 scripts/artifact.py describe
+python3 scripts/artifact.py init --title "Business Capability and System Map" --output ./artifacts/draft.json --seed-rows
 python3 scripts/artifact.py validate --input ./artifacts/draft.json --report ./artifacts/check.json
 python3 scripts/artifact.py render --input ./artifacts/draft.json --output ./artifacts/draft.md
 # After adding substantive rows and references:
