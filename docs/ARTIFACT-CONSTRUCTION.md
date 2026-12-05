@@ -51,7 +51,7 @@ All output files are created exclusively: existing files are not overwritten. Us
 
 Evidence kinds distinguish observations, stakeholder claims, assumptions, proposals, approval claims and test-result claims. Section rows reference known evidence IDs. Executed-check claims require test-result references. Approved/verified status requires approval evidence; fictional examples cannot claim either. Verified status additionally requires nonempty passing checks and strict field completeness.
 
-These are consistency checks over supplied data, not evidence authentication. The script cannot verify whether an approval is genuine, whether an evidence source was inspected, whether a human reviewer is qualified, or whether the recorded tests were appropriate. Strict success is not a design-quality score or production-readiness decision. Unknown owners and thresholds must remain visible rather than being fabricated to satisfy a checker.
+Checks validate supplied structure and references, not evidence authenticity or technical correctness. Leave unknown owners and thresholds explicit.
 
 ## Build a document bundle
 
@@ -63,11 +63,11 @@ python3 scripts/build_architecture_case.py   --input-dir artifacts/case-inputs -
 
 This produces one Markdown document per input plus `CASE.md` navigation and `index.json` with source-file hashes, declared status and fictional flags. Inputs are validated before the destination is created. Existing destination directories are rejected. Add `--strict` for field completeness, or `--require-all` only when intentionally exercising the entire 22-workflow catalog. Most projects should select fewer artifacts.
 
-The builder does not check semantic consistency between documents or solve architecture choices. A bundle of alternative proposals must not be presented as one approved implementation plan.
+Review cross-document consistency and decision status before sharing a bundle.
 
 ## Explore populated examples
 
-Start with [the generated example index](../examples/artifact-case/CASE.md). It contains 22 fictional, proposed teaching-plan artifacts. They illustrate different responsibilities and assumptions, not a coherent production-ready target architecture. Some deliberately retain unknown authority or thresholds; their completeness warnings are useful.
+Browse [22 fictional teaching-plan artifacts](../examples/artifact-case/CASE.md). They illustrate separate proposals, not a single approved architecture.
 
 Reproduce the example bundle into a fresh directory:
 
@@ -81,13 +81,13 @@ python3 scripts/generate_example_case.py --output-dir artifacts/example-case-v1
 python3 skills/design-deployment-and-connectivity/scripts/topology.py   --input skills/design-deployment-and-connectivity/assets/topology-example.json   --output artifacts/topology-v1.md
 ```
 
-The diagram labels each relationship observed, inferred or proposed. It uses 3–5 nodes per branching view, rejects unsafe delimiters and requires evidence references. It renders supplied data; it does not discover infrastructure, validate network access or authenticate evidence. Split larger systems into separate views.
+Relationships are labeled observed, inferred or proposed and require evidence references. Use 3–5 nodes per branching view; split larger systems. The diagram renders supplied data, not discovered infrastructure.
 
 ## Use from Kiro
 
 Import or copy a selected entire skill folder into a supported workspace/global skill location. Each new artifact folder runs independently with Python 3 standard library; the main repository is not required for its local script. Root-level case assembly does require the cloned repository. Preserve references, assets, scripts and license together.
 
-Use the [artifact-lifecycle selection profile](../profiles/artifact-lifecycle.json) to select workflows, not as a Kiro agent configuration. Python portability was tested by copying all 22 folders to temporary directories and running them separately. Actual discovery/activation in Kiro IDE and CLI remains untested. Do not replace existing agent settings or grant production/MCP permissions during import.
+Select workflows with [the artifact-lifecycle profile](../profiles/artifact-lifecycle.json). All 22 folders were tested independently in temporary directories. For copying and Kiro activation limits, see [the tooling guide](SANDBOX-AND-USABILITY.md).
 
 ## Reproduce repository checks
 
@@ -98,4 +98,4 @@ python3 scripts/check_artifact_bundles.py
 python3 -m unittest discover -s tests -v
 ```
 
-The current checks exercise shape/provenance, deterministic rendering, every standalone package, draft versus strict completeness, fake status claims, missing evidence IDs, duplicate keys/rows, output preservation, bundle assembly and bounded topology generation. They do not execute the Java template, application, database, broker, model provider or production controls.
+See [delivery status](IMPLEMENTATION-STATUS.md) for check coverage and unverified integrations.

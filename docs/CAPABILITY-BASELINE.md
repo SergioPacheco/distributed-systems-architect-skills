@@ -1,6 +1,6 @@
 # Architecture capability baseline
 
-Current inventory: 87 skills (60 imports, 27 originals); 18 responsibility areas. All previously listed candidate workflow gaps have implementations and artifact resources. Capability validation remains partial; the counts are not a completeness or quality score.
+87 skills across 18 responsibility areas. Validation remains partial; see [delivery status](IMPLEMENTATION-STATUS.md).
 
 | Capability | Priority | Supporting skills | Status | Expected output |
 |---|---|---|---|---|

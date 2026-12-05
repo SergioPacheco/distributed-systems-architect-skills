@@ -1,6 +1,6 @@
 # Full-Lifecycle Architecture Skills — Delivery Plan
 
-Status: implementation in progress; consult [current delivery status](IMPLEMENTATION-STATUS.md). The milestones below retain their original planning scope. Planning date: 2026-12-05. Repository content remains in English. No new skills are created or installed by this plan.
+Plan dated 2026-12-05. See [current delivery status](IMPLEMENTATION-STATUS.md) for completed work.
 
 ## 1. Product goal and bounded completeness
 
@@ -21,7 +21,7 @@ The final outcome is an agreed decision that can be implemented, operated, and c
 
 ## 3. Capability map and candidate backlog
 
-Names below are proposed candidates, not existing or approved skills. Audit existing coverage before deciding to add a folder. One skill may cover several responsibilities; do not generate one skill per pattern automatically.
+Original candidate backlog; consult [the catalog](SKILL-CATALOG.md) before adding workflows.
 
 | ID | Responsibility and expected output | Reuse starting point | Candidate gap workflows | Priority |
 |---|---|---|---|---|

@@ -1,6 +1,6 @@
 # Core discovery workflows
 
-This batch adds five original procedures to complement the imported design and implementation catalog. Use them before selecting or committing to a solution.
+Frame the problem and gather evidence before choosing a solution.
 
 | Workflow | Main output | Handoff |
 |---|---|---|
@@ -9,8 +9,6 @@ This batch adds five original procedures to complement the imported design and i
 | [Investigate current architecture](../skills/investigate-current-architecture/SKILL.md) | Supported current-state model | Diagnosis and design comparison |
 | [Elicit quality scenarios](../skills/elicit-quality-scenarios/SKILL.md) | Proposed/agreed quality scenarios with verification method | Existing nfr-to-architecture-mapping skill |
 | [Validate hypotheses](../skills/validate-architecture-hypotheses/SKILL.md) | Experiment protocol and bounded interpretation | ADR and decision revision |
-
-Each original skill contains a local output template, MIT license and optional OpenAI UI metadata. The metadata does not imply Kiro integration has been tested.
 
 ## Use with an existing project
 
@@ -26,10 +24,8 @@ report. Identify what we need to measure before comparing designs.
 Do not change application code or contact stakeholders.
 ```
 
-The [core-discovery profile](../profiles/core-discovery.json) is a selection list, not an installer or Kiro configuration. Preserve whole skill folders when importing through a supported host. The five skills have no mandatory skill dependencies; they can hand off artifacts without assuming another package is installed.
+Use the [core-discovery profile](../profiles/core-discovery.json) to select these workflows. See [copying instructions](SANDBOX-AND-USABILITY.md).
 
-## Coverage and limits
+## Evaluation
 
-The new workflows address named gaps in CAP-01, CAP-02, CAP-03 and CAP-09 and contribute to CAP-14. They do not complete these broad capabilities by themselves. Stakeholder ownership remains organizationally assigned, not granted to the agent. Imported design skills remain unmodified. Preliminary fictional exercises are not production evidence or Kiro smoke tests.
-
-Evaluation inputs and the rubric are in [core discovery cases](../evaluations/cases/core-discovery/rubric.md). Read recorded results for the actual execution status.
+[Cases and rubric](../evaluations/cases/core-discovery/rubric.md) · [Recorded results and limits](IMPLEMENTATION-STATUS.md)

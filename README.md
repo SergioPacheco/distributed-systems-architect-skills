@@ -2,7 +2,7 @@
 
 **Make architecture decisions you can explain, implement and verify.**
 
-87 skills · 22 artifact builders · Python tooling · English documentation
+87 skills · 22 artifact builders · Python tooling
 
 ![Three project routes converge on evidence-based architecture decisions](docs/images/project-routes.svg)
 
