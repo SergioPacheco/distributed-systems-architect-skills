@@ -1,0 +1,37 @@
+# Third-party notices
+
+Imported skill folders are unmodified. Copyright and license notices are preserved below and in licenses/.
+
+## anilamar/software-architecture-skills
+
+Source: https://github.com/anilamar/software-architecture-skills
+
+Commit: `e7813b884fa4f5c170275c7970b8d14fe1cadac3`
+
+License: MIT; see [license](licenses/anilamar-LICENSE).
+
+Imported skills: nfr-to-architecture-mapping, architecture-decision-record-authoring, domain-driven-design-context-mapping, c4-model-diagramming, sequence-diagram-authoring, async-messaging-architecture, event-driven-architecture-design, data-consistency-model-selection, idempotency-design-for-apis, saga-pattern-for-distributed-transactions, circuit-breaker-pattern-design, capacity-planning-and-scaling-model, cost-aware-architecture-design, observability-architecture-design, security-architecture-review, high-availability-architecture-design, disaster-recovery-architecture-planning, zero-downtime-deployment-architecture, architecture-fitness-function-design, strangler-fig-migration-pattern.
+
+## imadnan4/architect-skills
+
+Source: https://github.com/imadnan4/architect-skills
+
+Commit: `8b55d0598fdfee70a44045839288245e290f3ea5`
+
+License: MIT; see [license](licenses/imadnan4-LICENSE).
+
+Imported skills: ai-system-architecture, api-domain-architecture, architecture-decision-framework, architecture-principles, architecture-review, codebase-architecture, context-engineering, database-intelligence, production-engineering, scalability-distributed-systems, security-by-design.
+
+## obra/superpowers
+
+Source: https://github.com/obra/superpowers
+
+Commit: `22f0b463e7a5e579904dd6211a520321035526f7`
+
+License: MIT; see [license](licenses/superpowers-LICENSE).
+
+Imported skills: systematic-debugging, verification-before-completion, receiving-code-review.
+
+## Reference only
+
+https://github.com/eralmansouri/skills — not copied: no explicit license found in the inspected checkout. Public availability alone was not treated as permission to redistribute.

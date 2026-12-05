@@ -1,0 +1,475 @@
+{
+  "imported_on": "2026-12-05",
+  "sources": [
+    {
+      "repository": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "license": "MIT",
+      "skills": [
+        "nfr-to-architecture-mapping",
+        "architecture-decision-record-authoring",
+        "domain-driven-design-context-mapping",
+        "c4-model-diagramming",
+        "sequence-diagram-authoring",
+        "async-messaging-architecture",
+        "event-driven-architecture-design",
+        "data-consistency-model-selection",
+        "idempotency-design-for-apis",
+        "saga-pattern-for-distributed-transactions",
+        "circuit-breaker-pattern-design",
+        "capacity-planning-and-scaling-model",
+        "cost-aware-architecture-design",
+        "observability-architecture-design",
+        "security-architecture-review",
+        "high-availability-architecture-design",
+        "disaster-recovery-architecture-planning",
+        "zero-downtime-deployment-architecture",
+        "architecture-fitness-function-design",
+        "strangler-fig-migration-pattern"
+      ]
+    },
+    {
+      "repository": "imadnan4/architect-skills",
+      "commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
+      "license": "MIT",
+      "skills": [
+        "ai-system-architecture",
+        "api-domain-architecture",
+        "architecture-decision-framework",
+        "architecture-principles",
+        "architecture-review",
+        "codebase-architecture",
+        "context-engineering",
+        "database-intelligence",
+        "production-engineering",
+        "scalability-distributed-systems",
+        "security-by-design"
+      ]
+    },
+    {
+      "repository": "obra/superpowers",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "license": "MIT",
+      "skills": [
+        "systematic-debugging",
+        "verification-before-completion",
+        "receiving-code-review"
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "skills/nfr-to-architecture-mapping/README.md",
+      "source_path": "skills/nfr-to-architecture-mapping/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "15ff0aa8a482dbfa8ad947c9b19233767d3c732dc6c92eaf7affe5d3a24127f3"
+    },
+    {
+      "path": "skills/nfr-to-architecture-mapping/SKILL.md",
+      "source_path": "skills/nfr-to-architecture-mapping/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "7a03fcfab722a52e07eeac12c8b61d25e836d652e340b1b6826e15e07868ceff"
+    },
+    {
+      "path": "skills/architecture-decision-record-authoring/README.md",
+      "source_path": "skills/architecture-decision-record-authoring/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "9b1bfc34d5a6a0861dcdebe2e24949ad9f4ad02dfe69312ad248b237d88d8116"
+    },
+    {
+      "path": "skills/architecture-decision-record-authoring/SKILL.md",
+      "source_path": "skills/architecture-decision-record-authoring/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "bb43fc8196c0d1171847d8175da7573b5ee38cac8048fb03c5f0bdb522c2e667"
+    },
+    {
+      "path": "skills/domain-driven-design-context-mapping/README.md",
+      "source_path": "skills/domain-driven-design-context-mapping/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "2cdf69249c6907830a785cb0beb1403c9954c1dac344066e57ae6d274ea0f47b"
+    },
+    {
+      "path": "skills/domain-driven-design-context-mapping/SKILL.md",
+      "source_path": "skills/domain-driven-design-context-mapping/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "003b7e116e783f923eee663b963649ffe7c5796c00bb1d37b56196e40657c817"
+    },
+    {
+      "path": "skills/c4-model-diagramming/README.md",
+      "source_path": "skills/c4-model-diagramming/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "c2e982337c83857f39179cce9a7f7d9e1aaa5053f06038251d4ee7b9678caf26"
+    },
+    {
+      "path": "skills/c4-model-diagramming/SKILL.md",
+      "source_path": "skills/c4-model-diagramming/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "df90504c1623d3973d6a7a23b7e075a14cc386632b21cfc37fe21ad97f0d3c47"
+    },
+    {
+      "path": "skills/sequence-diagram-authoring/README.md",
+      "source_path": "skills/sequence-diagram-authoring/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "b6f9c08aef275b556ca6e143c23c18c1e88584825f675c700f8bf0f5cb506800"
+    },
+    {
+      "path": "skills/sequence-diagram-authoring/SKILL.md",
+      "source_path": "skills/sequence-diagram-authoring/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "d4a51058d149d0ae460051c0a06f808bbda3a32ed37d8d1f1ede3e2465b8371c"
+    },
+    {
+      "path": "skills/async-messaging-architecture/README.md",
+      "source_path": "skills/async-messaging-architecture/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "b1437e09ebe46d0fb54626d849295eb4ec99ba7230c9c52b00efdf1e3b2716f2"
+    },
+    {
+      "path": "skills/async-messaging-architecture/SKILL.md",
+      "source_path": "skills/async-messaging-architecture/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "a29612ff1a1b840e52acac0d4a0e9e30fc01b18732c64ec3c8367634ffbf46f2"
+    },
+    {
+      "path": "skills/event-driven-architecture-design/README.md",
+      "source_path": "skills/event-driven-architecture-design/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "3f7a69311a253a5e0209b56f4213b88a5467428f744f2ccb948e9ed7b58eed66"
+    },
+    {
+      "path": "skills/event-driven-architecture-design/SKILL.md",
+      "source_path": "skills/event-driven-architecture-design/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "3800c1c6541677851a82fcc74d1786e68fb1f5e4ba1bbcf3bd672d1c34dbb934"
+    },
+    {
+      "path": "skills/data-consistency-model-selection/README.md",
+      "source_path": "skills/data-consistency-model-selection/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "4de1d69fcffda664150cc281fbc59d4348c40fe01ea594505ecb3ed0269e8338"
+    },
+    {
+      "path": "skills/data-consistency-model-selection/SKILL.md",
+      "source_path": "skills/data-consistency-model-selection/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "dc4594153d949c143c6c4adcdd98072526356a063adee67de4d2420443fb2055"
+    },
+    {
+      "path": "skills/idempotency-design-for-apis/README.md",
+      "source_path": "skills/idempotency-design-for-apis/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "e60fcd7243af1f4a77984a8752c16051623fcfc7d1d66e381c6b1ad05c715270"
+    },
+    {
+      "path": "skills/idempotency-design-for-apis/SKILL.md",
+      "source_path": "skills/idempotency-design-for-apis/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "80d329285820ed5945826324b0e8b922a5eeade3861e110c736071192d3c0c7a"
+    },
+    {
+      "path": "skills/saga-pattern-for-distributed-transactions/README.md",
+      "source_path": "skills/saga-pattern-for-distributed-transactions/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "414461b243804319d923398806ac2cc73d04218f0e04b89d8daf561e351bbc2e"
+    },
+    {
+      "path": "skills/saga-pattern-for-distributed-transactions/SKILL.md",
+      "source_path": "skills/saga-pattern-for-distributed-transactions/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "35667f1dadad2e72acb628cce818fd33b47b73880900f24046c0f7da2b871d44"
+    },
+    {
+      "path": "skills/circuit-breaker-pattern-design/README.md",
+      "source_path": "skills/circuit-breaker-pattern-design/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "2cf3f62bd52fe5eb1d553df5bdc3fc585eded3b4236fc3c27243ef6ab9ee6bfb"
+    },
+    {
+      "path": "skills/circuit-breaker-pattern-design/SKILL.md",
+      "source_path": "skills/circuit-breaker-pattern-design/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "9b86349b6153fec45d8b4189517dd4b2fe380e1cbc38d8eaf5fa8e2255bd1824"
+    },
+    {
+      "path": "skills/capacity-planning-and-scaling-model/README.md",
+      "source_path": "skills/capacity-planning-and-scaling-model/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "ebab7a15f7e186aeeb7bfe8f826f264c821731f0f023e90b4d45d09eca003fec"
+    },
+    {
+      "path": "skills/capacity-planning-and-scaling-model/SKILL.md",
+      "source_path": "skills/capacity-planning-and-scaling-model/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "4274182d0d7d7c8578337ace67d9d6e56d21f525b185aa35f18dcdcc858edf21"
+    },
+    {
+      "path": "skills/cost-aware-architecture-design/README.md",
+      "source_path": "skills/cost-aware-architecture-design/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "8c89226b7f5fcdaf2014b1f1b4c56fb9d07c81ab8d6b48a898eff19d2309ef8f"
+    },
+    {
+      "path": "skills/cost-aware-architecture-design/SKILL.md",
+      "source_path": "skills/cost-aware-architecture-design/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "f6ea125b3e9d6ef3e1ea3884e9462d8cabc45076cb45b33e5cdca8b9000e57ee"
+    },
+    {
+      "path": "skills/observability-architecture-design/README.md",
+      "source_path": "skills/observability-architecture-design/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "0c0696cc229b52b9891387ec3adcbe06b49dd149ea767fd3ec9fe83737393e9e"
+    },
+    {
+      "path": "skills/observability-architecture-design/SKILL.md",
+      "source_path": "skills/observability-architecture-design/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "0cccaec39ece11e96928fe0639c50d6e6433ad6ee315ac5aabdb956a4ce4ab41"
+    },
+    {
+      "path": "skills/security-architecture-review/README.md",
+      "source_path": "skills/security-architecture-review/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "c977712b25fbb8832a8b917c3b553cc52f5294b5afd24963120151ffdb0662bf"
+    },
+    {
+      "path": "skills/security-architecture-review/SKILL.md",
+      "source_path": "skills/security-architecture-review/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "64637e95ea210108c0770abdc0ccdde5e62d3e72eaad882541831720b11cfef3"
+    },
+    {
+      "path": "skills/high-availability-architecture-design/README.md",
+      "source_path": "skills/high-availability-architecture-design/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "4aea0f9eb4a29dd2f970bb68c87e0bef1b8f8d6c62dafa352679889f582b5358"
+    },
+    {
+      "path": "skills/high-availability-architecture-design/SKILL.md",
+      "source_path": "skills/high-availability-architecture-design/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "1a921ba0f77898fa3449f47b5b34a6196a4a02f2aff34aedbff314e8c12bd413"
+    },
+    {
+      "path": "skills/disaster-recovery-architecture-planning/README.md",
+      "source_path": "skills/disaster-recovery-architecture-planning/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "cabd221368011314f374ab0a74788c19fa49c09d16a2b45f863c338f610024f1"
+    },
+    {
+      "path": "skills/disaster-recovery-architecture-planning/SKILL.md",
+      "source_path": "skills/disaster-recovery-architecture-planning/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "181bf0026eaf88bbe68793bff4542f5895a274ef9f8b4834d1ec0d22f0de6a28"
+    },
+    {
+      "path": "skills/zero-downtime-deployment-architecture/README.md",
+      "source_path": "skills/zero-downtime-deployment-architecture/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "1dab3e35e2183fe84f0369d8423ff9fe444a6f6dbcc87b155a876ad27972ebff"
+    },
+    {
+      "path": "skills/zero-downtime-deployment-architecture/SKILL.md",
+      "source_path": "skills/zero-downtime-deployment-architecture/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "030fe2d8fcdbc360517654571d0423645c519a8fbf9d48ec91a47b41651f94ad"
+    },
+    {
+      "path": "skills/architecture-fitness-function-design/README.md",
+      "source_path": "skills/architecture-fitness-function-design/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "5656099a55e238ce5eb3ab68f4d5ba7f1121868c529aefcb56b3522642cdeb31"
+    },
+    {
+      "path": "skills/architecture-fitness-function-design/SKILL.md",
+      "source_path": "skills/architecture-fitness-function-design/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "9fd8da441aff0179374616959d9ce039e98c0a2bbc99755900b27e8bb823708e"
+    },
+    {
+      "path": "skills/strangler-fig-migration-pattern/README.md",
+      "source_path": "skills/strangler-fig-migration-pattern/README.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "996349c9d9c0365e15a784650c14027285f117c13db05c906557dfd888f15ab5"
+    },
+    {
+      "path": "skills/strangler-fig-migration-pattern/SKILL.md",
+      "source_path": "skills/strangler-fig-migration-pattern/SKILL.md",
+      "source": "anilamar/software-architecture-skills",
+      "commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
+      "sha256": "c324103170cc555f24df940bece3dd75e24d7ad85b34fb40b10843c55218d3aa"
+    },
+    {
+      "path": "skills/ai-system-architecture/SKILL.md",
+      "source_path": "skills/ai-system-architecture/SKILL.md",
+      "source": "imadnan4/architect-skills",
+      "commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
+      "sha256": "847c5691a9487f8cd066afdfda1156e5a30021b1c30466bc3a8380c26214c8f1"
+    },
+    {
+      "path": "skills/api-domain-architecture/SKILL.md",
+      "source_path": "skills/api-domain-architecture/SKILL.md",
+      "source": "imadnan4/architect-skills",
+      "commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
+      "sha256": "787990b8679efc373cf0373382e2585b69bc637855495437d9df01e76713691c"
+    },
+    {
+      "path": "skills/architecture-decision-framework/SKILL.md",
+      "source_path": "skills/architecture-decision-framework/SKILL.md",
+      "source": "imadnan4/architect-skills",
+      "commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
+      "sha256": "34eb6dac66755ebf4dce7e0007703fa110d8687f26b0711edc9caa7dc295a111"
+    },
+    {
+      "path": "skills/architecture-principles/SKILL.md",
+      "source_path": "skills/architecture-principles/SKILL.md",
+      "source": "imadnan4/architect-skills",
+      "commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
+      "sha256": "1ba6ede880740ba152d1346c190293c101f04fa215f36d61382c4d139453fbd6"
+    },
+    {
+      "path": "skills/architecture-review/SKILL.md",
+      "source_path": "skills/architecture-review/SKILL.md",
+      "source": "imadnan4/architect-skills",
+      "commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
+      "sha256": "a0fac1b7bd9c1de8f93e391d70fc1a332c8c5cd6e08d0a008cc26bee5cba326e"
+    },
+    {
+      "path": "skills/codebase-architecture/SKILL.md",
+      "source_path": "skills/codebase-architecture/SKILL.md",
+      "source": "imadnan4/architect-skills",
+      "commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
+      "sha256": "10afcb7969597974270edfb67b9f61b61699fb35d3b4a0a1fa3b5f8568be4dff"
+    },
+    {
+      "path": "skills/context-engineering/SKILL.md",
+      "source_path": "skills/context-engineering/SKILL.md",
+      "source": "imadnan4/architect-skills",
+      "commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
+      "sha256": "5812bab76d65608ddc95e03ce886145f117751785b1043a7fd706dad3de3e381"
+    },
+    {
+      "path": "skills/database-intelligence/SKILL.md",
+      "source_path": "skills/database-intelligence/SKILL.md",
+      "source": "imadnan4/architect-skills",
+      "commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
+      "sha256": "d7d23f0c337ccea957cf7e58bd884e3b54fd781e6334d8b1814bafb12bbf4086"
+    },
+    {
+      "path": "skills/production-engineering/SKILL.md",
+      "source_path": "skills/production-engineering/SKILL.md",
+      "source": "imadnan4/architect-skills",
+      "commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
+      "sha256": "b0321baa8fb8bf3ba8e4293a3d1460facd64efa1da0ab59946523aab8b7d276d"
+    },
+    {
+      "path": "skills/scalability-distributed-systems/SKILL.md",
+      "source_path": "skills/scalability-distributed-systems/SKILL.md",
+      "source": "imadnan4/architect-skills",
+      "commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
+      "sha256": "90c129dc574bf5269c7f81069457ef0daa4b5ae309e06485b1058e1e3a4892b5"
+    },
+    {
+      "path": "skills/security-by-design/SKILL.md",
+      "source_path": "skills/security-by-design/SKILL.md",
+      "source": "imadnan4/architect-skills",
+      "commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
+      "sha256": "d111330c7968b70fa9d9dbc81290ab4d507e27ac16baffdedcc26a98da361a18"
+    },
+    {
+      "path": "skills/systematic-debugging/defense-in-depth.md",
+      "source_path": "skills/systematic-debugging/defense-in-depth.md",
+      "source": "obra/superpowers",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "sha256": "1e175fb86fc357e58c6aebf5441e481e1b7868b4380c0456b63a17eefbd18ba7"
+    },
+    {
+      "path": "skills/systematic-debugging/root-cause-tracing.md",
+      "source_path": "skills/systematic-debugging/root-cause-tracing.md",
+      "source": "obra/superpowers",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "sha256": "75b933b6a8c40bdb2031b10f21654395b56ec6ab6bc7b018c18d3fe57aeb7fb8"
+    },
+    {
+      "path": "skills/systematic-debugging/condition-based-waiting.md",
+      "source_path": "skills/systematic-debugging/condition-based-waiting.md",
+      "source": "obra/superpowers",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "sha256": "e89fec8400d6cd50f43407cec9fab50976ba4d55d0ec2eb51c0bd68036b54c26"
+    },
+    {
+      "path": "skills/systematic-debugging/find-polluter.sh",
+      "source_path": "skills/systematic-debugging/find-polluter.sh",
+      "source": "obra/superpowers",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "sha256": "dd7b8f13c4cc2a24b33ff87b18da9248f3e1c80a085c3316224f69ff0fa5c43c"
+    },
+    {
+      "path": "skills/systematic-debugging/condition-based-waiting-example.ts",
+      "source_path": "skills/systematic-debugging/condition-based-waiting-example.ts",
+      "source": "obra/superpowers",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "sha256": "40ae5ebe497fdf310200e43fe986552546d0a22837c0d39e855db1cfd33eb88e"
+    },
+    {
+      "path": "skills/systematic-debugging/SKILL.md",
+      "source_path": "skills/systematic-debugging/SKILL.md",
+      "source": "obra/superpowers",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "sha256": "51c6435d98c83c42c96ba7c35725a0b2c376cd487fb1a4e6bd0ddbe7e33ef202"
+    },
+    {
+      "path": "skills/verification-before-completion/SKILL.md",
+      "source_path": "skills/verification-before-completion/SKILL.md",
+      "source": "obra/superpowers",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "sha256": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3"
+    },
+    {
+      "path": "skills/receiving-code-review/SKILL.md",
+      "source_path": "skills/receiving-code-review/SKILL.md",
+      "source": "obra/superpowers",
+      "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
+      "sha256": "091df1629510af1b92fc4abd6f96732ebedb4cb2c0f3457e8f2740b0504a2438"
+    }
+  ]
+}
