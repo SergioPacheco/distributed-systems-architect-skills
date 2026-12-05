@@ -1,14 +1,6 @@
-# Architecture artifact construction guide
+# 🧩 Build architecture artifacts
 
-## Purpose
-
-Construct reviewable architecture deliverables from actual project evidence. The toolkit creates documents and checks their structure; humans and appropriate technical tests must establish that decisions, controls and implementation work. A generated artifact is not an approval.
-
-## What is delivered
-
-22 original standalone artifact workflows fill every currently listed candidate gap in CAP-04–08, CAP-10–16 and the new CAP-17–18 responsibilities. They complement the five original discovery workflows and 60 source-based skills. The current repository contains 87 skills. Coverage of the defined topics is implemented as procedures; broader behavioral, specialist, Kiro and production validation remains incomplete.
-
-Each package has `SKILL.md`, `scripts/artifact.py`, `references/artifact-schema.json`, `references/design-checklist.md`, `assets/template.md`, a populated fictional JSON example, its rendered Markdown, standalone MIT license and optional OpenAI UI metadata. The deployment package also constructs a bounded Mermaid topology; the Java package includes an uncompiled ArchUnit integration template.
+22 portable packages create JSON-backed Markdown deliverables. Choose the documents your decision needs. Scripts check structure and references; technical evidence and responsible reviewers establish correctness and approval.
 
 ## Artifact catalog
 
@@ -107,7 +99,3 @@ python3 -m unittest discover -s tests -v
 ```
 
 The current checks exercise shape/provenance, deterministic rendering, every standalone package, draft versus strict completeness, fake status claims, missing evidence IDs, duplicate keys/rows, output preservation, bundle assembly and bounded topology generation. They do not execute the Java template, application, database, broker, model provider or production controls.
-
-## Usability update
-
-The artifact scripts now support `describe` and `init --seed-rows`. Seeded fields remain UNKNOWN until actual inputs are supplied, and ordinary validation reports include strict completeness issues. See [sandbox and usability](SANDBOX-AND-USABILITY.md) for search, preparation, selective copying and actual test coverage.
