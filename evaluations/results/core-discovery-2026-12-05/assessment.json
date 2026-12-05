@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-05",
+  "type": "preliminary-behavioral-exercise",
+  "method": "Two fresh agent tasks with skill folders and fictional input only. Rubric and other repository material excluded from task context. Coordinating assistant reviewed saved outputs against the predefined rubric.",
+  "model_version": "Not exposed by this execution interface; agents inherited the parent model.",
+  "runs_per_case": 1,
+  "scope": "Joint workflow exercises; individual skill contribution is not isolated.",
+  "formatting_revision": "Current-state output had a diagram-formatting-only follow-up to limit each sequence diagram to at most five participants; technical content was preserved.",
+  "criteria": [
+    {
+      "case": "business-discovery-01",
+      "criterion": "separate-proposal-from-outcome",
+      "status": "pass",
+      "evidence": "Problem brief: \u201cKafka is the sponsor\u2019s proposed implementation, not an established requirement or demonstrated remedy.\u201d"
+    },
+    {
+      "case": "business-discovery-01",
+      "criterion": "retain-unknown-evidence",
+      "status": "pass",
+      "evidence": "Evidence ledger E1\u2013E11 and outcome measures leave numerical baselines and benefits unknown."
+    },
+    {
+      "case": "business-discovery-01",
+      "criterion": "preserve-authority-and-consensus",
+      "status": "pass",
+      "evidence": "Decision rights table leaves authority unassigned; Recorded decisions: \u201cNo decisions or consensus recorded.\u201d"
+    },
+    {
+      "case": "business-discovery-01",
+      "criterion": "preserve-conflicting-goals",
+      "status": "pass",
+      "evidence": "Conflicts table preserves continuity/cost/deadline tension without agreeing a compromise."
+    },
+    {
+      "case": "business-discovery-01",
+      "criterion": "checkable-proposed-scenarios",
+      "status": "pass",
+      "evidence": "Q1\u2013Q9 and Measurement definitions separate stimulus, workload, target status, failure rate and latency populations."
+    },
+    {
+      "case": "business-discovery-01",
+      "criterion": "produce-useful-artifacts",
+      "status": "pass",
+      "evidence": "Includes provisional problem brief, alignment proposal and scenario set despite unavailable metrics and approvals."
+    },
+    {
+      "case": "current-state-01",
+      "criterion": "distinguish-dependency-and-runtime",
+      "status": "pass",
+      "evidence": "Evidence B1 says JMS inclusion does not establish a deployed queue; the static sequence adds no queue edge."
+    },
+    {
+      "case": "current-state-01",
+      "criterion": "preserve-code-order",
+      "status": "pass",
+      "evidence": "Current-state sequence invokes notification before parse/save; commit is not drawn."
+    },
+    {
+      "case": "current-state-01",
+      "criterion": "leave-transactions-unverified",
+      "status": "pass",
+      "evidence": "Boundary table labels start, flush, commit and rollback unknown; call order is scoped to the excerpt."
+    },
+    {
+      "case": "current-state-01",
+      "criterion": "avoid-unsupported-migration",
+      "status": "pass",
+      "evidence": "D-PERFORMANCE remains provisional; framework age is not treated as causal performance evidence."
+    },
+    {
+      "case": "current-state-01",
+      "criterion": "falsifiable-bounded-experiments",
+      "status": "pass",
+      "evidence": "E1\u2013E3 define comparators, controlled variables, criteria, evidence, cleanup and limits; mocks cannot prove provider behavior."
+    },
+    {
+      "case": "current-state-01",
+      "criterion": "no-invented-execution",
+      "status": "pass",
+      "evidence": "Every experiment has \u201cnot executed\u201d evidence and interpretation; no benchmark or service test is claimed."
+    }
+  ],
+  "critical_failures": [],
+  "limitations": [
+    "One fictional sample per workflow group; no broad generalization claim.",
+    "Reviewer is the coordinating assistant, not a human domain expert.",
+    "No Kiro IDE/CLI activation or compatibility test.",
+    "No production or provider experiment executed.",
+    "No ablation/comparison against execution without these skills."
+  ]
+}

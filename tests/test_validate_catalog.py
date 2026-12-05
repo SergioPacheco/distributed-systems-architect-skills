@@ -36,7 +36,7 @@ class CatalogValidationTests(unittest.TestCase):
         self.assertTrue(any('Unknown mapped skill' in e for e in module.validate(self.root)))
 
     def test_unjustified_evaluated_status_is_rejected(self):
-        self.edit_json('catalog/capabilities.json', lambda d: d['capabilities'][0].update(status='evaluated'))
+        self.edit_json('catalog/capabilities.json', lambda d: d['capabilities'][0].update(status='evaluated', evaluation_cases=[]))
         self.assertTrue(any('without evidence' in e for e in module.validate(self.root)))
 
     def test_path_escape_is_rejected(self):
@@ -46,6 +46,30 @@ class CatalogValidationTests(unittest.TestCase):
     def test_untracked_import_is_rejected(self):
         (self.root / 'skills' / 'ai-system-architecture' / 'untracked.txt').write_text('extra')
         self.assertTrue(any('file inventory' in e for e in module.validate(self.root)))
+
+    def test_original_tampering_is_rejected(self):
+        file = self.root / 'skills/discover-architecture-problem/references/output-template.md'
+        file.write_text(file.read_text() + '\nChanged template.\n')
+        self.assertTrue(any('Original content hash mismatch' in e for e in module.validate(self.root)))
+
+    def test_original_revision_mismatch_is_rejected(self):
+        def mutate(data):
+            original = next(s for s in data['skills'] if s['content_status'] == 'repository-original')
+            original['original_revision'] = 'incorrect-revision'
+        self.edit_json('catalog/skills.json', mutate)
+        self.assertTrue(any('Original revision mismatch' in e for e in module.validate(self.root)))
+
+    def test_behavioral_status_needs_result(self):
+        def mutate(data):
+            data['skills'][0].update(behavioral_status='preliminary-evaluated', evaluation_results=[])
+        self.edit_json('catalog/skills.json', mutate)
+        self.assertTrue(any('Behavioral status without evidence' in e for e in module.validate(self.root)))
+
+    def test_missing_result_is_rejected(self):
+        def mutate(data):
+            data['skills'][0].update(behavioral_status='preliminary-evaluated', evaluation_results=['evaluations/results/absent.md'])
+        self.edit_json('catalog/skills.json', mutate)
+        self.assertTrue(any('Missing evaluation result' in e for e in module.validate(self.root)))
 
 if __name__ == '__main__':
     unittest.main()

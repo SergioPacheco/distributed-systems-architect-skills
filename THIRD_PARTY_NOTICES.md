@@ -35,3 +35,7 @@ Imported skills: systematic-debugging, verification-before-completion, receiving
 ## Reference only
 
 https://github.com/eralmansouri/skills — not copied: no explicit license found in the inspected checkout. Public availability alone was not treated as permission to redistribute.
+
+## Repository originals
+
+Five core-discovery skill folders are original repository content under the root MIT license, with a copy bundled in each folder. They are not imported from the upstream projects. See catalog/originals.json for revision and file hashes.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Elicit Quality Scenarios"
+  short_description: "Turn expectations into verifiable quality scenarios"
+  default_prompt: "Use $elicit-quality-scenarios to produce an evidence-based architecture artifact for the supplied case."

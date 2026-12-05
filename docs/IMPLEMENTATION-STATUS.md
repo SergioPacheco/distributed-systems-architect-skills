@@ -2,27 +2,36 @@
 
 ## Current delivery
 
-- Initial structural/thematic audit of the original 34 skills recorded in INITIAL-AUDIT.md.
-- 26 additional unmodified imports; current inventory is 60 skills.
-- 16 capability records and 60 skill records with provenance, mappings and known references.
-- Static validator and six positive/negative tests executed successfully.
-- All capabilities remain partial; no behavioral or Kiro validation claimed.
+- 65 skills: 60 unmodified upstream imports and five original core-discovery workflows.
+- Five original workflows have a task procedure, local output template, completion criteria, counterexample, standalone license, and optional OpenAI UI metadata.
+- New capability work addresses discovery, stakeholders, current-state evidence, quality elicitation and hypothesis validation.
+- Two fictional grouped behavioral exercises completed; 12 rubric criteria passed and no critical failures were identified by the coordinating assistant.
+- Structural validator and ten positive/negative tests passed locally.
+- All capabilities remain partial; no Kiro or production validation is claimed.
 
 ## Plan wave status
 
 | Wave | Status | Remaining work |
 |---|---|---|
-| W0 | Started; baseline available | Full semantic dependency review, output ownership and detailed conflict resolution |
-| W1 | Started; local checks implemented | Continuous integration, richer provenance/license checks and templates |
-| W2–W4 | Pending | New/adapted professional workflows, distributed correctness, delivery and operational evaluations |
-| W5 | Pending | Kiro installer/configuration and actual IDE/CLI smoke tests |
+| W0 | Baseline and mapping available | Full semantic dependency review and detailed conflict resolution |
+| W1 | Local validation expanded for originals | CI, deeper license checks and remaining templates |
+| W2 | Five original core workflows implemented; preliminary exercises recorded | Wider adverse cases, independent domain review and broader integration evaluation |
+| W3–W4 | Pending | Dedicated publication/recovery, migrations, delivery and operational workflows |
+| W5 | Pending | Actual Kiro configuration, installer and IDE/CLI smoke tests |
 | W6–W7 | Pending | Applied profiles, end-to-end evaluation and release gates |
 
 ## Next batch
 
-Prioritize CAP-01, CAP-02, CAP-03 and CAP-09. Define realistic inputs and acceptance criteria before adding workflows for business discovery, stakeholder alignment, current-state investigation, and risk experiments. Existing source skill presence is not sufficient coverage evidence.
+Implement CAP-06 durable publication and worker recovery workflows, with explicit transaction gaps, duplicate delivery, retry budgets, leases, stale workers and the limits of external side-effect deduplication. Reuse existing messaging/idempotency content where appropriate. Keep broad capability status partial until evaluation supports a stronger claim.
 
-## Reproduce checks
+## Review this batch
+
+- [Core discovery guide](CORE-DISCOVERY.md)
+- [Preliminary behavioral results](../evaluations/results/core-discovery-2026-12-05/README.md)
+- [Capability registry](../catalog/capabilities.json)
+- [Original content provenance](../catalog/originals.json)
+
+## Reproduce structural checks
 
 ```bash
 python3 -m pip install -r requirements-dev.txt
@@ -30,4 +39,4 @@ python3 scripts/validate_catalog.py
 python3 -m unittest discover -s tests -v
 ```
 
-These commands validate repository structure; they do not activate skills or modify Kiro settings.
+These commands check structure and provenance, not model behavior, Kiro activation or production correctness. The recorded behavioral exercises are separate artifacts and are not automatically reproduced by these commands.

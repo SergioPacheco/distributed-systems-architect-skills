@@ -1,0 +1,4 @@
+interface:
+  display_name: "Validate Architecture Hypotheses"
+  short_description: "Design falsifiable experiments for architecture risks"
+  default_prompt: "Use $validate-architecture-hypotheses to produce an evidence-based architecture artifact for the supplied case."

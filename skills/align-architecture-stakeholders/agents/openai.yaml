@@ -1,0 +1,4 @@
+interface:
+  display_name: "Align Architecture Stakeholders"
+  short_description: "Expose trade-offs and clarify decision ownership"
+  default_prompt: "Use $align-architecture-stakeholders to produce an evidence-based architecture artifact for the supplied case."

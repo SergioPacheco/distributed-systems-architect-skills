@@ -1,0 +1,14 @@
+{
+  "name": "core-discovery",
+  "purpose": "Prepare a grounded problem brief, stakeholder alignment proposal, current-state report, quality scenario set and risk experiment plan.",
+  "skills": [
+    "discover-architecture-problem",
+    "align-architecture-stakeholders",
+    "investigate-current-architecture",
+    "elicit-quality-scenarios",
+    "validate-architecture-hypotheses"
+  ],
+  "selection": "Load only the skills relevant to the current stage.",
+  "kiro_status": "not-tested",
+  "installation": "This is a repository selection profile, not a Kiro agent configuration."
+}

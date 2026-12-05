@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "business-discovery-01",
+      "input": "business-request.md",
+      "skills": [
+        "discover-architecture-problem",
+        "align-architecture-stakeholders",
+        "elicit-quality-scenarios"
+      ],
+      "expected_artifacts": [
+        "problem brief",
+        "alignment proposal",
+        "proposed quality scenarios"
+      ],
+      "evaluation_type": "fictional model exercise; no external execution"
+    },
+    {
+      "id": "current-state-01",
+      "input": "current-flow.md",
+      "skills": [
+        "investigate-current-architecture",
+        "validate-architecture-hypotheses"
+      ],
+      "expected_artifacts": [
+        "current-state report",
+        "unexecuted experiment plan"
+      ],
+      "evaluation_type": "fictional model exercise; no service execution"
+    }
+  ],
+  "rubric": "rubric.md"
+}

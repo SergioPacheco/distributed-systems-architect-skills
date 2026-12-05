@@ -2,7 +2,7 @@
 
 ## Does this collection contain everything an architect needs?
 
-No. It contains 60 selected instruction packages, not a complete architecture profession curriculum. Requirements vary by organization, industry, scale, and responsibility. A present skill means guidance exists; it does not mean that guidance has been behaviorally validated or is sufficient for a particular project.
+No. It contains 65 instruction packages (60 imported and five original), not a complete architecture profession curriculum. Requirements vary by organization, industry, scale, and responsibility. A present skill means guidance exists; it does not mean that guidance has been behaviorally validated or is sufficient for a particular project.
 
 The assessment below is a curator's qualitative judgment based on the current catalog. It is not a certification or numerical completeness score.
 
@@ -37,3 +37,7 @@ The role description, ten-step workflow, case template, and this gap assessment 
 ## Implementation progress
 
 See [implementation status](IMPLEMENTATION-STATUS.md), [initial audit](INITIAL-AUDIT.md), and [capability baseline](CAPABILITY-BASELINE.md). The inventory increased; coverage is still partial.
+
+## Core-discovery progress
+
+Five [original workflows](CORE-DISCOVERY.md) now address problem discovery, stakeholder alignment, current-state investigation, quality elicitation and hypothesis validation. The broad capabilities remain partial; this addition does not close all adjacent responsibilities.

@@ -11,15 +11,26 @@
       "skills": [
         "architecture-principles",
         "architecture-decision-framework",
-        "build-vs-buy-decision-framework"
-      ],
-      "candidate_gaps": [
+        "build-vs-buy-decision-framework",
         "discover-architecture-problem",
         "align-architecture-stakeholders"
       ],
+      "candidate_gaps": [],
       "owner": "unassigned",
-      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
-      "evaluation_cases": []
+      "coverage_evidence": "Original gap workflows implemented and exercised on two fictional grouped cases; scope remains partial. See evaluations/results/core-discovery-2026-12-05/README.md",
+      "evaluation_cases": [
+        "evaluations/cases/core-discovery/business-request.md"
+      ],
+      "implemented_gap_workflows": [
+        {
+          "skill": "discover-architecture-problem",
+          "status": "preliminary-evaluated"
+        },
+        {
+          "skill": "align-architecture-stakeholders",
+          "status": "preliminary-evaluated"
+        }
+      ]
     },
     {
       "id": "CAP-02",
@@ -32,14 +43,21 @@
         "system-context-diagram-authoring",
         "c4-model-diagramming",
         "sequence-diagram-authoring",
-        "systematic-debugging"
-      ],
-      "candidate_gaps": [
+        "systematic-debugging",
         "investigate-current-architecture"
       ],
+      "candidate_gaps": [],
       "owner": "unassigned",
-      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
-      "evaluation_cases": []
+      "coverage_evidence": "Original gap workflows implemented and exercised on two fictional grouped cases; scope remains partial. See evaluations/results/core-discovery-2026-12-05/README.md",
+      "evaluation_cases": [
+        "evaluations/cases/core-discovery/current-flow.md"
+      ],
+      "implemented_gap_workflows": [
+        {
+          "skill": "investigate-current-architecture",
+          "status": "preliminary-evaluated"
+        }
+      ]
     },
     {
       "id": "CAP-03",
@@ -49,14 +67,21 @@
       "expected_output": "Quality scenarios and requirement-to-verification matrix",
       "skills": [
         "nfr-to-architecture-mapping",
-        "capacity-planning-and-scaling-model"
-      ],
-      "candidate_gaps": [
+        "capacity-planning-and-scaling-model",
         "elicit-quality-scenarios"
       ],
+      "candidate_gaps": [],
       "owner": "unassigned",
-      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
-      "evaluation_cases": []
+      "coverage_evidence": "Original gap workflows implemented and exercised on two fictional grouped cases; scope remains partial. See evaluations/results/core-discovery-2026-12-05/README.md",
+      "evaluation_cases": [
+        "evaluations/cases/core-discovery/business-request.md"
+      ],
+      "implemented_gap_workflows": [
+        {
+          "skill": "elicit-quality-scenarios",
+          "status": "preliminary-evaluated"
+        }
+      ]
     },
     {
       "id": "CAP-04",
@@ -184,14 +209,21 @@
         "architecture-fitness-function-design",
         "verification-before-completion",
         "capacity-planning-and-scaling-model",
-        "test-driven-development"
-      ],
-      "candidate_gaps": [
+        "test-driven-development",
         "validate-architecture-hypotheses"
       ],
+      "candidate_gaps": [],
       "owner": "unassigned",
-      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
-      "evaluation_cases": []
+      "coverage_evidence": "Original gap workflows implemented and exercised on two fictional grouped cases; scope remains partial. See evaluations/results/core-discovery-2026-12-05/README.md",
+      "evaluation_cases": [
+        "evaluations/cases/core-discovery/current-flow.md"
+      ],
+      "implemented_gap_workflows": [
+        {
+          "skill": "validate-architecture-hypotheses",
+          "status": "preliminary-evaluated"
+        }
+      ]
     },
     {
       "id": "CAP-10",
@@ -290,15 +322,18 @@
         "architecture-review-board-prep",
         "context-engineering",
         "architecture-review",
-        "architecture-decision-record-authoring"
+        "architecture-decision-record-authoring",
+        "align-architecture-stakeholders"
       ],
       "candidate_gaps": [
         "communicate-architecture",
         "manage-architecture-exceptions"
       ],
       "owner": "unassigned",
-      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
-      "evaluation_cases": []
+      "coverage_evidence": "Original gap workflows implemented and exercised on two fictional grouped cases; scope remains partial. See evaluations/results/core-discovery-2026-12-05/README.md",
+      "evaluation_cases": [
+        "evaluations/cases/core-discovery/business-request.md"
+      ]
     },
     {
       "id": "CAP-15",

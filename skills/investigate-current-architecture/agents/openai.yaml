@@ -1,0 +1,4 @@
+interface:
+  display_name: "Investigate Current Architecture"
+  short_description: "Reconstruct system behavior from actual evidence"
+  default_prompt: "Use $investigate-current-architecture to produce an evidence-based architecture artifact for the supplied case."

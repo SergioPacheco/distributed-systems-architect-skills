@@ -1,6 +1,6 @@
 # Distributed Systems Architect Skills
 
-A curated collection of 60 upstream skills for evidence-based architecture decisions, distributed systems, and engineering review. All repository documentation is in English. Imported skill folders are preserved without content modifications, including their supporting resources.
+A curated collection of 65 skills (60 upstream imports and 5 original workflows) for evidence-based architecture decisions, distributed systems, and engineering review. All repository documentation is in English. Imported skill folders are preserved without content modifications, including their supporting resources.
 
 ## Purpose and the architect's responsibility
 
@@ -13,15 +13,19 @@ The goal is to turn a business problem into an agreed, implementable decision an
 
 ## Implementation status
 
-The plan has started ([delivery status](docs/IMPLEMENTATION-STATUS.md)): [initial audit](docs/INITIAL-AUDIT.md), [capability baseline](docs/CAPABILITY-BASELINE.md), and machine-readable [capabilities](catalog/capabilities.json) / [skills](catalog/skills.json). There are 60 imported skills. All capabilities remain partial; behavioral and Kiro tests are pending. Run `python3 scripts/validate_catalog.py` and `python3 -m unittest discover -s tests -v` after installing the development requirements.
+The plan has started ([delivery status](docs/IMPLEMENTATION-STATUS.md)): [initial audit](docs/INITIAL-AUDIT.md), [capability baseline](docs/CAPABILITY-BASELINE.md), and machine-readable [capabilities](catalog/capabilities.json) / [skills](catalog/skills.json). There are 60 imported skills and 5 original core-discovery workflows. All capabilities remain partial. The original workflows have preliminary fictional exercises; broader behavioral evaluation and Kiro tests remain pending. Run `python3 scripts/validate_catalog.py` and `python3 -m unittest discover -s tests -v` after installing the development requirements.
 
 ## Roadmap
 
 See the [full-lifecycle coverage and delivery plan](docs/FULL-COVERAGE-PLAN.md): capability map, copy/adapt/create criteria, delivery waves, Kiro integration, evaluation, and release gates. This is a plan, not completed coverage.
 
+## Core discovery
+
+Use the [five original discovery workflows](docs/CORE-DISCOVERY.md) to frame the problem, align stakeholders, investigate the current system, elicit quality scenarios, and plan falsifiable experiments before comparing designs.
+
 ## Start here
 
-1. Understand the business problem, constraints, and current system.
+1. Use the core-discovery workflows to establish the problem, stakeholders, current system and proposed quality scenarios.
 2. Use `nfr-to-architecture-mapping` to define measurable quality requirements.
 3. Use `architecture-decision-framework` to compare options and consequences.
 4. Use domain mapping and C4 skills to describe boundaries and interactions.
@@ -41,8 +45,13 @@ Do not load all skills at once. These are opinionated guides, not evidence that 
 
 ## Catalog
 
-| Skill | Upstream project |
+| Skill | Source |
 |---|---|
+| [validate-architecture-hypotheses](skills/validate-architecture-hypotheses/SKILL.md) | Repository original (MIT) |
+| [elicit-quality-scenarios](skills/elicit-quality-scenarios/SKILL.md) | Repository original (MIT) |
+| [investigate-current-architecture](skills/investigate-current-architecture/SKILL.md) | Repository original (MIT) |
+| [align-architecture-stakeholders](skills/align-architecture-stakeholders/SKILL.md) | Repository original (MIT) |
+| [discover-architecture-problem](skills/discover-architecture-problem/SKILL.md) | Repository original (MIT) |
 | [ai-system-architecture](skills/ai-system-architecture/SKILL.md) | imadnan4/architect-skills |
 | [api-domain-architecture](skills/api-domain-architecture/SKILL.md) | imadnan4/architect-skills |
 | [api-gateway-design](skills/api-gateway-design/SKILL.md) | anilamar/software-architecture-skills |
@@ -106,7 +115,7 @@ Do not load all skills at once. These are opinionated guides, not evidence that 
 
 ## Provenance and licensing
 
-See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [licenses/](licenses/), and [UPSTREAM.json](UPSTREAM.json) for exact source commits and file hashes. Each imported skill remains subject to its upstream MIT license. This repository does not replace those licenses with a blanket license. Original curation documentation is licensed under [LICENSE](LICENSE).
+See [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md), [licenses/](licenses/), and [UPSTREAM.json](UPSTREAM.json) for exact source commits and file hashes. Each imported skill remains subject to its upstream MIT license. This repository does not replace those licenses with a blanket license. Original skills and curation documentation are licensed under [LICENSE](LICENSE). Original file revisions and hashes are tracked separately in [catalog/originals.json](catalog/originals.json).
 
 The `eralmansouri/skills` project was considered but not copied because no explicit license was found in the inspected checkout. It is listed only as a reference in the notices.
 

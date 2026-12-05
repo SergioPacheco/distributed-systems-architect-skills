@@ -1,5 +1,7 @@
 # Usage guide
 
+Start discovery with [the original core-discovery workflows](CORE-DISCOVERY.md). Keep facts, proposals, agreement and executed results distinct.
+
 ## Select by task
 
 | Task | Suggested skills |

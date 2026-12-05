@@ -1,0 +1,4 @@
+interface:
+  display_name: "Discover Architecture Problem"
+  short_description: "Frame business problems before selecting a design"
+  default_prompt: "Use $discover-architecture-problem to produce an evidence-based architecture artifact for the supplied case."

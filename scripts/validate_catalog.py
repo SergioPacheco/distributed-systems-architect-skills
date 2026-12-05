@@ -23,6 +23,7 @@ def validate(root):
         caps = json.loads((root / 'catalog/capabilities.json').read_text())['capabilities']
         skills = json.loads((root / 'catalog/skills.json').read_text())['skills']
         upstream = json.loads((root / 'UPSTREAM.json').read_text())
+        originals = json.loads((root / 'catalog/originals.json').read_text())
     except (OSError, ValueError, KeyError) as exc:
         return [f'Cannot load registries: {exc}']
     names = [s['name'] for s in skills]
@@ -82,13 +83,48 @@ def validate(root):
                 fail(f"Imported content hash mismatch: {item['path']}")
         except (OSError, ValueError, KeyError) as exc:
             fail(f'Provenance: {exc}')
+    original_names = set(originals['skills'])
+    for item in originals['files']:
+        try:
+            path = local(item['path'])
+            parts = Path(item['path']).parts
+            if len(parts) < 3 or parts[0] != 'skills' or parts[1] not in original_names:
+                fail(f"Unexpected original file path: {item['path']}")
+            if item['path'] in tracked:
+                fail(f"Overlapping provenance path: {item['path']}")
+            tracked.add(item['path'])
+            if hashlib.sha256(path.read_bytes()).hexdigest() != item['sha256']:
+                fail(f"Original content hash mismatch: {item['path']}")
+        except (OSError, ValueError, KeyError) as exc:
+            fail(f'Original provenance: {exc}')
     actual_files = {str(p.relative_to(root)) for p in (root / 'skills').rglob('*') if p.is_file()}
     if tracked != actual_files:
-        fail('Imported file inventory and provenance differ')
+        fail('Skill file inventory and provenance differ')
     for skill in skills:
+        if skill['content_status'] == 'repository-original':
+            if skill['name'] not in original_names or skill['source'] != originals['source']:
+                fail(f"Original source registry mismatch: {skill['name']}")
+            if skill.get('original_revision') != originals['revision']:
+                fail(f"Original revision mismatch: {skill['name']}")
+            continue
         source = sources.get(skill['source'])
         if not source or skill['name'] not in source['skills'] or skill['source_commit'] != source['commit']:
             fail(f"Source registry mismatch: {skill['name']}")
+    registered_originals = {s['name'] for s in skills if s['content_status'] == 'repository-original'}
+    if registered_originals != original_names:
+        fail('Original skill registry and provenance differ')
+    for skill in skills:
+        if skill['content_status'] not in {'repository-original', 'unmodified-import'}:
+            fail(f"Unsupported content status: {skill['name']}")
+        if skill['behavioral_status'] == 'preliminary-evaluated':
+            if not skill.get('evaluation_results'):
+                fail(f"Behavioral status without evidence: {skill['name']}")
+            for result in skill.get('evaluation_results', []):
+                try:
+                    if not local(result).is_file():
+                        fail(f"Missing evaluation result: {result}")
+                except ValueError as exc:
+                    fail(str(exc))
     if not (root / 'licenses').is_dir() or not list((root / 'licenses').glob('*LICENSE')):
         fail('Missing bundled license files')
     for file in root.rglob('*.md'):
@@ -112,7 +148,7 @@ def main():
     if errors:
         print('\n'.join(errors), file=sys.stderr)
         return 1
-    print('PASS: catalog structure, metadata, mappings, relative links and imported hashes. Behavior and Kiro compatibility are not evaluated.')
+    print('PASS: catalog structure, metadata, mappings, relative links and provenance hashes. This command does not evaluate behavior or Kiro compatibility.')
     return 0
 
 if __name__ == '__main__':

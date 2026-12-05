@@ -38,6 +38,36 @@
       ]
     },
     {
+      "name": "align-architecture-stakeholders",
+      "path": "skills/align-architecture-stakeholders/SKILL.md",
+      "description": "Clarify stakeholders, decision rights, conflicting goals and unresolved architecture trade-offs. Use for architecture workshops, cross-team decisions, competing cost/availability targets, review preparation, or disagreement about scope and responsibility.",
+      "capabilities": [
+        "CAP-01",
+        "CAP-14"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "core-discovery-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-only",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 3283,
+      "sections": [
+        "Inputs and boundaries",
+        "Procedure",
+        "Required output",
+        "Completion checks",
+        "Counterexample"
+      ],
+      "evaluation_results": [
+        "evaluations/results/core-discovery-2026-12-05/README.md"
+      ]
+    },
+    {
       "name": "api-domain-architecture",
       "path": "skills/api-domain-architecture/SKILL.md",
       "description": "How to design APIs around BUSINESS DOMAINS, not database tables. Use when designing REST/GraphQL/gRPC/WebSocket endpoints, commands vs resources, auth, validation, idempotency, pagination, versioning, error contracts, caching, rate limits.",
@@ -880,6 +910,36 @@
       ]
     },
     {
+      "name": "discover-architecture-problem",
+      "path": "skills/discover-architecture-problem/SKILL.md",
+      "description": "Frame a business problem before selecting architecture or technology. Use when a request starts with a proposed solution, an unclear business outcome, a modernization initiative, or a request to define scope and success criteria.",
+      "capabilities": [
+        "CAP-01"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "core-discovery-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-only",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 3802,
+      "sections": [
+        "Inputs and boundaries",
+        "Procedure",
+        "Required output",
+        "Completion checks",
+        "Counterexample",
+        "Handoff"
+      ],
+      "evaluation_results": [
+        "evaluations/results/core-discovery-2026-12-05/README.md"
+      ]
+    },
+    {
       "name": "domain-driven-design-context-mapping",
       "path": "skills/domain-driven-design-context-mapping/SKILL.md",
       "description": "Maps bounded contexts and the relationships between them (upstream/downstream, shared kernel, anti-corruption layer, conformist) so teams agree on where one model's meaning ends and another's begins. Use before drawing service boundaries, when the same term means different things in different parts of the org, or when integration between two teams keeps breaking because their models silently diverge.",
@@ -907,6 +967,36 @@
         "Example",
         "Common pitfalls",
         "Output"
+      ]
+    },
+    {
+      "name": "elicit-quality-scenarios",
+      "path": "skills/elicit-quality-scenarios/SKILL.md",
+      "description": "Turn vague quality expectations into prioritized, verifiable scenarios tied to business outcomes. Use when requirements say fast, reliable, secure or scalable, or when stakeholders disagree about availability, latency, recovery, cost or maintainability targets.",
+      "capabilities": [
+        "CAP-03"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "core-discovery-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-only",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 3761,
+      "sections": [
+        "Inputs and boundaries",
+        "Procedure",
+        "Required output",
+        "Completion checks",
+        "Counterexample",
+        "Methodological reference"
+      ],
+      "evaluation_results": [
+        "evaluations/results/core-discovery-2026-12-05/README.md"
       ]
     },
     {
@@ -1059,6 +1149,35 @@
         "Example",
         "Common pitfalls",
         "Output"
+      ]
+    },
+    {
+      "name": "investigate-current-architecture",
+      "path": "skills/investigate-current-architecture/SKILL.md",
+      "description": "Reconstruct an existing system from code, configuration, deployment information, runtime observations and ownership evidence. Use before modernization, migration, architecture reviews, or diagnosing an unclear cross-component flow.",
+      "capabilities": [
+        "CAP-02"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "core-discovery-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-only",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 3563,
+      "sections": [
+        "Inputs and boundaries",
+        "Procedure",
+        "Required output",
+        "Completion checks",
+        "Counterexample"
+      ],
+      "evaluation_results": [
+        "evaluations/results/core-discovery-2026-12-05/README.md"
       ]
     },
     {
@@ -1820,6 +1939,35 @@
         "When Stuck",
         "Debugging Integration",
         "Final Rule"
+      ]
+    },
+    {
+      "name": "validate-architecture-hypotheses",
+      "path": "skills/validate-architecture-hypotheses/SKILL.md",
+      "description": "Design and interpret falsifiable architecture experiments before costly commitments. Use for uncertain capacity, provider behavior, failure recovery, migration feasibility, performance claims, or proof-of-concept planning and result review.",
+      "capabilities": [
+        "CAP-09"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "core-discovery-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-only",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 3535,
+      "sections": [
+        "Inputs and boundaries",
+        "Procedure",
+        "Required output",
+        "Completion checks",
+        "Counterexample"
+      ],
+      "evaluation_results": [
+        "evaluations/results/core-discovery-2026-12-05/README.md"
       ]
     },
     {

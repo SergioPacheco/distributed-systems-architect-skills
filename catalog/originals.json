@@ -1,0 +1,95 @@
+{
+  "schema_version": 1,
+  "source": "SergioPacheco/distributed-systems-architect-skills",
+  "revision": "core-discovery-v1",
+  "license": "MIT",
+  "skills": [
+    "discover-architecture-problem",
+    "align-architecture-stakeholders",
+    "investigate-current-architecture",
+    "elicit-quality-scenarios",
+    "validate-architecture-hypotheses"
+  ],
+  "files": [
+    {
+      "path": "skills/discover-architecture-problem/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/discover-architecture-problem/SKILL.md",
+      "sha256": "6d2d734058a9a57de6f73043655b0cfcbb3ebd93f9a9771ffdc22dcf67f6114f"
+    },
+    {
+      "path": "skills/discover-architecture-problem/references/output-template.md",
+      "sha256": "234f52d8dfed10fb486ade37c4a8562c17ad5acc220f056a66c807dec2540c6a"
+    },
+    {
+      "path": "skills/discover-architecture-problem/agents/openai.yaml",
+      "sha256": "a819ab3e0e140212ce32ed2b8e973d8b0aea5fe80bf9c6a604e9530d7d1ac0c6"
+    },
+    {
+      "path": "skills/align-architecture-stakeholders/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/align-architecture-stakeholders/SKILL.md",
+      "sha256": "2fc97dbdd3913dca487450431e330d023df8bf126634aaf79708a19367c51eb8"
+    },
+    {
+      "path": "skills/align-architecture-stakeholders/references/output-template.md",
+      "sha256": "cf6a147d237216fabf6e175c29297850f50e895b657f3d82c041a2ccdc0f9819"
+    },
+    {
+      "path": "skills/align-architecture-stakeholders/agents/openai.yaml",
+      "sha256": "9b5b20b0d2f5c220ecb59d62e41200ed3d21f98eb21cde06d73129840d1a24cc"
+    },
+    {
+      "path": "skills/investigate-current-architecture/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/investigate-current-architecture/SKILL.md",
+      "sha256": "e2dd198f86ca98b0ad99ba0d910813f05f6506b7048d00fbf2d6df219d589bb2"
+    },
+    {
+      "path": "skills/investigate-current-architecture/references/output-template.md",
+      "sha256": "ec5d898558ef698617552077e364455c6144c77eb18a57817a7f5918682a306d"
+    },
+    {
+      "path": "skills/investigate-current-architecture/agents/openai.yaml",
+      "sha256": "c7275b117066ef668a8c1385a8bd5bb9bac0a675650be7664e0786747b1989f1"
+    },
+    {
+      "path": "skills/elicit-quality-scenarios/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/elicit-quality-scenarios/SKILL.md",
+      "sha256": "322ecc70f743aaff26d6e8e1e3a9d8b887293e6922867b72334f61b33be7bfc5"
+    },
+    {
+      "path": "skills/elicit-quality-scenarios/references/output-template.md",
+      "sha256": "f620a63b6ca379d228a310f8c0d2028e02ce07d079a017188de73935fd007a90"
+    },
+    {
+      "path": "skills/elicit-quality-scenarios/agents/openai.yaml",
+      "sha256": "8089194de924f8c03c387a940777be6b5d9eda19c142e37b840e86eb0c312427"
+    },
+    {
+      "path": "skills/validate-architecture-hypotheses/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/validate-architecture-hypotheses/SKILL.md",
+      "sha256": "248d8ea6b47619de5213ca2291175f76572283dd01f9eb0c09b78fdbb5a67488"
+    },
+    {
+      "path": "skills/validate-architecture-hypotheses/references/output-template.md",
+      "sha256": "d700daa0bef0d965f988caf3627042c5a221383bc4562129d14bb23db8d78c7d"
+    },
+    {
+      "path": "skills/validate-architecture-hypotheses/agents/openai.yaml",
+      "sha256": "9aa76ee3490245d34332a2294c0216f9c1acbca87b246865b3dc942a5d0eff3f"
+    }
+  ]
+}
