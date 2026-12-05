@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "source": "SergioPacheco/distributed-systems-architect-skills",
-  "revision": "sandbox-usability-v1",
+  "revision": "context-decisions-v1",
   "license": "MIT",
   "skills": [
     "discover-architecture-problem",
@@ -39,7 +39,7 @@
     },
     {
       "path": "skills/discover-architecture-problem/SKILL.md",
-      "sha256": "1e77eca3523a71a68d532d8e88511f3932c2132512e761c22519883b88db004f"
+      "sha256": "5fed4fbcb88d8d90a95c0dd9d6928831074c80ab5b7ebcc0f626e36d2efd7af3"
     },
     {
       "path": "skills/discover-architecture-problem/references/usage-contract.md",
@@ -79,7 +79,7 @@
     },
     {
       "path": "skills/investigate-current-architecture/SKILL.md",
-      "sha256": "4a5740153d6e14a4b34eeac88b2b0b676cd8723a923ca60dc2a559563baf5636"
+      "sha256": "661faa52783d5a6e6686dba9c65bdaeffaeadfbc2ac9d89656e0c2d2c60c00ae"
     },
     {
       "path": "skills/investigate-current-architecture/references/usage-contract.md",
@@ -99,7 +99,7 @@
     },
     {
       "path": "skills/elicit-quality-scenarios/SKILL.md",
-      "sha256": "96cd38ca98bb4f8781f10b460cc67ac6c80c582ff36510ee137e8879fd8e901c"
+      "sha256": "b83a97f01c1ec27c7a3eb550bd30d2654f0087ba3d48e7f48b027597cfb1d928"
     },
     {
       "path": "skills/elicit-quality-scenarios/references/usage-contract.md",
@@ -119,7 +119,7 @@
     },
     {
       "path": "skills/validate-architecture-hypotheses/SKILL.md",
-      "sha256": "3422d0c8d6273b1482150f2a3998cf3f27ca6f63dbb90779114ef10241216172"
+      "sha256": "df4b30738d2cc9e5871f3ddde10d4505fbf2e6ae678b60e2947531ced27fc0c4"
     },
     {
       "path": "skills/validate-architecture-hypotheses/references/usage-contract.md",
@@ -127,7 +127,7 @@
     },
     {
       "path": "skills/validate-architecture-hypotheses/references/output-template.md",
-      "sha256": "d700daa0bef0d965f988caf3627042c5a221383bc4562129d14bb23db8d78c7d"
+      "sha256": "91e5de85bfc72b988c2065992dc531f987f75b9f50e766903d71b98917c45d6f"
     },
     {
       "path": "skills/validate-architecture-hypotheses/agents/openai.yaml",
@@ -139,7 +139,7 @@
     },
     {
       "path": "skills/design-reliable-event-publication/SKILL.md",
-      "sha256": "6b184916de820b1dac8e37642c5fd3e30457930beb83312d5f22761eaaf0a8f5"
+      "sha256": "d807dc1d0b17cde10a38e8ae754308dba70ddb2ec25704d774f068da16eaa983"
     },
     {
       "path": "skills/design-reliable-event-publication/assets/template.md",
@@ -159,7 +159,7 @@
     },
     {
       "path": "skills/design-reliable-event-publication/references/design-checklist.md",
-      "sha256": "8fef5d0c2fed336d094077a40356b989d6af39d798cacddae701163d3bc2d1fe"
+      "sha256": "1f180812038cce4063a67281235c183803341d67d45bf93f07e36f33af8ffcdc"
     },
     {
       "path": "skills/design-reliable-event-publication/references/artifact-schema.json",
@@ -419,7 +419,7 @@
     },
     {
       "path": "skills/assess-boundary-and-team-alignment/SKILL.md",
-      "sha256": "064bc0f8ba54b482310fb89cce13f9e8cdbe44b11409fd5449276ca37e66ca8a"
+      "sha256": "ea86f373a25d015cfcea6c706085641b73a566a1144e91242f55589f2107e414"
     },
     {
       "path": "skills/assess-boundary-and-team-alignment/assets/template.md",
@@ -459,7 +459,7 @@
     },
     {
       "path": "skills/facilitate-architecture-decision/SKILL.md",
-      "sha256": "6ea7feaddf1f8c4f76848ff5a82c4d6961b594b3694d7c4326031f4015d20204"
+      "sha256": "c8e6e90db7ba70d5b5c70cb9595c0514ab741b8446d3d969bb92d79ce9cf889a"
     },
     {
       "path": "skills/facilitate-architecture-decision/assets/template.md",
@@ -875,7 +875,7 @@
     },
     {
       "path": "skills/coordinate-cross-system-solution/SKILL.md",
-      "sha256": "ffd742004cab1900aef72598f815db2916bd3b21d7df80e7c57959dda11f4399"
+      "sha256": "2da3a5ae73e697bdaa4fcf783ad1c24469ef31d53444494c56afb3b4eed48025"
     },
     {
       "path": "skills/coordinate-cross-system-solution/assets/template.md",
@@ -1028,6 +1028,42 @@
     {
       "path": "skills/maintain-architecture-knowledge/scripts/artifact.py",
       "sha256": "e7285df610128df636fbdfcc9d9338fab485687dd0cb65e80d75608c0a392320"
+    },
+    {
+      "path": "skills/assess-boundary-and-team-alignment/references/context-and-tradeoffs.md",
+      "sha256": "60138ef762b5ac13c86482a995b24e9f776851c5160bf1d246f25202d4f3ec29"
+    },
+    {
+      "path": "skills/coordinate-cross-system-solution/references/context-and-tradeoffs.md",
+      "sha256": "60138ef762b5ac13c86482a995b24e9f776851c5160bf1d246f25202d4f3ec29"
+    },
+    {
+      "path": "skills/design-reliable-event-publication/references/context-and-tradeoffs.md",
+      "sha256": "60138ef762b5ac13c86482a995b24e9f776851c5160bf1d246f25202d4f3ec29"
+    },
+    {
+      "path": "skills/discover-architecture-problem/references/context-and-tradeoffs.md",
+      "sha256": "60138ef762b5ac13c86482a995b24e9f776851c5160bf1d246f25202d4f3ec29"
+    },
+    {
+      "path": "skills/elicit-quality-scenarios/references/context-and-tradeoffs.md",
+      "sha256": "60138ef762b5ac13c86482a995b24e9f776851c5160bf1d246f25202d4f3ec29"
+    },
+    {
+      "path": "skills/facilitate-architecture-decision/references/context-and-tradeoffs.md",
+      "sha256": "60138ef762b5ac13c86482a995b24e9f776851c5160bf1d246f25202d4f3ec29"
+    },
+    {
+      "path": "skills/investigate-current-architecture/references/context-and-tradeoffs.md",
+      "sha256": "60138ef762b5ac13c86482a995b24e9f776851c5160bf1d246f25202d4f3ec29"
+    },
+    {
+      "path": "skills/validate-architecture-hypotheses/references/context-and-tradeoffs.md",
+      "sha256": "60138ef762b5ac13c86482a995b24e9f776851c5160bf1d246f25202d4f3ec29"
+    },
+    {
+      "path": "skills/validate-architecture-hypotheses/scripts/rate_limit_poc.py",
+      "sha256": "80e225bee4e550ca7a618361b745cf1d1995d414138d82f19cac4e2bd0b9c03d"
     }
   ]
 }

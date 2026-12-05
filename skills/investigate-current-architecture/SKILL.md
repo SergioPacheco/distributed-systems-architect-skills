@@ -40,3 +40,7 @@ Use [the current-state report](references/output-template.md). Include evidence 
 ## Counterexample
 
 If supplied code sends email before the database transaction commits, do not move the email after commit in the current-state drawing. Describe the actual order and flag the partial-failure risk. If no runtime evidence is supplied, produce a static model and a verification plan rather than fictitious timings.
+
+## Circumstances, trade-offs and POC
+
+Before recommending a stack, boundary or mechanism, use [the context and trade-off procedure](references/context-and-tradeoffs.md). Produce a conditional recommendation grounded in project type, actual stack and team build/operation evidence. Connect any POC to a decision-changing uncertainty; keep planned and executed results distinct. For a narrow question, deliver only the relevant parts.

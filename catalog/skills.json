@@ -49,7 +49,7 @@
         "CAP-14"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "sandbox-smoke-tested",
@@ -200,13 +200,13 @@
       "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
       "license": "MIT",
       "content_status": "adapted-import",
-      "validation_status": "sandbox-smoke-tested",
-      "behavioral_status": "preliminary-evaluated",
+      "validation_status": "local-regression-tested",
+      "behavioral_status": "revision-pending-evaluation",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5516,
+      "characters": 5950,
       "sections": [
         "Collection usage contract",
         "Decision order (never reverse)",
@@ -222,12 +222,14 @@
         "Architecture review (pre-implementation)",
         "Architecture decision tree",
         "Anti-patterns",
-        "Architecture prompts"
+        "Architecture prompts",
+        "Circumstances, trade-offs and POC"
       ],
       "evaluation_results": [
         "evaluations/results/skill-sandbox-2026-12-05/README.md"
       ],
-      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/architecture-decision-framework/review-record.json"
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/architecture-decision-framework/review-record.json",
+      "revision_note": "Context/trade-off revision; earlier sandbox responses are historical snapshots, not evaluation of these edits."
     },
     {
       "name": "architecture-decision-record-authoring",
@@ -241,13 +243,13 @@
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
       "content_status": "adapted-import",
-      "validation_status": "sandbox-smoke-tested",
-      "behavioral_status": "preliminary-evaluated",
+      "validation_status": "local-regression-tested",
+      "behavioral_status": "revision-pending-evaluation",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 7401,
+      "characters": 7914,
       "sections": [
         "Collection usage contract",
         "When to use this",
@@ -259,12 +261,14 @@
         "Decision",
         "Consequences",
         "Common pitfalls",
-        "Output"
+        "Output",
+        "Circumstances, trade-offs and POC"
       ],
       "evaluation_results": [
         "evaluations/results/skill-sandbox-2026-12-05/README.md"
       ],
-      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/architecture-decision-record-authoring/review-record.json"
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/architecture-decision-record-authoring/review-record.json",
+      "revision_note": "Context/trade-off revision; earlier sandbox responses are historical snapshots, not evaluation of these edits."
     },
     {
       "name": "architecture-fitness-function-design",
@@ -354,13 +358,13 @@
       "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
       "license": "MIT",
       "content_status": "adapted-import",
-      "validation_status": "sandbox-smoke-tested",
-      "behavioral_status": "preliminary-evaluated",
+      "validation_status": "local-regression-tested",
+      "behavioral_status": "revision-pending-evaluation",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 6116,
+      "characters": 6328,
       "sections": [
         "Collection usage contract",
         "Primary rule & thinking loop",
@@ -375,7 +379,8 @@
       "evaluation_results": [
         "evaluations/results/skill-sandbox-2026-12-05/README.md"
       ],
-      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/architecture-review/review-record.json"
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/architecture-review/review-record.json",
+      "revision_note": "Context/trade-off revision; earlier sandbox responses are historical snapshots, not evaluation of these edits."
     },
     {
       "name": "architecture-review-board-prep",
@@ -425,16 +430,16 @@
         "CAP-04"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "sandbox-smoke-tested",
-      "behavioral_status": "preliminary-evaluated",
+      "validation_status": "local-regression-tested",
+      "behavioral_status": "revision-pending-evaluation",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5730,
+      "characters": 6164,
       "sections": [
         "Collection usage contract",
         "Objective and inputs",
@@ -442,13 +447,15 @@
         "Build the artifact",
         "Required sections",
         "Completion and handoff",
-        "Counterexample and limits"
+        "Counterexample and limits",
+        "Circumstances, trade-offs and POC"
       ],
       "evaluation_results": [
         "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
         "evaluations/results/skill-sandbox-2026-12-05/README.md"
       ],
-      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/assess-boundary-and-team-alignment/review-record.json"
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/assess-boundary-and-team-alignment/review-record.json",
+      "revision_note": "Context/trade-off revision; earlier sandbox responses are historical snapshots, not evaluation of these edits."
     },
     {
       "name": "assess-data-exposure",
@@ -458,7 +465,7 @@
         "CAP-08"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "sandbox-smoke-tested",
@@ -491,7 +498,7 @@
         "CAP-06"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "sandbox-smoke-tested",
@@ -740,8 +747,8 @@
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
       "content_status": "adapted-import",
-      "validation_status": "sandbox-smoke-tested",
-      "behavioral_status": "preliminary-evaluated",
+      "validation_status": "local-regression-tested",
+      "behavioral_status": "revision-pending-evaluation",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "cost-aware-architecture-design"
@@ -752,19 +759,21 @@
         "resource-contention-diagnosis"
       ],
       "extra_frontmatter_fields": [],
-      "characters": 8009,
+      "characters": 8443,
       "sections": [
         "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
-        "Output"
+        "Output",
+        "Circumstances, trade-offs and POC"
       ],
       "evaluation_results": [
         "evaluations/results/skill-sandbox-2026-12-05/README.md"
       ],
-      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/capacity-planning-and-scaling-model/review-record.json"
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/capacity-planning-and-scaling-model/review-record.json",
+      "revision_note": "Context/trade-off revision; earlier sandbox responses are historical snapshots, not evaluation of these edits."
     },
     {
       "name": "circuit-breaker-pattern-design",
@@ -777,15 +786,15 @@
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
       "content_status": "adapted-import",
-      "validation_status": "sandbox-smoke-tested",
-      "behavioral_status": "preliminary-evaluated",
+      "validation_status": "local-regression-tested",
+      "behavioral_status": "revision-pending-evaluation",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [
         "chaos-engineering-experiment-design"
       ],
       "extra_frontmatter_fields": [],
-      "characters": 8812,
+      "characters": 8859,
       "sections": [
         "Collection usage contract",
         "When to use this",
@@ -797,7 +806,8 @@
       "evaluation_results": [
         "evaluations/results/skill-sandbox-2026-12-05/README.md"
       ],
-      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/circuit-breaker-pattern-design/review-record.json"
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/circuit-breaker-pattern-design/review-record.json",
+      "revision_note": "Context/trade-off revision; earlier sandbox responses are historical snapshots, not evaluation of these edits."
     },
     {
       "name": "codebase-architecture",
@@ -844,7 +854,7 @@
         "CAP-14"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "sandbox-smoke-tested",
@@ -877,7 +887,7 @@
         "CAP-08"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "sandbox-smoke-tested",
@@ -948,16 +958,16 @@
         "CAP-15"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "sandbox-smoke-tested",
-      "behavioral_status": "preliminary-evaluated",
+      "validation_status": "local-regression-tested",
+      "behavioral_status": "revision-pending-evaluation",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5595,
+      "characters": 6029,
       "sections": [
         "Collection usage contract",
         "Objective and inputs",
@@ -965,13 +975,15 @@
         "Build the artifact",
         "Required sections",
         "Completion and handoff",
-        "Counterexample and limits"
+        "Counterexample and limits",
+        "Circumstances, trade-offs and POC"
       ],
       "evaluation_results": [
         "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
         "evaluations/results/skill-sandbox-2026-12-05/README.md"
       ],
-      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/coordinate-cross-system-solution/review-record.json"
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/coordinate-cross-system-solution/review-record.json",
+      "revision_note": "Context/trade-off revision; earlier sandbox responses are historical snapshots, not evaluation of these edits."
     },
     {
       "name": "cost-aware-architecture-design",
@@ -985,8 +997,8 @@
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
       "content_status": "adapted-import",
-      "validation_status": "sandbox-smoke-tested",
-      "behavioral_status": "preliminary-evaluated",
+      "validation_status": "local-regression-tested",
+      "behavioral_status": "revision-pending-evaluation",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "architecture-review-board-prep",
@@ -996,19 +1008,21 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 8360,
+      "characters": 8794,
       "sections": [
         "Collection usage contract",
         "When to use this",
         "Workflow",
         "Example",
         "Common pitfalls",
-        "Output"
+        "Output",
+        "Circumstances, trade-offs and POC"
       ],
       "evaluation_results": [
         "evaluations/results/skill-sandbox-2026-12-05/README.md"
       ],
-      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/cost-aware-architecture-design/review-record.json"
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/cost-aware-architecture-design/review-record.json",
+      "revision_note": "Context/trade-off revision; earlier sandbox responses are historical snapshots, not evaluation of these edits."
     },
     {
       "name": "cqrs-pattern-application",
@@ -1057,8 +1071,8 @@
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
       "content_status": "adapted-import",
-      "validation_status": "sandbox-smoke-tested",
-      "behavioral_status": "preliminary-evaluated",
+      "validation_status": "local-regression-tested",
+      "behavioral_status": "revision-pending-evaluation",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "caching-layer-architecture",
@@ -1067,7 +1081,7 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 8915,
+      "characters": 9342,
       "sections": [
         "Collection usage contract",
         "When to use this",
@@ -1079,7 +1093,8 @@
       "evaluation_results": [
         "evaluations/results/skill-sandbox-2026-12-05/README.md"
       ],
-      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/data-consistency-model-selection/review-record.json"
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/data-consistency-model-selection/review-record.json",
+      "revision_note": "Context/trade-off revision; earlier sandbox responses are historical snapshots, not evaluation of these edits."
     },
     {
       "name": "data-lake-vs-warehouse-architecture-choice",
@@ -1200,7 +1215,7 @@
         "CAP-10"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "sandbox-smoke-tested",
@@ -1234,16 +1249,16 @@
         "CAP-06"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "sandbox-smoke-tested",
-      "behavioral_status": "preliminary-evaluated",
+      "validation_status": "local-regression-tested",
+      "behavioral_status": "revision-pending-evaluation",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5918,
+      "characters": 6352,
       "sections": [
         "Collection usage contract",
         "Objective and inputs",
@@ -1251,13 +1266,15 @@
         "Build the artifact",
         "Required sections",
         "Completion and handoff",
-        "Counterexample and limits"
+        "Counterexample and limits",
+        "Circumstances, trade-offs and POC"
       ],
       "evaluation_results": [
         "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
         "evaluations/results/skill-sandbox-2026-12-05/README.md"
       ],
-      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/design-reliable-event-publication/review-record.json"
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/design-reliable-event-publication/review-record.json",
+      "revision_note": "Context/trade-off revision; earlier sandbox responses are historical snapshots, not evaluation of these edits."
     },
     {
       "name": "design-worker-recovery",
@@ -1267,7 +1284,7 @@
         "CAP-06"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "sandbox-smoke-tested",
@@ -1300,7 +1317,7 @@
         "CAP-17"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "sandbox-smoke-tested",
@@ -1370,16 +1387,16 @@
         "CAP-01"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "sandbox-smoke-tested",
-      "behavioral_status": "preliminary-evaluated",
+      "validation_status": "local-regression-tested",
+      "behavioral_status": "revision-pending-evaluation",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 4210,
+      "characters": 4644,
       "sections": [
         "Collection usage contract",
         "Inputs and boundaries",
@@ -1387,13 +1404,15 @@
         "Required output",
         "Completion checks",
         "Counterexample",
-        "Handoff"
+        "Handoff",
+        "Circumstances, trade-offs and POC"
       ],
       "evaluation_results": [
         "evaluations/results/core-discovery-2026-12-05/README.md",
         "evaluations/results/skill-sandbox-2026-12-05/README.md"
       ],
-      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/discover-architecture-problem/review-record.json"
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/discover-architecture-problem/review-record.json",
+      "revision_note": "Context/trade-off revision; earlier sandbox responses are historical snapshots, not evaluation of these edits."
     },
     {
       "name": "domain-driven-design-context-mapping",
@@ -1438,16 +1457,16 @@
         "CAP-03"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "sandbox-smoke-tested",
-      "behavioral_status": "preliminary-evaluated",
+      "validation_status": "local-regression-tested",
+      "behavioral_status": "revision-pending-evaluation",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 4169,
+      "characters": 4603,
       "sections": [
         "Collection usage contract",
         "Inputs and boundaries",
@@ -1455,13 +1474,15 @@
         "Required output",
         "Completion checks",
         "Counterexample",
-        "Methodological reference"
+        "Methodological reference",
+        "Circumstances, trade-offs and POC"
       ],
       "evaluation_results": [
         "evaluations/results/core-discovery-2026-12-05/README.md",
         "evaluations/results/skill-sandbox-2026-12-05/README.md"
       ],
-      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/elicit-quality-scenarios/review-record.json"
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/elicit-quality-scenarios/review-record.json",
+      "revision_note": "Context/trade-off revision; earlier sandbox responses are historical snapshots, not evaluation of these edits."
     },
     {
       "name": "evaluate-ai-system-quality",
@@ -1471,7 +1492,7 @@
         "CAP-16"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "sandbox-smoke-tested",
@@ -1542,7 +1563,7 @@
         "CAP-07"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "sandbox-smoke-tested",
@@ -1575,16 +1596,16 @@
         "CAP-05"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "sandbox-smoke-tested",
-      "behavioral_status": "preliminary-evaluated",
+      "validation_status": "local-regression-tested",
+      "behavioral_status": "revision-pending-evaluation",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 5726,
+      "characters": 6160,
       "sections": [
         "Collection usage contract",
         "Objective and inputs",
@@ -1592,13 +1613,15 @@
         "Build the artifact",
         "Required sections",
         "Completion and handoff",
-        "Counterexample and limits"
+        "Counterexample and limits",
+        "Circumstances, trade-offs and POC"
       ],
       "evaluation_results": [
         "evaluations/results/artifact-lifecycle-2026-12-05/README.md",
         "evaluations/results/skill-sandbox-2026-12-05/README.md"
       ],
-      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/facilitate-architecture-decision/review-record.json"
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/facilitate-architecture-decision/review-record.json",
+      "revision_note": "Context/trade-off revision; earlier sandbox responses are historical snapshots, not evaluation of these edits."
     },
     {
       "name": "grpc-vs-rest-vs-graphql-decision",
@@ -1642,7 +1665,7 @@
         "CAP-11"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "sandbox-smoke-tested",
@@ -1748,8 +1771,8 @@
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "license": "MIT",
       "content_status": "adapted-import",
-      "validation_status": "sandbox-smoke-tested",
-      "behavioral_status": "preliminary-evaluated",
+      "validation_status": "local-regression-tested",
+      "behavioral_status": "revision-pending-evaluation",
       "kiro_status": "not-tested",
       "referenced_skills": [
         "api-versioning-strategy",
@@ -1758,7 +1781,7 @@
       ],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 11195,
+      "characters": 11568,
       "sections": [
         "Collection usage contract",
         "When to use this",
@@ -1770,7 +1793,8 @@
       "evaluation_results": [
         "evaluations/results/skill-sandbox-2026-12-05/README.md"
       ],
-      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/idempotency-design-for-apis/review-record.json"
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/idempotency-design-for-apis/review-record.json",
+      "revision_note": "Context/trade-off revision; earlier sandbox responses are historical snapshots, not evaluation of these edits."
     },
     {
       "name": "investigate-current-architecture",
@@ -1780,29 +1804,31 @@
         "CAP-02"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "sandbox-smoke-tested",
-      "behavioral_status": "preliminary-evaluated",
+      "validation_status": "local-regression-tested",
+      "behavioral_status": "revision-pending-evaluation",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 3971,
+      "characters": 4405,
       "sections": [
         "Collection usage contract",
         "Inputs and boundaries",
         "Procedure",
         "Required output",
         "Completion checks",
-        "Counterexample"
+        "Counterexample",
+        "Circumstances, trade-offs and POC"
       ],
       "evaluation_results": [
         "evaluations/results/core-discovery-2026-12-05/README.md",
         "evaluations/results/skill-sandbox-2026-12-05/README.md"
       ],
-      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/investigate-current-architecture/review-record.json"
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/investigate-current-architecture/review-record.json",
+      "revision_note": "Context/trade-off revision; earlier sandbox responses are historical snapshots, not evaluation of these edits."
     },
     {
       "name": "layered-architecture-design",
@@ -1845,7 +1871,7 @@
         "CAP-12"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "sandbox-smoke-tested",
@@ -1914,7 +1940,7 @@
         "CAP-18"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "sandbox-smoke-tested",
@@ -1947,7 +1973,7 @@
         "CAP-14"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "sandbox-smoke-tested",
@@ -1980,7 +2006,7 @@
         "CAP-15"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "sandbox-smoke-tested",
@@ -2232,7 +2258,7 @@
         "CAP-07"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "sandbox-smoke-tested",
@@ -2298,7 +2324,7 @@
         "CAP-13"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "sandbox-smoke-tested",
@@ -2443,7 +2469,7 @@
         "CAP-12"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "sandbox-smoke-tested",
@@ -2918,29 +2944,32 @@
         "CAP-09"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
-      "validation_status": "sandbox-smoke-tested",
-      "behavioral_status": "preliminary-evaluated",
+      "validation_status": "local-regression-tested",
+      "behavioral_status": "revision-pending-evaluation",
       "kiro_status": "not-tested",
       "referenced_skills": [],
       "external_skill_references": [],
       "extra_frontmatter_fields": [],
-      "characters": 3943,
+      "characters": 4829,
       "sections": [
         "Collection usage contract",
         "Inputs and boundaries",
         "Procedure",
         "Required output",
         "Completion checks",
-        "Counterexample"
+        "Counterexample",
+        "Circumstances, trade-offs and POC",
+        "Executable local example"
       ],
       "evaluation_results": [
         "evaluations/results/core-discovery-2026-12-05/README.md",
         "evaluations/results/skill-sandbox-2026-12-05/README.md"
       ],
-      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/validate-architecture-hypotheses/review-record.json"
+      "sandbox_response_record": "evaluations/results/skill-sandbox-2026-12-05/cases/validate-architecture-hypotheses/review-record.json",
+      "revision_note": "Context/trade-off revision; earlier sandbox responses are historical snapshots, not evaluation of these edits."
     },
     {
       "name": "vendor-lock-in-risk-assessment",
@@ -3019,7 +3048,7 @@
         "CAP-11"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "sandbox-usability-v1",
+      "original_revision": "context-decisions-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "sandbox-smoke-tested",

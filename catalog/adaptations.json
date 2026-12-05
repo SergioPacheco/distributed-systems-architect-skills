@@ -44,8 +44,8 @@
       "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
       "source_sha256": "34eb6dac66755ebf4dce7e0007703fa110d8687f26b0711edc9caa7dc295a111",
       "source_snapshot": "vendor/upstream-snapshots/architecture-decision-framework.SKILL.txt",
-      "sha256": "bae4dbe647b51cafeb1e6ff6728d3048f1735e3851a5750d459a2149671cb01d",
-      "reason": "Add portable task/output/evidence contract; normalize unsupported metadata; remove fixed checklist/mandatory-review defaults where applicable."
+      "sha256": "94173fc3e99bdd257f48d0421b6bff052e3a8f89ddc0cd2819f410926790bb28",
+      "reason": "Add portable task/output/evidence contract; normalize unsupported metadata; remove fixed checklist/mandatory-review defaults where applicable. Context/decision refinement and technical corrections, 2026-12-05."
     },
     {
       "path": "skills/architecture-decision-record-authoring/SKILL.md",
@@ -53,8 +53,8 @@
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "source_sha256": "bb43fc8196c0d1171847d8175da7573b5ee38cac8048fb03c5f0bdb522c2e667",
       "source_snapshot": "vendor/upstream-snapshots/architecture-decision-record-authoring.SKILL.txt",
-      "sha256": "8bcf73d70d41408b18a419938543aa8ee8490d3e9876139f576a0d3a918360ff",
-      "reason": "Add portable task/output/evidence contract; normalize unsupported metadata; remove fixed checklist/mandatory-review defaults where applicable."
+      "sha256": "07bbedec81ba25cd8ab19f23ca1a238696f08d3730d72bfd5bfb19992f8f4c4e",
+      "reason": "Add portable task/output/evidence contract; normalize unsupported metadata; remove fixed checklist/mandatory-review defaults where applicable. Context/decision refinement and technical corrections, 2026-12-05."
     },
     {
       "path": "skills/architecture-fitness-function-design/SKILL.md",
@@ -80,8 +80,8 @@
       "source_commit": "8b55d0598fdfee70a44045839288245e290f3ea5",
       "source_sha256": "a0fac1b7bd9c1de8f93e391d70fc1a332c8c5cd6e08d0a008cc26bee5cba326e",
       "source_snapshot": "vendor/upstream-snapshots/architecture-review.SKILL.txt",
-      "sha256": "795ab68352ad1663221063d56df4d26f007d82e1fe14ee2c2a5762d11a488109",
-      "reason": "Add portable task/output/evidence contract; normalize unsupported metadata; remove fixed checklist/mandatory-review defaults where applicable."
+      "sha256": "d33deacfb1e5fa7dc3e45312a08cf6a8726183ab223970e9b1f83af4c1aa70c4",
+      "reason": "Add portable task/output/evidence contract; normalize unsupported metadata; remove fixed checklist/mandatory-review defaults where applicable. Context/decision refinement and technical corrections, 2026-12-05."
     },
     {
       "path": "skills/architecture-review-board-prep/SKILL.md",
@@ -152,8 +152,8 @@
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "source_sha256": "4274182d0d7d7c8578337ace67d9d6e56d21f525b185aa35f18dcdcc858edf21",
       "source_snapshot": "vendor/upstream-snapshots/capacity-planning-and-scaling-model.SKILL.txt",
-      "sha256": "0bcae7b9e9c31493dd19b212f13333ca345877ee363d11d627c165592cd755b4",
-      "reason": "Add portable task/output/evidence contract; normalize unsupported metadata; remove fixed checklist/mandatory-review defaults where applicable."
+      "sha256": "21fabd821e5e1bcba3e9890ae3185d594d16b738dde517286f88bed62a4a888f",
+      "reason": "Add portable task/output/evidence contract; normalize unsupported metadata; remove fixed checklist/mandatory-review defaults where applicable. Context/decision refinement and technical corrections, 2026-12-05."
     },
     {
       "path": "skills/circuit-breaker-pattern-design/SKILL.md",
@@ -161,8 +161,8 @@
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "source_sha256": "9b86349b6153fec45d8b4189517dd4b2fe380e1cbc38d8eaf5fa8e2255bd1824",
       "source_snapshot": "vendor/upstream-snapshots/circuit-breaker-pattern-design.SKILL.txt",
-      "sha256": "f3a1e552d56e6d7a749a2d672e841461109b59816f8122cd91424bd4b463d170",
-      "reason": "Add portable task/output/evidence contract; normalize unsupported metadata; remove fixed checklist/mandatory-review defaults where applicable."
+      "sha256": "07ffbeb0d2f52528e0a868790a5d387defe32cb9238728c3caf41a1d89bfdefa",
+      "reason": "Add portable task/output/evidence contract; normalize unsupported metadata; remove fixed checklist/mandatory-review defaults where applicable. Context/decision refinement and technical corrections, 2026-12-05."
     },
     {
       "path": "skills/codebase-architecture/SKILL.md",
@@ -188,8 +188,8 @@
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "source_sha256": "f6ea125b3e9d6ef3e1ea3884e9462d8cabc45076cb45b33e5cdca8b9000e57ee",
       "source_snapshot": "vendor/upstream-snapshots/cost-aware-architecture-design.SKILL.txt",
-      "sha256": "400be2c8d3bc549219e146f323241308451f0ce08f7c35d3658035edabb407ce",
-      "reason": "Add portable task/output/evidence contract; normalize unsupported metadata; remove fixed checklist/mandatory-review defaults where applicable."
+      "sha256": "bfc828f3bdc7c2b3ef3f4cb6fad19041ad3121440fde34bd96e90df6c600d644",
+      "reason": "Add portable task/output/evidence contract; normalize unsupported metadata; remove fixed checklist/mandatory-review defaults where applicable. Context/decision refinement and technical corrections, 2026-12-05."
     },
     {
       "path": "skills/cqrs-pattern-application/SKILL.md",
@@ -206,8 +206,8 @@
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "source_sha256": "dc4594153d949c143c6c4adcdd98072526356a063adee67de4d2420443fb2055",
       "source_snapshot": "vendor/upstream-snapshots/data-consistency-model-selection.SKILL.txt",
-      "sha256": "bb5b41e91dd05980a3f62564eb57062164c584956da76825bd7361bd9377520a",
-      "reason": "Add portable task/output/evidence contract; normalize unsupported metadata; remove fixed checklist/mandatory-review defaults where applicable."
+      "sha256": "1ca7e2715f05d78e7da415212f74948e2d14f2d3a03c90e079080b05851a303e",
+      "reason": "Add portable task/output/evidence contract; normalize unsupported metadata; remove fixed checklist/mandatory-review defaults where applicable. Context/decision refinement and technical corrections, 2026-12-05."
     },
     {
       "path": "skills/data-lake-vs-warehouse-architecture-choice/SKILL.md",
@@ -296,8 +296,8 @@
       "source_commit": "e7813b884fa4f5c170275c7970b8d14fe1cadac3",
       "source_sha256": "80d329285820ed5945826324b0e8b922a5eeade3861e110c736071192d3c0c7a",
       "source_snapshot": "vendor/upstream-snapshots/idempotency-design-for-apis.SKILL.txt",
-      "sha256": "f74a01bfcac3719ddfa53c5296a54f6b37e23e030433e192c5e478d774220b59",
-      "reason": "Add portable task/output/evidence contract; normalize unsupported metadata; remove fixed checklist/mandatory-review defaults where applicable."
+      "sha256": "5bf72ea6ca81b25f084ffaf4ca7c209325412e7fd960173d9829a7d3fb5ebf60",
+      "reason": "Add portable task/output/evidence contract; normalize unsupported metadata; remove fixed checklist/mandatory-review defaults where applicable. Context/decision refinement and technical corrections, 2026-12-05."
     },
     {
       "path": "skills/layered-architecture-design/SKILL.md",

@@ -63,3 +63,7 @@ Result: transcoding cost per video-minute drops ~50%, with an explicit, document
 ## Output
 
 A cost model doc (e.g., `docs/architecture/cost-model-<system>.md`) with the chosen cost unit, per-component cost projections at current and future scale, a cost-curve comparison across architectural options with a stated crossover point, a cost/NFR trade-off decision, and a budget + drift-alert threshold — feeding into the ADR and into ongoing cost dashboards.
+
+## Circumstances, trade-offs and POC
+
+Before recommending a stack, boundary or mechanism, use [the context and trade-off procedure](references/context-and-tradeoffs.md). Produce a conditional recommendation grounded in project type, actual stack and team build/operation evidence. Connect any POC to a decision-changing uncertainty; keep planned and executed results distinct. For a narrow question, deliver only the relevant parts.

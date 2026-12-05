@@ -1,0 +1,271 @@
+{
+  "scope": "Synthetic timestamp simulation, single process, no network or throughput measurement.",
+  "configuration": {
+    "limit": 5,
+    "window_ms": 1000,
+    "token_capacity": 5,
+    "token_refill_per_second": 5
+  },
+  "predefined_question": "Does each algorithm admit more than five requests in the supplied 1 ms boundary burst?",
+  "criterion_scope": "Illustrative strict rolling-window policy, not an accepted production requirement. Token bucket intentionally supports a different burst envelope.",
+  "results": {
+    "boundary-burst": {
+      "timestamps_ms": [
+        999,
+        999,
+        999,
+        999,
+        999,
+        1000,
+        1000,
+        1000,
+        1000,
+        1000
+      ],
+      "algorithms": {
+        "fixed-window": {
+          "admitted": 10,
+          "rejected": 0,
+          "admission": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "sliding-log": {
+          "admitted": 5,
+          "rejected": 5,
+          "admission": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "token-bucket": {
+          "admitted": 5,
+          "rejected": 5,
+          "admission": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "evenly-spaced": {
+      "timestamps_ms": [
+        0,
+        200,
+        400,
+        600,
+        800,
+        1000,
+        1200,
+        1400,
+        1600,
+        1800
+      ],
+      "algorithms": {
+        "fixed-window": {
+          "admitted": 10,
+          "rejected": 0,
+          "admission": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "sliding-log": {
+          "admitted": 10,
+          "rejected": 0,
+          "admission": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        },
+        "token-bucket": {
+          "admitted": 10,
+          "rejected": 0,
+          "admission": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    },
+    "instant-burst": {
+      "timestamps_ms": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "algorithms": {
+        "fixed-window": {
+          "admitted": 5,
+          "rejected": 5,
+          "admission": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "sliding-log": {
+          "admitted": 5,
+          "rejected": 5,
+          "admission": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "token-bucket": {
+          "admitted": 5,
+          "rejected": 5,
+          "admission": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false,
+            false
+          ]
+        }
+      }
+    },
+    "burst-and-refill": {
+      "timestamps_ms": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        200,
+        400,
+        600,
+        800
+      ],
+      "algorithms": {
+        "fixed-window": {
+          "admitted": 5,
+          "rejected": 4,
+          "admission": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "sliding-log": {
+          "admitted": 5,
+          "rejected": 4,
+          "admission": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            false,
+            false,
+            false,
+            false
+          ]
+        },
+        "token-bucket": {
+          "admitted": 9,
+          "rejected": 0,
+          "admission": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ]
+        }
+      }
+    }
+  },
+  "decision": "No universal winner; choose an admission policy before choosing an algorithm.",
+  "limitations": [
+    "No distributed atomicity, clock skew, restart or storage-failure test.",
+    "Admission is not downstream completion; no application capacity is established.",
+    "No team operability or deployment evidence."
+  ]
+}

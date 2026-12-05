@@ -37,3 +37,7 @@ python3 scripts/run_skill_sandbox.py --output /tmp/architect-lab-new
 ```
 
 An explicitly selected agent or manual application is required to reproduce task responses. Do not equate the smoke command with automatic model or semantic validation.
+
+## Context and decision refinement
+
+The [practitioner manual](PRACTITIONER-MANUAL.md) adds composable new/legacy/integration routes, stack and team-readiness assessment, conditional trade-offs and decision-linked POCs. Sixteen skills were revised, with twelve portable context references and technical corrections. See the [revision evidence](../evaluations/results/context-decisions-2026-12-05/README.md) for a bounded forward application and executable algorithm experiment. The catalog deliberately marks revised behavior as pending evaluation; previous results do not validate changed instructions. The current regression suite has 53 tests; no Kiro activation or production feasibility claim is added.

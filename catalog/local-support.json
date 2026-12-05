@@ -900,6 +900,31 @@
       "path": "skills/zero-downtime-deployment-architecture/LICENSE",
       "sha256": "0ffc0bd9a9bfa0776ecaa6f00b3f3fb22ba3ce73fd6796c713afaf92d9be4075",
       "purpose": "Portable local support or preserved upstream license"
+    },
+    {
+      "path": "skills/architecture-decision-framework/references/context-and-tradeoffs.md",
+      "sha256": "60138ef762b5ac13c86482a995b24e9f776851c5160bf1d246f25202d4f3ec29",
+      "purpose": "Portable context/decision evidence or technical correction reference"
+    },
+    {
+      "path": "skills/architecture-decision-record-authoring/references/context-and-tradeoffs.md",
+      "sha256": "60138ef762b5ac13c86482a995b24e9f776851c5160bf1d246f25202d4f3ec29",
+      "purpose": "Portable context/decision evidence or technical correction reference"
+    },
+    {
+      "path": "skills/capacity-planning-and-scaling-model/references/context-and-tradeoffs.md",
+      "sha256": "60138ef762b5ac13c86482a995b24e9f776851c5160bf1d246f25202d4f3ec29",
+      "purpose": "Portable context/decision evidence or technical correction reference"
+    },
+    {
+      "path": "skills/cost-aware-architecture-design/references/context-and-tradeoffs.md",
+      "sha256": "60138ef762b5ac13c86482a995b24e9f776851c5160bf1d246f25202d4f3ec29",
+      "purpose": "Portable context/decision evidence or technical correction reference"
+    },
+    {
+      "path": "skills/idempotency-design-for-apis/references/technical-boundaries.md",
+      "sha256": "89f3da2aa7d9881851fee793d50ba90ab078edafa0ceddc723b128427169a3d1",
+      "purpose": "Portable context/decision evidence or technical correction reference"
     }
   ]
 }

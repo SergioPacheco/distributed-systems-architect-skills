@@ -41,3 +41,11 @@ Use [the experiment record](references/output-template.md). Deliver hypothesis, 
 ## Counterexample
 
 A fake provider returning in 20 ms proves only behavior against that fake. It does not show that an external model meets a production latency target. An experiment with no baseline cannot justify a framework migration as the cause of an observed improvement.
+
+## Circumstances, trade-offs and POC
+
+Before recommending a stack, boundary or mechanism, use [the context and trade-off procedure](references/context-and-tradeoffs.md). Produce a conditional recommendation grounded in project type, actual stack and team build/operation evidence. Connect any POC to a decision-changing uncertainty; keep planned and executed results distinct. For a narrow question, deliver only the relevant parts.
+
+## Executable local example
+
+Run `python3 scripts/rate_limit_poc.py --output /path/to/new-result.json` from this skill folder to compare three admission algorithms on deterministic synthetic timestamp traces. The parent output directory must exist and the file must be new. Use this only to explore an admission-policy question; it does not benchmark application capacity or establish distributed correctness. Record this scope with any cited result.

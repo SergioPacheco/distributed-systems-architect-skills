@@ -45,3 +45,7 @@ If a request concerns a localized defect with a clear accepted requirement, summ
 ## Handoff
 
 Give the brief to stakeholder alignment, current-state investigation and quality elicitation as needed. Pass evidence IDs and unresolved questions, not just a polished narrative. These handoffs do not require other skills to be installed; explicitly identify any unavailable workflow.
+
+## Circumstances, trade-offs and POC
+
+Before recommending a stack, boundary or mechanism, use [the context and trade-off procedure](references/context-and-tradeoffs.md). Produce a conditional recommendation grounded in project type, actual stack and team build/operation evidence. Connect any POC to a decision-changing uncertainty; keep planned and executed results distinct. For a narrow question, deliver only the relevant parts.

@@ -24,19 +24,18 @@ Read [the local usage contract](references/usage-contract.md) before applying th
 # Architecture Review Engine
 
 A risk-proportionate review for architecture-significant changes before and during implementation. Writing code is easy;
-removing bad architecture is expensive. Every implementation must survive this review. A Principal
+removing bad architecture is expensive. Apply the relevant dimensions to architecture-significant risks; localized reversible edits need only a scoped check. A Principal
 Engineer asks *"Should this exist?"* — not just *"Can I build it?"*
 
 ## Primary rule & thinking loop
 
-**Never approve your own first idea.** Generate Option A → B → C, compare, choose. Never stop at
-the first working solution.
+Challenge the initial proposal against viable alternatives and the current baseline. Compare only meaningful options; no fixed option count or repeated review loop is required.
 
 ```
 Understand → Question → Challenge → Simplify → Validate → Implement → Review → Improve
 ```
 
-Repeat until complexity cannot be reduced.
+Stop when material risks have evidence, accepted consequences and explicit follow-up; further simplification must justify its cost.
 
 ## Review dimensions (run before merge)
 

@@ -44,3 +44,7 @@ Use [the scenario worksheet](references/output-template.md). Include priority st
 ## Methodological reference
 
 For the distinction between early stakeholder quality discovery and design analysis, see [SEI Quality Attribute Workshops, Third Edition](https://www.sei.cmu.edu/library/quality-attribute-workshops-qaws-third-edition/). Consult the original method when a formal workshop is required; this skill does not reproduce or certify that method.
+
+## Circumstances, trade-offs and POC
+
+Before recommending a stack, boundary or mechanism, use [the context and trade-off procedure](references/context-and-tradeoffs.md). Produce a conditional recommendation grounded in project type, actual stack and team build/operation evidence. Connect any POC to a decision-changing uncertainty; keep planned and executed results distinct. For a narrow question, deliver only the relevant parts.

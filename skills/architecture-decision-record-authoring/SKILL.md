@@ -26,7 +26,7 @@ Do not use this for reversible, low-stakes choices (variable naming, a single fu
 
 ## Workflow
 
-1. **Confirm the decision is ADR-worthy.** Ask: would reversing this cost more than a day of work, or affect more than one team? If no, skip the ADR.
+1. **Confirm the decision is ADR-worthy.** Assess business risk, security/data implications, coordination and reversal cost. A one-day threshold or team count is not a gate: even a small access-control decision can merit an ADR.
 2. **Assign the next sequential number.** Look in `docs/adr/` for the highest existing `NNNN-*.md` and increment. Numbers are never reused, even for rejected/superseded ADRs.
 3. **Write the title as a decision, not a topic.** Good: "Use PostgreSQL row-level security for tenant isolation." Bad: "Database choice."
 4. **Fill in Context.** State the problem being solved, the forces in tension (e.g., cost vs latency, consistency vs availability), and any constraints already fixed by prior decisions (link them).
@@ -106,3 +106,7 @@ rather than silently returning the cached response.
 ## Output
 
 A single Markdown file at `docs/adr/NNNN-short-decision-title.md` (four-digit, zero-padded, sequential number) with the sections: `Status`, `Context`, `Options Considered`, `Decision`, `Consequences`. The file is added to version control alongside the code it affects, referenced from the relevant component's README, and cross-linked to any ADRs it supersedes or is superseded by.
+
+## Circumstances, trade-offs and POC
+
+Before recommending a stack, boundary or mechanism, use [the context and trade-off procedure](references/context-and-tradeoffs.md). Produce a conditional recommendation grounded in project type, actual stack and team build/operation evidence. Connect any POC to a decision-changing uncertainty; keep planned and executed results distinct. For a narrow question, deliver only the relevant parts.

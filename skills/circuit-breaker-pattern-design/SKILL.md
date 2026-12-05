@@ -43,7 +43,7 @@ Design:
 - **Breaker scope**: one breaker instance per `PricingEngine` region endpoint (`us-east`, `eu-west`), so a regional `PricingEngine` outage doesn't trip calls to the healthy region.
 - **Trip threshold**: Open after 50% failure rate over the last 20 calls, or 10 consecutive timeouts, whichever comes first. 4xx responses (invalid search parameters) explicitly excluded from the failure count.
 - **Cooldown**: 30 seconds, based on `PricingEngine`'s historical mean-time-to-recovery from partial outages (measured from past incidents).
-- **Half-Open probe**: 3 test calls; 2/3 success closes the breaker, any failure reopens it with cooldown extended to 60s (capped at 5 minutes on repeated reopens).
+- **Half-Open probe**: 3 sequential test calls; all 3 must succeed to close the breaker; the first eligible failure immediately reopens it with cooldown extended to 60s (capped at 5 minutes on repeated reopens).
 - **Fallback**: on Open, `BookIt` serves the last successfully cached price for that route (cached for up to 15 minutes) with a "price may have changed" UI notice, instead of failing the search entirely.
 - **Bulkhead**: `PricingEngine` calls use a dedicated 20-connection pool, separate from the pool used for the `InventoryService` call in the same request path, so pricing exhaustion can't starve inventory checks.
 - **Observability**: breaker state changes emit a metric and page on-call if Open for longer than 5 minutes.

@@ -147,3 +147,7 @@ Added infra (Kafka/K8s/ES)? → Justify operational cost or skip
 - Can this be replaced later, and how hard is migration?
 - What breaks / scales / fails first?
 - Does this add unnecessary coupling?
+
+## Circumstances, trade-offs and POC
+
+Before recommending a stack, boundary or mechanism, use [the context and trade-off procedure](references/context-and-tradeoffs.md). Produce a conditional recommendation grounded in project type, actual stack and team build/operation evidence. Connect any POC to a decision-changing uncertainty; keep planned and executed results distinct. For a narrow question, deliver only the relevant parts.

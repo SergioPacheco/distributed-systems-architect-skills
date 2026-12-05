@@ -1,5 +1,7 @@
 # Distributed Systems Architect Skills
 
+Start with the [practitioner manual](docs/PRACTITIONER-MANUAL.md): new, legacy and integration routes, stack/team readiness, trade-offs and decision-linked POCs.
+
 A curated collection of 87 skills (60 source-based adaptations and 27 original workflows) for evidence-based architecture decisions, distributed systems, and engineering review. All repository documentation is in English. Pinned upstream entry points are preserved as source snapshots; intentional usability adaptations, local resources and current hashes are tracked separately.
 
 ## Purpose and the architect's responsibility

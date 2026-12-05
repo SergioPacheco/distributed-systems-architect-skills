@@ -61,3 +61,7 @@ Result: on-sale traffic is admitted through the queue at a rate the DB and payme
 ## Output
 
 A capacity plan (e.g., `docs/architecture/capacity-plan-<event-or-system>.md`) with the current baseline and binding constraint per tier, load-test results toward the actual breaking point, concrete scaling triggers with lead-time justification, a cost estimate per scenario, and a runbook for any known upcoming event — feeding into autoscaling policy configuration and pre-event on-call planning.
+
+## Circumstances, trade-offs and POC
+
+Before recommending a stack, boundary or mechanism, use [the context and trade-off procedure](references/context-and-tradeoffs.md). Produce a conditional recommendation grounded in project type, actual stack and team build/operation evidence. Connect any POC to a decision-changing uncertainty; keep planned and executed results distinct. For a narrow question, deliver only the relevant parts.

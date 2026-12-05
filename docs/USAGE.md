@@ -28,7 +28,7 @@ User instructions and the host agent's governing rules take precedence. Imported
 
 ## Updating
 
-Review upstream changes manually at pinned commits. Preserve the relevant license and attribution. Update file hashes and source commit identifiers in UPSTREAM.json, and review added scripts and changed dependencies before execution. Do not blindly overwrite locally curated documentation.
+Review upstream changes manually at pinned commits. Preserve the relevant license and attribution. For intentional adaptations, preserve pinned originals and update catalog/adaptations.json and catalog/local-support.json; do not rewrite UPSTREAM.json to disguise changed source bytes. Review added scripts and changed dependencies before execution. Do not blindly overwrite locally curated documentation.
 
 ## Validation performed
 
@@ -37,3 +37,7 @@ Imported files are compared byte-for-byte with the selected source checkout usin
 ## Practical navigation and task setup
 
 Use [the sandbox/usability guide](SANDBOX-AND-USABILITY.md) for search, per-skill task preparation, seeded artifacts and selective Kiro copying. Source-based entry points now have explicit adaptation records and portable usage contracts.
+
+## Context-dependent practice
+
+Use the [practitioner manual](PRACTITIONER-MANUAL.md) for new, legacy and integration projects, stack/team assessment, conditional decisions and POC evidence.

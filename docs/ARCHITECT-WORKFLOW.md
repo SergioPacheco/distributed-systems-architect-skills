@@ -45,3 +45,7 @@ Use the [architecture case template](../templates/ARCHITECTURE-CASE.md) as the c
 ## Construct the deliverables
 
 Use the [artifact construction guide](ARTIFACT-CONSTRUCTION.md) to create the domain documents with standalone scripts, local schemas, evidence references, templates and examples. Team autonomy and architecture knowledge maintenance apply throughout the ten-step lifecycle.
+
+## Context-dependent practice
+
+Use the [practitioner manual](PRACTITIONER-MANUAL.md) for new, legacy and integration projects, stack/team assessment, conditional decisions and POC evidence.
