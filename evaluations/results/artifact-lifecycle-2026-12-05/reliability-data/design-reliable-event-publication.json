@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "artifact_type": "design-reliable-event-publication",
+  "title": "Reliable Event Publication Design",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Propose a PostgreSQL job first; if broker distribution is needed, use an atomic outbox. Write/send/mark has loss and duplication windows. A unique draft protects storage, not model billing.",
+  "context": "Fictional case only. Scope: local artifact construction. No application, provider, broker or database operations executed. All runtime checks are planned and unexecuted. Named roles below are proposed accountabilities, not assignments. No approval or production-readiness claim.",
+  "evidence": [
+    {
+      "id": "case-goal",
+      "kind": "observation",
+      "source": "reliability-data.md paragraph 1",
+      "claim": "Fictional teacher submission and later draft review; no approved quality targets or architecture."
+    },
+    {
+      "id": "case-publication",
+      "kind": "claim",
+      "source": "reliability-data.md paragraph 2",
+      "claim": "Proposed PostgreSQL write/send/mark sequence; ActiveMQ reportedly operated; configuration and provider contract absent."
+    },
+    {
+      "id": "case-worker",
+      "kind": "claim",
+      "source": "reliability-data.md paragraph 2",
+      "claim": "Proposed 30-second lease, reported 90-second calls without measurements, stale return possible, sponsor claims unique draft ensures one charge."
+    },
+    {
+      "id": "case-history",
+      "kind": "observation",
+      "source": "reliability-data.md paragraph 3",
+      "claim": "Historic PlanCompleted v1 lacks rules_version; new readers expect it; some consumers email teachers; replay requested."
+    },
+    {
+      "id": "case-migration",
+      "kind": "observation",
+      "source": "reliability-data.md paragraph 3",
+      "claim": "Populated status rename requested during mixed application versions; database version, volume, locks, schemas and test environment absent."
+    },
+    {
+      "id": "proposal",
+      "kind": "proposal",
+      "source": "Local design analysis of reliability-data.md; not an approved decision",
+      "claim": "The following safeguards and investigations are proposed; no runtime validation or stakeholder approval has occurred."
+    }
+  ],
+  "sections": {
+    "boundaries": [
+      {
+        "id": "boundaries-1",
+        "component": "Current proposal",
+        "atomic_scope": "Request state commits separately from broker send and sent marker",
+        "external_effect": "Paid model call occurs downstream and is outside both transactions",
+        "confirmation": "A broker acknowledgement cannot prove processing; acknowledgement configuration unknown",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "boundaries-2",
+        "component": "Single-store job alternative",
+        "atomic_scope": "Persist accepted request and job in one PostgreSQL transaction; worker polls atomic claims",
+        "external_effect": "External model remains non-atomic",
+        "confirmation": "Simplest candidate for submit/later-review; workload and latency targets required before selection",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "boundaries-3",
+        "component": "Proposed polling outbox",
+        "atomic_scope": "Commit request and immutable event ID/outbox row together; relay only committed rows",
+        "external_effect": "Send stable event ID; separate marker transaction after confirmed publication",
+        "confirmation": "At-least-once publication; broker persistence/confirmation semantics must be checked for actual ActiveMQ version",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "boundaries-4",
+        "component": "CDC and coordination alternatives",
+        "atomic_scope": "CDC needs retained log, connector offsets and operations capability; distributed transaction needs supported DB/broker coordinator",
+        "external_effect": "Neither wraps an ordinary paid HTTP call",
+        "confirmation": "Do not select CDC or XA solely because broker reportedly exists; compare recovery complexity and required latency",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "boundaries-5",
+        "component": "Relay concurrency and consumer scope",
+        "atomic_scope": "Claim outbox rows with expiring token; fence sent update; preserve per-request version order",
+        "external_effect": "Consumer dedup event ID in same transaction as local mutation, scoped to consumer identity",
+        "confirmation": "Persist retry attempts/next-attempt; budget and retention await requirements; retain dedup and source records through replay horizon",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      }
+    ],
+    "failures": [
+      {
+        "id": "failures-1",
+        "failure": "Commit without send",
+        "outcome": "Current proposal can strand work",
+        "recovery": "Atomic outbox plus sweeper scans committed unsent events; reconcile accepted IDs to job/event IDs",
+        "owner": "Proposed application/operations roles; assignment unresolved",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "failures-2",
+        "failure": "Send without mark or acknowledgement lost",
+        "outcome": "Relay cannot know whether broker accepted; resend may duplicate",
+        "recovery": "Retry same event ID; consumer transaction dedup; do not generate fresh identity",
+        "owner": "Proposed messaging/application roles; assignment unresolved",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "failures-3",
+        "failure": "Database rollback",
+        "outcome": "No durable acceptance should be visible",
+        "recovery": "Never publish before commit; fault inject rollback; client retry uses stable submission identity",
+        "owner": "Proposed application role",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "failures-4",
+        "failure": "Broker unavailable or poison event",
+        "outcome": "Backlog grows or one item blocks progress",
+        "recovery": "Durable retry/backoff with finite approved budget; quarantine malformed payload; alert on age and count; authorized redrive preserves ID",
+        "owner": "Proposed operations role; thresholds unresolved",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "failures-5",
+        "failure": "Consumer commit before acknowledgement",
+        "outcome": "Redelivery after successful local work",
+        "recovery": "Dedup local effect; reconcile terminal job state; do not re-call model for completed job",
+        "owner": "Proposed worker role",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "failures-6",
+        "failure": "Model returns but response/commit lost",
+        "outcome": "Unique draft row may reject duplicate save after two charged calls",
+        "recovery": "Reject sponsor claim; inspect provider idempotency/retrieval contract and usage ledger; quarantine ambiguous billing if unsupported",
+        "owner": "Proposed product/provider integration roles",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      }
+    ],
+    "verification": [
+      {
+        "id": "verification-1",
+        "scenario": "Crash at each DB/send/mark boundary",
+        "invariant": "Every accepted request becomes recoverable; duplicate delivery causes one local state transition",
+        "method": "Planned fault injection with event IDs, DB snapshots, broker confirmations and consumer receipts; reconcile counts and keys",
+        "execution_status": "Unexecuted; environment absent",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "verification-2",
+        "scenario": "Concurrent relays, poison and outage recovery",
+        "invariant": "No lost accepted work; bounded retries; observable backlog",
+        "method": "Planned races, restart, malformed payload and unavailable-broker rehearsal; record oldest age, duplicates, quarantine and recovery audit",
+        "execution_status": "Unexecuted; no delivery guarantee accepted",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "runtime-gate",
+      "result": "planned",
+      "evidence_ids": [
+        "proposal"
+      ],
+      "notes": "Unexecuted: obtain representative environment and evidence, rehearse failure and compatibility cases, retain durable traces, review with accountable roles before approval."
+    }
+  ],
+  "open_questions": [
+    "What are acceptance durability, response time, backlog age, throughput and retention targets?",
+    "Which ActiveMQ product/version, persistence, confirmation and redelivery settings exist?",
+    "Who owns publisher alerts, reconciliation and quarantined-event redrive?",
+    "Can provider deduplicate calls by stable request identity, and for how long?"
+  ]
+}

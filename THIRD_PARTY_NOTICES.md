@@ -38,4 +38,4 @@ https://github.com/eralmansouri/skills — not copied: no explicit license found
 
 ## Repository originals
 
-Five core-discovery skill folders are original repository content under the root MIT license, with a copy bundled in each folder. They are not imported from the upstream projects. See catalog/originals.json for revision and file hashes.
+Twenty-seven discovery and artifact skill folders are original repository content under the root MIT license, with a copy bundled in each folder. They are not imported from the upstream projects. See catalog/originals.json for revision and file hashes.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Worker Recovery and Concurrency Protocol"
+  short_description: "Specify durable job ownership, lease expiry, retry budgets a"
+  default_prompt: "Use $design-worker-recovery to build a traceable artifact from the supplied project evidence."

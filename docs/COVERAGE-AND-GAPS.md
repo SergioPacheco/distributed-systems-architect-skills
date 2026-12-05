@@ -2,9 +2,9 @@
 
 ## Does this collection contain everything an architect needs?
 
-No. It contains 65 instruction packages (60 imported and five original), not a complete architecture profession curriculum. Requirements vary by organization, industry, scale, and responsibility. A present skill means guidance exists; it does not mean that guidance has been behaviorally validated or is sufficient for a particular project.
+No. It contains 87 instruction packages (60 imported and 27 original), not a complete architecture profession curriculum. Requirements vary by organization, industry, scale, and responsibility. A present skill means guidance exists; it does not mean that guidance has been behaviorally validated or is sufficient for a particular project.
 
-The assessment below is a curator's qualitative judgment based on the current catalog. It is not a certification or numerical completeness score.
+The table below is a historical baseline assessment; current implemented workflows and remaining validation are recorded in IMPLEMENTATION-STATUS.md. The assessment is a curator's qualitative judgment. It is not a certification or numerical completeness score.
 
 | Capability | Current coverage | Remaining work |
 |---|---|---|
@@ -22,7 +22,7 @@ The assessment below is a curator's qualitative judgment based on the current ca
 | Kiro integration | Generic source usage only | Version-tested import instructions, agent examples, and installation/update validation |
 | Behavioral evaluation of skills | Not established | Representative tasks, evaluation criteria, conflicting-guidance checks, and recorded results |
 
-## Near-term priorities
+## Historical baseline priorities
 
 1. Add and test Kiro integration without automatically loading every full skill.
 2. Validate metadata, provenance, references, and imported dependencies in continuous integration.
@@ -41,3 +41,7 @@ See [implementation status](IMPLEMENTATION-STATUS.md), [initial audit](INITIAL-A
 ## Core-discovery progress
 
 Five [original workflows](CORE-DISCOVERY.md) now address problem discovery, stakeholder alignment, current-state investigation, quality elicitation and hypothesis validation. The broad capabilities remain partial; this addition does not close all adjacent responsibilities.
+
+## Artifact lifecycle implementation
+
+All candidate workflow gaps listed in the current capability registry now have original procedures and artifact bundles. Two additional responsibilities are explicit: CAP-17 team autonomy/knowledge transfer and CAP-18 knowledge maintenance. This is coverage by implemented procedure, not proof of comprehensive professional competence. Historical gap tables above explain the baseline; consult the current registry and implementation status for delivery state. Specialist review, broader evaluations, target-build Java tests, actual Kiro activation and production results remain outside the verified scope.

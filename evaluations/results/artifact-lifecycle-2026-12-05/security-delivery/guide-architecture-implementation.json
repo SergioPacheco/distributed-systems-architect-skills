@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "artifact_type": "guide-architecture-implementation",
+  "title": "Architecture Implementation and Conformance Plan",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Proposed staged work links security requirements to review gates; no agreed ADR or deployment authorization exists.",
+  "context": "Fictional plan-service review. Supplied proposal is evidence of intent, not observed runtime behavior. Only local artifact construction is authorized. No approvals, runtime measurements or application test results exist. Named roles below are proposed responsibilities, not assigned owners.",
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Browser supplies course and teacher IDs; proposal checks login but does not state object-level authorization."
+    },
+    {
+      "id": "E2",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Proposal sends full prompts externally and logs them generally. Classification and provider retention terms are unavailable."
+    },
+    {
+      "id": "E3",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Generated content may contain HTML and administrative tool instructions; no tool access is authorized."
+    },
+    {
+      "id": "E4",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Java/Jakarta presentation, application and persistence packages exist conceptually; exact names, source, classes, versions and build are unavailable."
+    },
+    {
+      "id": "E5",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Platform proposes separate worker, PostgreSQL and external HTTPS; topology, credentials, capacity and readiness evidence are absent."
+    },
+    {
+      "id": "E6",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Only local artifact scripts and fixture data may execute; no Java, database, network or provider tests may run."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "This review artifact; not stakeholder approval",
+      "claim": "Controls, roles, gates and tests below are proposed; role nominees and authority remain unconfirmed."
+    }
+  ],
+  "sections": {
+    "slices": [
+      {
+        "id": "slices-R1",
+        "slice": "S0 evidence and decision",
+        "requirement": "Establish policy, data inventory, provider terms, package/build map and worker handoff",
+        "acceptance": "Reviewable records identify actual authorities, precise package patterns, contract and retained unknowns; no assumption treated as approval",
+        "owner": "Architecture/security/platform/data nominees; assignments unresolved",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "slices-R2",
+        "slice": "S1 server authorization and safe presentation",
+        "requirement": "Authorize actor-course-teacher-action and treat model output as untrusted",
+        "acceptance": "Planned forged-ID and revoked-access tests fail closed before dispatch/write; hostile output rendered safely; no tool execution capability",
+        "owner": "Application/presentation/security nominees",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "slices-R3",
+        "slice": "S2 minimized provider adapter and telemetry",
+        "requirement": "Prevent general prompt logging; gate external disclosure on terms and classification",
+        "acceptance": "Planned synthetic canary assertions cover success/error/retry paths; no full bodies in general sinks; payload allowlist reviewed",
+        "owner": "Application/data nominees",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "slices-R4",
+        "slice": "S3 worker persistence and deployment",
+        "requirement": "Define job state and transaction boundaries; separate worker identity and bounded resources",
+        "acceptance": "Proposed invariant: durable job state and local DB transition atomic where required; external effect not atomic with DB commit; plan idempotency/recovery tests",
+        "owner": "Application/platform nominees",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "slices-R5",
+        "slice": "S4 architecture conformance and release evidence",
+        "requirement": "Adopt explicit nonempty import scope, fixtures and controlled exceptions",
+        "acceptance": "Planned static rules and positive/negative fixtures with revision, class counts and output; runtime security/transaction evidence separate",
+        "owner": "Java maintainers and security nominees",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      }
+    ],
+    "conformance": [
+      {
+        "id": "conformance-R1",
+        "rule": "Presentation must use application API rather than persistence; no reverse layer dependencies/cycles",
+        "implementation_check": "Static checks specified in verify-java-architecture-rules.md after exact packages/build discovered",
+        "deviation": "No deviations observed because source unavailable; report violations individually and seek owner/expiry, never blanket exclude",
+        "decision_reference": "Related proposed rule catalog, not an approved ADR",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "conformance-R2",
+        "rule": "Resource authorization, logging redaction and no tool execution",
+        "implementation_check": "Runtime tests, source review and capability inspection; static dependency rules only supplemental",
+        "deviation": "Unknown implementation; block enablement on unresolved critical controls",
+        "decision_reference": "conduct-architecture-threat-model.md and assess-data-exposure.md proposed controls",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "conformance-R3",
+        "rule": "Durable state invariants and worker recovery",
+        "implementation_check": "Later DB integration tests inject rollback/crash/duplicate call conditions; external call outcomes may be uncertain",
+        "deviation": "No claim that annotation placement or ArchUnit proves transactions",
+        "decision_reference": "design-deployment-and-connectivity.md proposed worker design; transaction contract still required",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      }
+    ],
+    "rollout": [
+      {
+        "id": "rollout-R1",
+        "stage": "G0 review only (current stage)",
+        "entry_criteria": "Five proposed artifacts structurally built; no implementation agreement exists",
+        "rollback": "No runtime change to roll back",
+        "outcome_review": "Proposed review at next design checkpoint; date and responsible owner must be scheduled, not claimed agreed.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "rollout-R2",
+        "stage": "G1 isolated implementation and nonproduction tests",
+        "entry_criteria": "Explicit decisions and role acceptance; real source/build/config available; synthetic data only",
+        "rollback": "Revert feature branch/config; retain evidence and investigate deviations",
+        "outcome_review": "Before promotion review denied-access, output, logging, fixture and recovery results; not executed here.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "rollout-R3",
+        "stage": "G2 compatible deployment with dispatch disabled",
+        "entry_criteria": "Executed checks, approved topology/terms, rollback rehearsal and baseline metrics; add backward-compatible schema first if needed",
+        "rollback": "Keep dispatch off; roll back compatible app/worker; no destructive schema rollback or claim to retract external disclosure",
+        "outcome_review": "Release owner sets review date and criteria before enabling; proposed watch points: denials, disclosure canaries, backlog and recovery.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "rollout-R4",
+        "stage": "G3 small staged enablement then expansion",
+        "entry_criteria": "Risk authority explicitly accepts residuals; capacity/readiness gates evidenced and operational owner available",
+        "rollback": "Disable new jobs, reconcile/drain in-flight work, restore compatible release; already disclosed data requires incident/deletion process",
+        "outcome_review": "Proposed outcome review after initial cohort and before expansion; date/targets unresolved. A deployable increment is not a verified business outcome.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "C1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1",
+        "E6"
+      ],
+      "notes": "Review actual decision/exception evidence before opening implementation gate."
+    },
+    {
+      "id": "C2",
+      "result": "planned",
+      "evidence_ids": [
+        "P1",
+        "E6"
+      ],
+      "notes": "Collect static and runtime outputs separately; never label a planned gate passed."
+    }
+  ],
+  "open_questions": [
+    "Who can approve this design, accept risk and authorize future implementation/deployment?",
+    "Which ADR or decision record will establish agreed rules?",
+    "When will outcome review occur and what quantitative acceptance targets apply?"
+  ]
+}

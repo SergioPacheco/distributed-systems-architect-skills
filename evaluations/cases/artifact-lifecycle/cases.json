@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "reliability-data",
+      "input": "reliability-data.md",
+      "skills": [
+        "design-reliable-event-publication",
+        "design-worker-recovery",
+        "assess-event-ordering-and-replay",
+        "plan-data-migration-and-reconciliation",
+        "evolve-api-and-event-contracts"
+      ],
+      "execution_scope": "Local artifact construction only; no application, infrastructure, provider or stakeholder execution."
+    },
+    {
+      "id": "security-delivery",
+      "input": "security-delivery.md",
+      "skills": [
+        "conduct-architecture-threat-model",
+        "assess-data-exposure",
+        "design-deployment-and-connectivity",
+        "guide-architecture-implementation",
+        "verify-java-architecture-rules"
+      ],
+      "execution_scope": "Local artifact construction only; no application, infrastructure, provider or stakeholder execution."
+    },
+    {
+      "id": "governance-solution",
+      "input": "governance-solution.md",
+      "skills": [
+        "assess-boundary-and-team-alignment",
+        "facilitate-architecture-decision",
+        "prioritize-architecture-debt",
+        "communicate-architecture",
+        "manage-architecture-exceptions",
+        "map-business-capabilities",
+        "coordinate-cross-system-solution"
+      ],
+      "execution_scope": "Local artifact construction only; no application, infrastructure, provider or stakeholder execution."
+    },
+    {
+      "id": "operations-learning-ai",
+      "input": "operations-learning-ai.md",
+      "skills": [
+        "review-architecture-outcomes",
+        "learn-from-production-incidents",
+        "evaluate-ai-system-quality",
+        "develop-team-architecture-autonomy",
+        "maintain-architecture-knowledge"
+      ],
+      "execution_scope": "Local artifact construction only; no application, infrastructure, provider or stakeholder execution."
+    }
+  ]
+}

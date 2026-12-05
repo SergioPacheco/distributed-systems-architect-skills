@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "communicate-architecture",
+  "title": "Architecture Communication Package",
+  "sections": [
+    {
+      "id": "audiences",
+      "title": "Audience and message",
+      "columns": [
+        "audience",
+        "question",
+        "key_message",
+        "detail_level"
+      ]
+    },
+    {
+      "id": "briefing",
+      "title": "Decision briefing",
+      "columns": [
+        "problem",
+        "proposal",
+        "tradeoff",
+        "request"
+      ]
+    },
+    {
+      "id": "feedback",
+      "title": "Feedback and decision status",
+      "columns": [
+        "source",
+        "feedback",
+        "response",
+        "status"
+      ]
+    }
+  ]
+}

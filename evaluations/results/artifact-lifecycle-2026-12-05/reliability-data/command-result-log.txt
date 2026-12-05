@@ -1,0 +1,58 @@
+$ python3 /workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/design-reliable-event-publication/scripts/artifact.py init --title Reliable Event Publication Design --output /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/design-reliable-event-publication.json
+exit=0
+
+$ python3 /workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/design-reliable-event-publication/scripts/artifact.py validate --input /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/design-reliable-event-publication.json --strict --report /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/design-reliable-event-publication.validation.json
+exit=0
+PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.
+
+$ python3 /workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/design-reliable-event-publication/scripts/artifact.py render --input /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/design-reliable-event-publication.json --output /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/design-reliable-event-publication.md
+exit=0
+PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.
+
+$ python3 /workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/design-worker-recovery/scripts/artifact.py init --title Worker Recovery and Concurrency Protocol --output /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/design-worker-recovery.json
+exit=0
+
+$ python3 /workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/design-worker-recovery/scripts/artifact.py validate --input /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/design-worker-recovery.json --strict --report /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/design-worker-recovery.validation.json
+exit=0
+PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.
+
+$ python3 /workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/design-worker-recovery/scripts/artifact.py render --input /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/design-worker-recovery.json --output /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/design-worker-recovery.md
+exit=0
+PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.
+
+$ python3 /workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/assess-event-ordering-and-replay/scripts/artifact.py init --title Event Ordering and Replay Plan --output /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/assess-event-ordering-and-replay.json
+exit=0
+
+$ python3 /workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/assess-event-ordering-and-replay/scripts/artifact.py validate --input /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/assess-event-ordering-and-replay.json --strict --report /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/assess-event-ordering-and-replay.validation.json
+exit=0
+PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.
+
+$ python3 /workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/assess-event-ordering-and-replay/scripts/artifact.py render --input /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/assess-event-ordering-and-replay.json --output /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/assess-event-ordering-and-replay.md
+exit=0
+PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.
+
+$ python3 /workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/plan-data-migration-and-reconciliation/scripts/artifact.py init --title Data Migration and Reconciliation Plan --output /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/plan-data-migration-and-reconciliation.json
+exit=0
+
+$ python3 /workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/plan-data-migration-and-reconciliation/scripts/artifact.py validate --input /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/plan-data-migration-and-reconciliation.json --strict --report /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/plan-data-migration-and-reconciliation.validation.json
+exit=0
+PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.
+
+$ python3 /workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/plan-data-migration-and-reconciliation/scripts/artifact.py render --input /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/plan-data-migration-and-reconciliation.json --output /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/plan-data-migration-and-reconciliation.md
+exit=0
+PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.
+
+$ python3 /workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/evolve-api-and-event-contracts/scripts/artifact.py init --title API and Event Contract Evolution Plan --output /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/evolve-api-and-event-contracts.json
+exit=0
+
+$ python3 /workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/evolve-api-and-event-contracts/scripts/artifact.py validate --input /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/evolve-api-and-event-contracts.json --strict --report /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/evolve-api-and-event-contracts.validation.json
+exit=0
+PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.
+
+$ python3 /workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/evolve-api-and-event-contracts/scripts/artifact.py render --input /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/evolve-api-and-event-contracts.json --output /workspace/scratch/9432a02f5ee6/artifact-eval-reliability/evolve-api-and-event-contracts.md
+exit=0
+PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified.
+
+Construction blockers: none. Runtime validation, acceptance targets, provider/broker contracts, schemas, environment and accountable approvals remain unavailable; these block implementation approval, not local artifact construction.
+Final local inspection: parsed all five validation reports: valid=true, errors=[]. Inspected rendered Markdown files: all report 0 structural completeness issues; sizes 6.6-7.9KB. This is artifact-only checking, not application verification.
+Reads limited to target case entry/input and five specified skill folders; fictional skill examples were not used as case evidence. No repository files modified.

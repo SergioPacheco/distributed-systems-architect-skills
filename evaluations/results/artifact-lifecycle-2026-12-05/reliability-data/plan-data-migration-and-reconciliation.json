@@ -1,0 +1,225 @@
+{
+  "schema_version": 1,
+  "artifact_type": "plan-data-migration-and-reconciliation",
+  "title": "Data Migration and Reconciliation Plan",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Reject a direct populated-column rename during mixed versions as the deployment plan. Propose expand/backfill/cutover/contract with old representation retained; no SQL or lock safety claim is made.",
+  "context": "Fictional case only. Scope: local artifact construction. No application, provider, broker or database operations executed. All runtime checks are planned and unexecuted. Named roles below are proposed accountabilities, not assignments. No approval or production-readiness claim.",
+  "evidence": [
+    {
+      "id": "case-goal",
+      "kind": "observation",
+      "source": "reliability-data.md paragraph 1",
+      "claim": "Fictional teacher submission and later draft review; no approved quality targets or architecture."
+    },
+    {
+      "id": "case-publication",
+      "kind": "claim",
+      "source": "reliability-data.md paragraph 2",
+      "claim": "Proposed PostgreSQL write/send/mark sequence; ActiveMQ reportedly operated; configuration and provider contract absent."
+    },
+    {
+      "id": "case-worker",
+      "kind": "claim",
+      "source": "reliability-data.md paragraph 2",
+      "claim": "Proposed 30-second lease, reported 90-second calls without measurements, stale return possible, sponsor claims unique draft ensures one charge."
+    },
+    {
+      "id": "case-history",
+      "kind": "observation",
+      "source": "reliability-data.md paragraph 3",
+      "claim": "Historic PlanCompleted v1 lacks rules_version; new readers expect it; some consumers email teachers; replay requested."
+    },
+    {
+      "id": "case-migration",
+      "kind": "observation",
+      "source": "reliability-data.md paragraph 3",
+      "claim": "Populated status rename requested during mixed application versions; database version, volume, locks, schemas and test environment absent."
+    },
+    {
+      "id": "proposal",
+      "kind": "proposal",
+      "source": "Local design analysis of reliability-data.md; not an approved decision",
+      "claim": "The following safeguards and investigations are proposed; no runtime validation or stakeholder approval has occurred."
+    }
+  ],
+  "sections": {
+    "phases": [
+      {
+        "id": "phases-1",
+        "phase": "Inventory and rehearse",
+        "change": "Obtain PostgreSQL version, actual old/new names, type/default/null/enum constraints, dependencies, indexes, key and volume; map all readers/writers",
+        "compatibility": "Old instances need old name; mapping and business status invariant must be approved",
+        "rollback_limit": "No DDL until version-specific lock/rewrite behavior, timeouts and restore rehearsal evidenced",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "phases-2",
+        "phase": "Expand",
+        "change": "Add proposed new status representation without removing old column; deploy readers capable of both",
+        "compatibility": "New name is unspecified; choose defaults/null handling after schema review; do not assume instant lock-free add",
+        "rollback_limit": "Abort lock wait using reviewed timeout; retain original read/write path",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "phases-3",
+        "phase": "Compatible writes",
+        "change": "Maintain old and new representations atomically in same DB transaction; for untouched old writers evaluate DB synchronization bridge or prevent mixed writes",
+        "compatibility": "New code alone dual-writing cannot capture old-instance writes; rehearse trigger/bridge semantics and recursion if selected",
+        "rollback_limit": "Revert new reads while bridge retains both; avoid drift and audit every mapping",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "phases-4",
+        "phase": "Backfill and verify",
+        "change": "Resumable small conditional batches plus concurrent update capture",
+        "compatibility": "Do not overwrite newer live status with stale snapshot; all old writers remain supported",
+        "rollback_limit": "Pause/resume from checkpoint; no destructive conversion without archive and mapping",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "phases-5",
+        "phase": "Cutover",
+        "change": "Switch new readers after complete reconciliation and workload/lock evidence; observe old-writer usage",
+        "compatibility": "Old instances continue via old column until retired; prove all readers/writers migrated",
+        "rollback_limit": "Reversible routing to old representation only while synchronized and compatible",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "phases-6",
+        "phase": "Contract",
+        "change": "Remove old column/bridge only after measured zero usage, approved retention and successful restore rehearsal",
+        "compatibility": "No supplied evidence permits deletion today",
+        "rollback_limit": "Deletion is not ordinary rollback; restore may lose later writes unless capture and recovery verified",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      }
+    ],
+    "backfill": [
+      {
+        "id": "backfill-1",
+        "key_range": "Discover stable ordered primary key; record bounded high-water mark",
+        "checkpoint": "Persist last committed key, batch manifest, mapping version, counts and failed keys; advance only with batch commit",
+        "concurrent_write_policy": "Conditional version compare/update or lock current row; capture writes after snapshot including inserts; retry conflicts; proposed same-transaction synchronization",
+        "load_control": "Measure batch duration, WAL/replica lag, lock wait and service latency in representative environment; thresholds and sizes unapproved",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "backfill-2",
+        "key_range": "Failed/malformed status and post-snapshot keys",
+        "checkpoint": "Quarantine failed keys with cause; keyset rather than offset pagination; checkpoint restart must be idempotent",
+        "concurrent_write_policy": "Reconcile repeatedly until captured delta drains at defined cut; preserve current authoritative value",
+        "load_control": "Throttle/pause on approved limits; no runtime execution occurred",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      }
+    ],
+    "reconciliation": [
+      {
+        "id": "reconciliation-1",
+        "invariant": "Every original request preserved and status mapping equivalent",
+        "comparison": "Compare full key sets both directions, counts, null/enum distributions, normalized per-key checksums and business transitions at consistent cut plus concurrent deltas; no unexplained discrepancies allowed",
+        "owner": "Proposed application/data owner; assignment unresolved",
+        "execution_status": "Unexecuted; schemas, mapping and snapshots missing",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "reconciliation-2",
+        "invariant": "Mixed-version behavior and operational safety",
+        "comparison": "Planned old/new read/write races, restart/resume, lock contention, defaults/constraints, backfill conflicts and restore; retain raw reports and audit",
+        "owner": "Proposed database/application/operations roles; assignments unresolved",
+        "execution_status": "Unexecuted; no test environment, DB version or measurements",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "reconciliation-3",
+        "invariant": "Safe cutover and contraction",
+        "comparison": "Evidence of zero old usage for agreed window, no unresolved quarantine, accepted reconciliation, tested routing rollback and separately approved destructive step",
+        "owner": "Proposed release/data owner; assignment unresolved",
+        "execution_status": "Unexecuted; duration and approvals absent",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "runtime-gate",
+      "result": "planned",
+      "evidence_ids": [
+        "proposal"
+      ],
+      "notes": "Unexecuted: obtain representative environment and evidence, rehearse failure and compatibility cases, retain durable traces, review with accountable roles before approval."
+    }
+  ],
+  "open_questions": [
+    "What are deployed database version, actual schema, mapping, volume and dependent queries/jobs?",
+    "Which old writers remain and can a synchronization bridge be implemented safely?",
+    "What lock, lag and latency budgets govern batches and DDL?",
+    "What retention, usage window, restore objectives and accountable approvals apply?"
+  ]
+}

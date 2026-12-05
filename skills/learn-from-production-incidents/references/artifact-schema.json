@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "learn-from-production-incidents",
+  "title": "Incident Learning and Architecture Actions",
+  "sections": [
+    {
+      "id": "timeline",
+      "title": "Incident timeline",
+      "columns": [
+        "time",
+        "event",
+        "evidence_status",
+        "user_impact"
+      ]
+    },
+    {
+      "id": "factors",
+      "title": "Contributing factors",
+      "columns": [
+        "factor",
+        "mechanism",
+        "uncertainty",
+        "defense"
+      ]
+    },
+    {
+      "id": "actions",
+      "title": "Prevention and learning actions",
+      "columns": [
+        "action",
+        "owner",
+        "verification",
+        "status"
+      ]
+    }
+  ]
+}

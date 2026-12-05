@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "assess-data-exposure",
+  "title": "Data Exposure and Retention Assessment",
+  "sections": [
+    {
+      "id": "inventory",
+      "title": "Data flow inventory",
+      "columns": [
+        "category",
+        "purpose",
+        "destination",
+        "classification"
+      ]
+    },
+    {
+      "id": "controls",
+      "title": "Exposure and retention controls",
+      "columns": [
+        "surface",
+        "minimization",
+        "access_rule",
+        "retention"
+      ]
+    },
+    {
+      "id": "verification",
+      "title": "Disclosure verification",
+      "columns": [
+        "scenario",
+        "method",
+        "limitation",
+        "owner"
+      ]
+    }
+  ]
+}

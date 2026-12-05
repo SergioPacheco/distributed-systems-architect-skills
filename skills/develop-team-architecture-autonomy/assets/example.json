@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "artifact_type": "develop-team-architecture-autonomy",
+  "title": "Architecture Knowledge Transfer Plan \u2014 fictional teaching-plan case",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Build team autonomy through explanation, paired decisions, ownership transfer and practical teach-back exercises.",
+  "context": "Synthetic teaching-plan generation example. All rows are proposals or scenario assumptions; no runtime test, approval or organizational assignment occurred.",
+  "evidence": [
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "Repository-authored fictional exercise",
+      "claim": "Illustrative architecture proposal for a teaching-plan generation system; not an observation or approved design."
+    }
+  ],
+  "sections": {
+    "outcomes": [
+      {
+        "id": "ROW-1",
+        "responsibility": "Review worker recovery changes",
+        "current_dependency": "Fictional dependence on one integration specialist",
+        "learning_outcome": "Explain stale-token handling and external-call ambiguity",
+        "owner": "Proposed team lead; organizational assignment pending",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ],
+    "practice": [
+      {
+        "id": "ROW-2",
+        "exercise": "Review a duplicate-delivery scenario",
+        "artifact": "Worker recovery matrix and ADR",
+        "success_evidence": "Participant explains invariants and identifies an unsafe retry path",
+        "access_boundary": "Fixture-only exercise; no production access granted",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ],
+    "handover": [
+      {
+        "id": "ROW-3",
+        "task": "Maintain recovery runbook",
+        "new_owner": "Not assigned",
+        "acceptance_evidence": "No teach-back or ownership acceptance has occurred",
+        "followup": "Schedule after a real exercise",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "CHECK-1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers must validate domain-specific assumptions; no application or infrastructure experiment was executed."
+    }
+  ],
+  "open_questions": [
+    "Confirm actual requirements, decision authority, system version and workload before accepting the proposal."
+  ]
+}

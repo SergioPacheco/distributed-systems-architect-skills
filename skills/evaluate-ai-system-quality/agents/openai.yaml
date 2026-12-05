@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI System Evaluation Protocol"
+  short_description: "Evaluate AI usefulness, correctness, safety, latency and cos"
+  default_prompt: "Use $evaluate-ai-system-quality to build a traceable artifact from the supplied project evidence."

@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "artifact_type": "assess-boundary-and-team-alignment",
+  "title": "System Boundaries and Team Ownership Assessment",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Propose retaining one deployable application while testing internal boundaries. Shared rule changes are reported coupling, not measured proof of a service boundary.",
+  "context": "Fictional governance-solution case. Version 1 local proposal only; no decisions, authority assignments, stakeholder acceptance, runtime verification or implementation are asserted. Scope: one educational application, two reported validation implementations and a proposed vendor boundary; their precise relationship is unknown. All costs and workload metrics remain unknown. Proposed accountable roles must accept responsibilities before execution. Related local artifacts: facilitate-architecture-decision.md, prioritize-architecture-debt.md, communicate-architecture.md, manage-architecture-exceptions.md, map-business-capabilities.md, coordinate-cross-system-solution.md.",
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Sponsor requests Kafka, microservices, three-week delivery and no additional infrastructure budget."
+    },
+    {
+      "id": "E2",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Four developers maintain one educational application and report frequent shared changes to generation and approval rules; no history is supplied."
+    },
+    {
+      "id": "E3",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Operations reports no team has accepted on-call for a new runtime."
+    },
+    {
+      "id": "E4",
+      "kind": "observation",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Workload, costs and formal decision-rights policy are absent from the case."
+    },
+    {
+      "id": "E5",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Two applications reportedly contain curriculum validation; rule versions, actual duplication and ownership remain unverified."
+    },
+    {
+      "id": "E6",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Vendor integration is proposed; vendor has not accepted an interface or date."
+    },
+    {
+      "id": "E7",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Legacy screen may temporarily call persistence directly; delivery manager approved a milestone schedule, not an architecture exception or security risk."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "Local authored governance proposal; not case evidence",
+      "claim": "Prefer reversible internal contracts initially; all owners, gates, controls and sequencing in this package are proposals awaiting explicit acceptance."
+    }
+  ],
+  "sections": {
+    "ownership": [
+      {
+        "domain": "Generation and approval",
+        "module": "Existing application; candidate internal modules",
+        "data_owner": "Business rule/data authority unidentified; propose process owner review",
+        "operational_owner": "Existing runtime ownership not supplied; four developers are maintainers, not proven on-call owners",
+        "id": "ownership-1",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "domain": "Curriculum validation",
+        "module": "Two unnamed applications reported",
+        "data_owner": "Unverified; propose naming one rule steward and each application data custodian",
+        "operational_owner": "Each runtime owner unknown; no new runtime owner accepted",
+        "id": "ownership-2",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "domain": "Vendor exchange",
+        "module": "Proposed adapter within existing application",
+        "data_owner": "Propose application owner for outbound data; vendor responsibilities unresolved",
+        "operational_owner": "Propose existing support escalation only if accepted; vendor support path absent",
+        "id": "ownership-3",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      }
+    ],
+    "coupling": [
+      {
+        "boundary": "Generation \u2194 approval",
+        "observation": "Developers report frequent shared rule changes; no commit history available",
+        "impact": "Possible joint-change cost; frequency and incident impact unknown",
+        "alternative": "Inspect representative change history before splitting; keep coordinated changes local",
+        "id": "coupling-1",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "boundary": "Application \u2194 new services",
+        "observation": "Sponsor preference for microservices conflicts with absent operational acceptance",
+        "impact": "A new runtime would introduce unowned support obligations",
+        "alternative": "Strengthen internal contracts before separate deployment",
+        "id": "coupling-2",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "boundary": "Two validation implementations",
+        "observation": "Reported overlap; semantics and versions not inspected",
+        "impact": "Consolidation could remove intentional policy differences",
+        "alternative": "Compare rule catalogs and representative business outcomes first",
+        "id": "coupling-3",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      }
+    ],
+    "decision": [
+      {
+        "option": "Keep current organization unchanged",
+        "reason": "Lowest immediate structural change; preserves reported shared-change friction",
+        "reversibility": "High reversibility; preserves existing boundaries",
+        "validation": "Planned baseline of change paths, workload and support responsibilities",
+        "id": "decision-1",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "option": "Recommended proposal: internal contracts in one deployable",
+        "reason": "Four developers can change generation and approval together while exposing explicit dependency direction: UI \u2192 application services \u2192 persistence",
+        "reversibility": "Introduce narrow seams incrementally; revert a seam through normal release rollback; data changes require separate analysis",
+        "validation": "Planned characterization tests and change-history review; propose maintainers review interfaces and process owner review semantics",
+        "id": "decision-2",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "option": "Conditional extraction; defer Kafka adoption",
+        "reason": "Independent scaling or isolation benefit unproven; costs unknown and new on-call unaccepted",
+        "reversibility": "Harder after data split or external consumers; avoid that commitment now",
+        "validation": "Revisit with isolation/workload evidence, support acceptance, total cost and budget decision; escalate ownership gap to identified decision authority before authorization",
+        "id": "decision-3",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "review-1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers must validate case claims, ownership and acceptance conditions; no meeting or technical execution has occurred. Structure-only validation is recorded separately in validation report and construction log."
+    },
+    {
+      "id": "review-2",
+      "result": "planned",
+      "evidence_ids": [
+        "E4",
+        "P1"
+      ],
+      "notes": "Obtain missing evidence and record decision/revision rationale before implementing any recommendation; revisit on new workload, rule, ownership or contract evidence."
+    }
+  ],
+  "open_questions": [
+    "Who has existing runtime support and escalation responsibility?",
+    "Which representative changes demonstrate independent deployment or isolation needs?",
+    "Who owns generation, approval and curriculum data and interface review?"
+  ]
+}

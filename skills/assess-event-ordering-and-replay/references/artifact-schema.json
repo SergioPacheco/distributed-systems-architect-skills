@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "assess-event-ordering-and-replay",
+  "title": "Event Ordering and Replay Plan",
+  "sections": [
+    {
+      "id": "ordering",
+      "title": "Ordering contract",
+      "columns": [
+        "stream",
+        "key",
+        "guarantee",
+        "gap_policy"
+      ]
+    },
+    {
+      "id": "replay",
+      "title": "Replay side-effect policy",
+      "columns": [
+        "consumer",
+        "replay_action",
+        "side_effect_control",
+        "checkpoint"
+      ]
+    },
+    {
+      "id": "reconciliation",
+      "title": "Replay verification",
+      "columns": [
+        "reference",
+        "comparison",
+        "stop_condition",
+        "execution_status"
+      ]
+    }
+  ]
+}

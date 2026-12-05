@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "artifact_type": "facilitate-architecture-decision",
+  "title": "Architecture Decision Facilitation Record \u2014 fictional teaching-plan case",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Lead a reviewable choice by connecting evidence, alternatives, trade-offs, decision rights and actual approval conditions.",
+  "context": "Synthetic teaching-plan generation example. All rows are proposals or scenario assumptions; no runtime test, approval or organizational assignment occurred.",
+  "evidence": [
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "Repository-authored fictional exercise",
+      "claim": "Illustrative architecture proposal for a teaching-plan generation system; not an observation or approved design."
+    }
+  ],
+  "sections": {
+    "options": [
+      {
+        "id": "ROW-1",
+        "option": "Database-backed job worker",
+        "benefit": "Uses existing durable store",
+        "tradeoff": "Polling load and recovery semantics require design",
+        "evidence_needed": "Measure queue demand and worker recovery behavior",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ],
+    "rights": [
+      {
+        "id": "ROW-2",
+        "decision": "Generation execution approach",
+        "authority": "Architecture/product owner not supplied",
+        "position": "Operations requests recovery evidence",
+        "agreement_status": "No approval recorded",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ],
+    "followup": [
+      {
+        "id": "ROW-3",
+        "recommendation": "Evaluate durable async alternatives",
+        "condition": "Complete workload and fault experiments before commitment",
+        "dissent": "Kafka request remains a sponsor preference",
+        "review_trigger": "Revisit when latency, scale or ownership evidence changes",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "CHECK-1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers must validate domain-specific assumptions; no application or infrastructure experiment was executed."
+    }
+  ],
+  "open_questions": [
+    "Confirm actual requirements, decision authority, system version and workload before accepting the proposal."
+  ]
+}

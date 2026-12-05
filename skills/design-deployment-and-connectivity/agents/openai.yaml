@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deployment and Connectivity Design"
+  short_description: "Describe deployable units, networks, identity, runtime depen"
+  default_prompt: "Use $design-deployment-and-connectivity to build a traceable artifact from the supplied project evidence."

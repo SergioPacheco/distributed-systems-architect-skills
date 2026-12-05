@@ -1,0 +1,4 @@
+interface:
+  display_name: "API and Event Contract Evolution Plan"
+  short_description: "Evolve producer/consumer contracts with explicit compatibili"
+  default_prompt: "Use $evolve-api-and-event-contracts to build a traceable artifact from the supplied project evidence."

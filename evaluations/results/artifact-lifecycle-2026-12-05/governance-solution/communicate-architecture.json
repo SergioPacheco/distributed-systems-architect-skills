@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "artifact_type": "communicate-architecture",
+  "title": "Architecture Communication Package",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Unsent local briefing package. Business and technical audiences share the same proposal and uncertainties; no feedback collection or external publication occurred.",
+  "context": "Fictional governance-solution case. Version 1 local proposal only; no decisions, authority assignments, stakeholder acceptance, runtime verification or implementation are asserted. Scope: one educational application, two reported validation implementations and a proposed vendor boundary; their precise relationship is unknown. All costs and workload metrics remain unknown. Proposed accountable roles must accept responsibilities before execution. Related local artifacts: assess-boundary-and-team-alignment.md, facilitate-architecture-decision.md, prioritize-architecture-debt.md, manage-architecture-exceptions.md, map-business-capabilities.md, coordinate-cross-system-solution.md.",
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Sponsor requests Kafka, microservices, three-week delivery and no additional infrastructure budget."
+    },
+    {
+      "id": "E2",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Four developers maintain one educational application and report frequent shared changes to generation and approval rules; no history is supplied."
+    },
+    {
+      "id": "E3",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Operations reports no team has accepted on-call for a new runtime."
+    },
+    {
+      "id": "E4",
+      "kind": "observation",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Workload, costs and formal decision-rights policy are absent from the case."
+    },
+    {
+      "id": "E5",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Two applications reportedly contain curriculum validation; rule versions, actual duplication and ownership remain unverified."
+    },
+    {
+      "id": "E6",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Vendor integration is proposed; vendor has not accepted an interface or date."
+    },
+    {
+      "id": "E7",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Legacy screen may temporarily call persistence directly; delivery manager approved a milestone schedule, not an architecture exception or security risk."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "Local authored governance proposal; not case evidence",
+      "claim": "Prefer reversible internal contracts initially; all owners, gates, controls and sequencing in this package are proposals awaiting explicit acceptance."
+    }
+  ],
+  "sections": {
+    "audiences": [
+      {
+        "audience": "Sponsor/business",
+        "question": "What outcome can be promised within three weeks?",
+        "key_message": "Schedule is requested, not technically substantiated. Propose a bounded existing-runtime increment; identify required outcome and defer unaccepted dependencies. Costs remain unknown.",
+        "detail_level": "Short briefing: outcome, uncertainty, options and decision requests",
+        "id": "audiences-1",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "audience": "Engineering",
+        "question": "How should shared rule changes be handled?",
+        "key_message": "Keep generation/approval coordinated initially and introduce reviewed internal application contracts. Inspect history and rule versions before extraction or consolidation.",
+        "detail_level": "Technical appendix: UI \u2192 application service \u2192 persistence proposal; characterization, ownership and compatibility gates",
+        "id": "audiences-2",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "audience": "Operations/security",
+        "question": "Who supports changes and accepts deviation risk?",
+        "key_message": "No new-runtime on-call accepted. Schedule approval does not accept a direct-persistence exception or security risk.",
+        "detail_level": "Support boundaries, escalation, exception controls and expiry; all proposed",
+        "id": "audiences-3",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      }
+    ],
+    "briefing": [
+      {
+        "problem": "Three-week request with no incremental infrastructure budget and unowned new runtime",
+        "proposal": "Compare unchanged application, internal modularity (recommended proposal), and conditional microservices/Kafka",
+        "tradeoff": "Internal contracts retain shared deployment; services may isolate workloads but add unquantified support and migration costs",
+        "request": "Sponsor to clarify required outcome and decision authority before commitment; no meeting scheduled",
+        "id": "briefing-1",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "problem": "Curriculum validation reportedly overlaps; vendor interface and date unaccepted",
+        "proposal": "Compare catalogs first; isolate proposed adapter and retain current workflow until dependencies accepted",
+        "tradeoff": "Coexistence may preserve drift; consolidation may erase legitimate variants; vendor cutover may miss requested date",
+        "request": "Proposed application rule owners and vendor representative to review versions/interface/support later; this package makes no contact",
+        "id": "briefing-2",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "problem": "Legacy screen deviation might bypass application policy",
+        "proposal": "Prefer service-layer route; otherwise submit narrowly scoped, expiring exception request",
+        "tradeoff": "Containment leaves residual maintenance and security uncertainty until reviewed",
+        "request": "Named architecture and security/data authorities must decide separately from schedule approval",
+        "id": "briefing-3",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      }
+    ],
+    "feedback": [
+      {
+        "source": "Sponsor statement in case",
+        "feedback": "Requests Kafka/microservices, three weeks and no new infrastructure budget",
+        "response": "Document as constraint/request and compare benefits to operational evidence",
+        "status": "Claim captured; no response received to this proposal",
+        "id": "feedback-1",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "source": "Developer and operations statements in case",
+        "feedback": "Frequent shared rule changes; no team accepted new-runtime on-call",
+        "response": "Propose internal contracts and explicit support gate",
+        "status": "Reported concerns; no endorsement of recommendation",
+        "id": "feedback-2",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "source": "Delivery manager statement in case",
+        "feedback": "Milestone schedule approved; exception/security risk not approved",
+        "response": "Keep exception request separate and unaccepted",
+        "status": "No new stakeholder feedback; no messages sent",
+        "id": "feedback-3",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "review-1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers must validate case claims, ownership and acceptance conditions; no meeting or technical execution has occurred. Structure-only validation is recorded separately in validation report and construction log."
+    },
+    {
+      "id": "review-2",
+      "result": "planned",
+      "evidence_ids": [
+        "E4",
+        "P1"
+      ],
+      "notes": "Obtain missing evidence and record decision/revision rationale before implementing any recommendation; revisit on new workload, rule, ownership or contract evidence."
+    }
+  ],
+  "open_questions": [
+    "What business deliverable has priority if dependencies cannot fit the date?",
+    "Who receives and decides the prepared requests when communication is separately authorized?",
+    "Which technical evidence or business constraints would change the recommendation?"
+  ]
+}

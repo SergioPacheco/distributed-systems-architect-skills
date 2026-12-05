@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "artifact_type": "maintain-architecture-knowledge",
+  "title": "Architecture Knowledge Maintenance Plan \u2014 fictional teaching-plan case",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Keep diagrams, decisions, dependencies, risks and runbooks aligned with code and runtime changes through ownership and review triggers.",
+  "context": "Synthetic teaching-plan generation example. All rows are proposals or scenario assumptions; no runtime test, approval or organizational assignment occurred.",
+  "evidence": [
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "Repository-authored fictional exercise",
+      "claim": "Illustrative architecture proposal for a teaching-plan generation system; not an observation or approved design."
+    }
+  ],
+  "sections": {
+    "inventory": [
+      {
+        "id": "ROW-1",
+        "artifact": "Worker recovery diagram",
+        "source_revision": "Current deployed revision not supplied",
+        "owner": "Proposed application owner",
+        "review_trigger": "Lease or retry-policy change, incident or ownership transfer",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ],
+    "drift": [
+      {
+        "id": "ROW-2",
+        "claim": "Notification is sent after commit",
+        "source_comparison": "Inspect actual call order and transaction implementation",
+        "drift_status": "Unverified until code/runtime evidence reviewed",
+        "action": "Update current-state diagram and preserve old ADR rationale",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ],
+    "maintenance": [
+      {
+        "id": "ROW-3",
+        "action": "Link ADR to recovery runbook and conformance checks",
+        "owner": "Proposed architecture maintainer",
+        "verification": "Review changed diagrams against deployed revision",
+        "retention": "Keep superseded decisions with replacement links",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "CHECK-1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers must validate domain-specific assumptions; no application or infrastructure experiment was executed."
+    }
+  ],
+  "open_questions": [
+    "Confirm actual requirements, decision authority, system version and workload before accepting the proposal."
+  ]
+}

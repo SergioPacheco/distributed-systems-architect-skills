@@ -1,0 +1,4 @@
+interface:
+  display_name: "Java Architecture Rule Verification Plan"
+  short_description: "Turn Java module and dependency decisions into meaningful ar"
+  default_prompt: "Use $verify-java-architecture-rules to build a traceable artifact from the supplied project evidence."

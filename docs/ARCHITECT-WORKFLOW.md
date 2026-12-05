@@ -41,3 +41,7 @@ For [AI teaching-plan generation](../examples/ai-teaching-plan.md), work through
 ## Final deliverable
 
 Use the [architecture case template](../templates/ARCHITECTURE-CASE.md) as the case index. Link to evidence rather than copying all source material into one report. A successful case lets stakeholders understand the problem, implementers build the agreed behavior, operators support it, and reviewers verify the outcome.
+
+## Construct the deliverables
+
+Use the [artifact construction guide](ARTIFACT-CONSTRUCTION.md) to create the domain documents with standalone scripts, local schemas, evidence references, templates and examples. Team autonomy and architecture knowledge maintenance apply throughout the ten-step lifecycle.

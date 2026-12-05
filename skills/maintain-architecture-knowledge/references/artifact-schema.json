@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "maintain-architecture-knowledge",
+  "title": "Architecture Knowledge Maintenance Plan",
+  "sections": [
+    {
+      "id": "inventory",
+      "title": "Artifact ownership and freshness",
+      "columns": [
+        "artifact",
+        "source_revision",
+        "owner",
+        "review_trigger"
+      ]
+    },
+    {
+      "id": "drift",
+      "title": "Architecture drift review",
+      "columns": [
+        "claim",
+        "source_comparison",
+        "drift_status",
+        "action"
+      ]
+    },
+    {
+      "id": "maintenance",
+      "title": "Maintenance actions",
+      "columns": [
+        "action",
+        "owner",
+        "verification",
+        "retention"
+      ]
+    }
+  ]
+}

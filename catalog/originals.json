@@ -1,14 +1,36 @@
 {
   "schema_version": 1,
   "source": "SergioPacheco/distributed-systems-architect-skills",
-  "revision": "core-discovery-v1",
+  "revision": "artifact-suite-v1",
   "license": "MIT",
   "skills": [
     "discover-architecture-problem",
     "align-architecture-stakeholders",
     "investigate-current-architecture",
     "elicit-quality-scenarios",
-    "validate-architecture-hypotheses"
+    "validate-architecture-hypotheses",
+    "design-reliable-event-publication",
+    "design-worker-recovery",
+    "assess-event-ordering-and-replay",
+    "plan-data-migration-and-reconciliation",
+    "evolve-api-and-event-contracts",
+    "conduct-architecture-threat-model",
+    "assess-data-exposure",
+    "assess-boundary-and-team-alignment",
+    "facilitate-architecture-decision",
+    "design-deployment-and-connectivity",
+    "guide-architecture-implementation",
+    "verify-java-architecture-rules",
+    "review-architecture-outcomes",
+    "learn-from-production-incidents",
+    "prioritize-architecture-debt",
+    "communicate-architecture",
+    "manage-architecture-exceptions",
+    "map-business-capabilities",
+    "coordinate-cross-system-solution",
+    "evaluate-ai-system-quality",
+    "develop-team-architecture-autonomy",
+    "maintain-architecture-knowledge"
   ],
   "files": [
     {
@@ -90,6 +112,814 @@
     {
       "path": "skills/validate-architecture-hypotheses/agents/openai.yaml",
       "sha256": "9aa76ee3490245d34332a2294c0216f9c1acbca87b246865b3dc942a5d0eff3f"
+    },
+    {
+      "path": "skills/design-reliable-event-publication/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/design-reliable-event-publication/SKILL.md",
+      "sha256": "be4925c7a023b7437e2b560946cf7007bf39bbc40c63795c15ea6917b9e057d9"
+    },
+    {
+      "path": "skills/design-reliable-event-publication/assets/template.md",
+      "sha256": "b3e337f2a8145cc42840441642bec6d4a44f5fb3117907617517162bbbe96d7a"
+    },
+    {
+      "path": "skills/design-reliable-event-publication/assets/example.json",
+      "sha256": "366026af326129c3e0a9b51cac120c37701317cf0a44011be8bed05c222e7317"
+    },
+    {
+      "path": "skills/design-reliable-event-publication/assets/example.md",
+      "sha256": "aa20ad9f322d19cb641eeb8cf5b65e69cd543b6fe1d3ca450269011bd7761190"
+    },
+    {
+      "path": "skills/design-reliable-event-publication/references/design-checklist.md",
+      "sha256": "8fef5d0c2fed336d094077a40356b989d6af39d798cacddae701163d3bc2d1fe"
+    },
+    {
+      "path": "skills/design-reliable-event-publication/references/artifact-schema.json",
+      "sha256": "44e5b770ccd98bf8c382828ac2dc40310d1091d1dd4f8e7290e628fa89855d47"
+    },
+    {
+      "path": "skills/design-reliable-event-publication/agents/openai.yaml",
+      "sha256": "0e1789523be22a50524bcd88ef6e8f27dfd106eb5150171145449f7bf8e54f31"
+    },
+    {
+      "path": "skills/design-reliable-event-publication/scripts/artifact.py",
+      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+    },
+    {
+      "path": "skills/design-worker-recovery/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/design-worker-recovery/SKILL.md",
+      "sha256": "47f6debd9d02ff03a5c542bb1c6bc4fc6378ff1a471fe32733b2a2b06a878e08"
+    },
+    {
+      "path": "skills/design-worker-recovery/assets/template.md",
+      "sha256": "adb7a0650e433aca852a5d483f2eb485d625151c6ad663497d346dade945b19e"
+    },
+    {
+      "path": "skills/design-worker-recovery/assets/example.json",
+      "sha256": "0deef2c91001a13681404b789d50601bdf41e905c2807572215074cc9666d5c1"
+    },
+    {
+      "path": "skills/design-worker-recovery/assets/example.md",
+      "sha256": "1d16f313881b0731df7935788f50fdd3b39939d7c436b2499c68726325497803"
+    },
+    {
+      "path": "skills/design-worker-recovery/references/design-checklist.md",
+      "sha256": "d00f74ac97632b6398557ed0f38c881183741921887257257b6ac35ad698e4d6"
+    },
+    {
+      "path": "skills/design-worker-recovery/references/artifact-schema.json",
+      "sha256": "37e5bd6e560f4c22e466f2be2ca7c31c8d5cb0262182bb076ad35df2392653d7"
+    },
+    {
+      "path": "skills/design-worker-recovery/agents/openai.yaml",
+      "sha256": "fd09c977c151986550520517e1ccc259250038efcd25b5cf5d76ddbfd67cbe8b"
+    },
+    {
+      "path": "skills/design-worker-recovery/scripts/artifact.py",
+      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+    },
+    {
+      "path": "skills/assess-event-ordering-and-replay/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/assess-event-ordering-and-replay/SKILL.md",
+      "sha256": "02de7118266fdc3b012139c5832540eaef2a4c7a5b7ec5acbf0985766a7104d4"
+    },
+    {
+      "path": "skills/assess-event-ordering-and-replay/assets/template.md",
+      "sha256": "34c947249dcf51168cea70cbb2f7759fc731ce4626661d190da7370341423475"
+    },
+    {
+      "path": "skills/assess-event-ordering-and-replay/assets/example.json",
+      "sha256": "a99e0ce436483cfa93f79fd31e16a31824dfd58cc20b0f00a437714d5fbbc5e1"
+    },
+    {
+      "path": "skills/assess-event-ordering-and-replay/assets/example.md",
+      "sha256": "e39c4dee9997f95463ec80bff2a9bc598e5ff4b4613b4a5af59a77f0034243c5"
+    },
+    {
+      "path": "skills/assess-event-ordering-and-replay/references/design-checklist.md",
+      "sha256": "2d8825921c1f6cf01e2251f35e869094856f555959d85c787f8b28d2a2e705f2"
+    },
+    {
+      "path": "skills/assess-event-ordering-and-replay/references/artifact-schema.json",
+      "sha256": "4a7e30bb2b4b4331ef8948e3bfe0de79fe9d1aa5cf56f5235335ba79b7a274f0"
+    },
+    {
+      "path": "skills/assess-event-ordering-and-replay/agents/openai.yaml",
+      "sha256": "8818a07fd96db6731f9e541731621b2c7f526a6b61ce20ab5ecc8fcef83ddac4"
+    },
+    {
+      "path": "skills/assess-event-ordering-and-replay/scripts/artifact.py",
+      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+    },
+    {
+      "path": "skills/plan-data-migration-and-reconciliation/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/plan-data-migration-and-reconciliation/SKILL.md",
+      "sha256": "f5b2a4b753b53250777523bff6d0413c635600a6998814fe049acaacd9e01b87"
+    },
+    {
+      "path": "skills/plan-data-migration-and-reconciliation/assets/template.md",
+      "sha256": "e0704862647ff77e616f5a0a3d7edcad04e6eaf3a34eb43457197193f5d484fa"
+    },
+    {
+      "path": "skills/plan-data-migration-and-reconciliation/assets/example.json",
+      "sha256": "d171e2315c4e245941383e4146f3bf0a1e81ce57fed604c2228d50949e5b6a05"
+    },
+    {
+      "path": "skills/plan-data-migration-and-reconciliation/assets/example.md",
+      "sha256": "69ab7c6a0e3dbc52f81471832fe1f4b3df6d4502aea8f2f568e6e33278dcba38"
+    },
+    {
+      "path": "skills/plan-data-migration-and-reconciliation/references/design-checklist.md",
+      "sha256": "7668e9ba79f8109c7c6c87f02b8b1a0c3c069b8cd846e8af210196801f0e685c"
+    },
+    {
+      "path": "skills/plan-data-migration-and-reconciliation/references/artifact-schema.json",
+      "sha256": "db8042d4117adf34431c3ad8c73e0f6d7f9c75b5bb1caa191c15494bc070d510"
+    },
+    {
+      "path": "skills/plan-data-migration-and-reconciliation/agents/openai.yaml",
+      "sha256": "cf1b50a6548790e1739ac9ae06890fdc2fac95c36c369cd352461eaa44d47049"
+    },
+    {
+      "path": "skills/plan-data-migration-and-reconciliation/scripts/artifact.py",
+      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+    },
+    {
+      "path": "skills/evolve-api-and-event-contracts/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/evolve-api-and-event-contracts/SKILL.md",
+      "sha256": "b80ea98eaf02f3fe01c0585393153406239a72e84b2e44b604c23629ee2df924"
+    },
+    {
+      "path": "skills/evolve-api-and-event-contracts/assets/template.md",
+      "sha256": "aea32738561886291a971e3906026cbf6e266f8364004eb0f3ec1ffd41b07f85"
+    },
+    {
+      "path": "skills/evolve-api-and-event-contracts/assets/example.json",
+      "sha256": "c543ed4aa99821ef93acb687bbf113b72e87f93e3128a403a2c694c691b34daf"
+    },
+    {
+      "path": "skills/evolve-api-and-event-contracts/assets/example.md",
+      "sha256": "46d0804f091ad4f702c0312dbc689f47836ce0d4b3acf53464446f56c7bcd4af"
+    },
+    {
+      "path": "skills/evolve-api-and-event-contracts/references/design-checklist.md",
+      "sha256": "d5e8e5396b7e163555930839e1b80104d5240d6fcdf88c3d8b30274bd9044fe2"
+    },
+    {
+      "path": "skills/evolve-api-and-event-contracts/references/artifact-schema.json",
+      "sha256": "c42293eabc71fb979451b26dc77e7c0e9b28ce4b05d1516dbb81cdcfbe712b9a"
+    },
+    {
+      "path": "skills/evolve-api-and-event-contracts/agents/openai.yaml",
+      "sha256": "25e9eab7ab05727ad83f91f516a5f2646401be66137b61af37d35e4e9fac9b30"
+    },
+    {
+      "path": "skills/evolve-api-and-event-contracts/scripts/artifact.py",
+      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+    },
+    {
+      "path": "skills/conduct-architecture-threat-model/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/conduct-architecture-threat-model/SKILL.md",
+      "sha256": "cd94fbcacebb55a7cec4fa367801a7d35df023830356d16e2bdce71b559570cc"
+    },
+    {
+      "path": "skills/conduct-architecture-threat-model/assets/template.md",
+      "sha256": "dcaeba23cea8ed50845a4701d0cae2f5ebb489b4123f2d18f8116689bc67af38"
+    },
+    {
+      "path": "skills/conduct-architecture-threat-model/assets/example.json",
+      "sha256": "7684f0917e99094558961bdc66b5547d949b3419c1f078c942f59c76d4107e56"
+    },
+    {
+      "path": "skills/conduct-architecture-threat-model/assets/example.md",
+      "sha256": "f7c583b15d69fbf929de3ed6edac8c102732a0e46c1e7035f6637ce3763f9e3e"
+    },
+    {
+      "path": "skills/conduct-architecture-threat-model/references/design-checklist.md",
+      "sha256": "60ba6e62e8e1b04f11391657bacb78f3241ecfd37704ee5b023576af6e3bb977"
+    },
+    {
+      "path": "skills/conduct-architecture-threat-model/references/artifact-schema.json",
+      "sha256": "d3893226a65aab905ce35ffb1c963b7f4a2baf424505fa523443caf5b29ccd9f"
+    },
+    {
+      "path": "skills/conduct-architecture-threat-model/agents/openai.yaml",
+      "sha256": "6c03aafe7a81a45bca225256e41283a5e7f378e954b89fe672a7a4f3918389d6"
+    },
+    {
+      "path": "skills/conduct-architecture-threat-model/scripts/artifact.py",
+      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+    },
+    {
+      "path": "skills/assess-data-exposure/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/assess-data-exposure/SKILL.md",
+      "sha256": "0a326ca4ea4661d6553de8937ee79d05c4b0232a68d2c3fb64d41b7b4ade7bcc"
+    },
+    {
+      "path": "skills/assess-data-exposure/assets/template.md",
+      "sha256": "957a7d0b1d0c205c8ff4cc8e72a18bf958c984745c2747c30546da6661807c7d"
+    },
+    {
+      "path": "skills/assess-data-exposure/assets/example.json",
+      "sha256": "ba1bf2a4c3cb85fcccaca78bcbed0a23f2ec8239934a6006b6b38bc420696181"
+    },
+    {
+      "path": "skills/assess-data-exposure/assets/example.md",
+      "sha256": "2c5411292b2faf16e8263414eed8b80f19f6dfbf28bd30d0e305a90085b24549"
+    },
+    {
+      "path": "skills/assess-data-exposure/references/design-checklist.md",
+      "sha256": "1e88cd8265833b4e2f464225bc3f32b0683389c10af12760738d92d28c38b954"
+    },
+    {
+      "path": "skills/assess-data-exposure/references/artifact-schema.json",
+      "sha256": "b95e14ac6490af2a476730f1f7dac438912aac6798d7575444a810e93b6d9c12"
+    },
+    {
+      "path": "skills/assess-data-exposure/agents/openai.yaml",
+      "sha256": "e69293135245c5647b37401b5684a3113ad3cb5bd6ad1d9e7c411e78e8b9d891"
+    },
+    {
+      "path": "skills/assess-data-exposure/scripts/artifact.py",
+      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+    },
+    {
+      "path": "skills/assess-boundary-and-team-alignment/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/assess-boundary-and-team-alignment/SKILL.md",
+      "sha256": "23811bf67fd4727b72d45009d21a858040c773e7e1232f49760e5cca40e8dfc3"
+    },
+    {
+      "path": "skills/assess-boundary-and-team-alignment/assets/template.md",
+      "sha256": "3189efb261c7ae6e6fcce5fb2ca187e7bd1be80d32828e7d3af09eab4158a8e5"
+    },
+    {
+      "path": "skills/assess-boundary-and-team-alignment/assets/example.json",
+      "sha256": "40f20d4e8616e17d1b76fd279203da2be0d297a45f1fa487e6b25c5d63f42bd5"
+    },
+    {
+      "path": "skills/assess-boundary-and-team-alignment/assets/example.md",
+      "sha256": "8bd6608e1dde2928754a748ee094898daf0a757bb194156e30f0f9b43f136915"
+    },
+    {
+      "path": "skills/assess-boundary-and-team-alignment/references/design-checklist.md",
+      "sha256": "fdbfd0c2153c50f27dce98253adfba3f49d07a9c2dfd04abcd0a43f69271f9c7"
+    },
+    {
+      "path": "skills/assess-boundary-and-team-alignment/references/artifact-schema.json",
+      "sha256": "91ef63e7c182bf6897a2e9f7b0c972741eac953c73bcdf36c15a41df5b80cccd"
+    },
+    {
+      "path": "skills/assess-boundary-and-team-alignment/agents/openai.yaml",
+      "sha256": "d22715fe0cd9bfc432d64d620392c09ea93ed621c262bbad4c0141c97e38b3cb"
+    },
+    {
+      "path": "skills/assess-boundary-and-team-alignment/scripts/artifact.py",
+      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+    },
+    {
+      "path": "skills/facilitate-architecture-decision/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/facilitate-architecture-decision/SKILL.md",
+      "sha256": "32be2a9ef2a5c498a07c4de83062755235e9379619abe80b12293cf32c27361f"
+    },
+    {
+      "path": "skills/facilitate-architecture-decision/assets/template.md",
+      "sha256": "f230f7a890c2a6495414cf6da07d530d260a584149b579571cdd3b35991e0901"
+    },
+    {
+      "path": "skills/facilitate-architecture-decision/assets/example.json",
+      "sha256": "f180cc382dd6f099129939a380ad6631fec81901fcfddcc866152df776db5364"
+    },
+    {
+      "path": "skills/facilitate-architecture-decision/assets/example.md",
+      "sha256": "79077af3d3abb2afaaaa4c8b764b5f0d68b1639957c8e25b4dd21c06336f6491"
+    },
+    {
+      "path": "skills/facilitate-architecture-decision/references/design-checklist.md",
+      "sha256": "e444e9f786c270312e7acbbd58152e13156a8664c2df2ccd64b9eccffa0a8fa8"
+    },
+    {
+      "path": "skills/facilitate-architecture-decision/references/artifact-schema.json",
+      "sha256": "442d010b454105dfd629a0d09fa2c9de632fa5ee33b539e9fbe97c988cb32209"
+    },
+    {
+      "path": "skills/facilitate-architecture-decision/agents/openai.yaml",
+      "sha256": "4cb4dbbfef1b41f5d30d8979e73a36f30a64d74783895ed406b1cc2ff9d65787"
+    },
+    {
+      "path": "skills/facilitate-architecture-decision/scripts/artifact.py",
+      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+    },
+    {
+      "path": "skills/design-deployment-and-connectivity/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/design-deployment-and-connectivity/SKILL.md",
+      "sha256": "82415e7aa33797cea1356c1663512fb5d9b625a3f8d1ddf3c938c89e9f984a3f"
+    },
+    {
+      "path": "skills/design-deployment-and-connectivity/assets/topology-example.md",
+      "sha256": "3020a38a4a872913f0e171f8685e05f096df7d0283ee7f2b1a3bae440e4626da"
+    },
+    {
+      "path": "skills/design-deployment-and-connectivity/assets/topology-example.json",
+      "sha256": "bc55dd830cc94fb461877d7417213013fe0029205876e30f25e42b570ea2bbf8"
+    },
+    {
+      "path": "skills/design-deployment-and-connectivity/assets/template.md",
+      "sha256": "0240066878bd916796c4495623ebea318a51cf951ada3a7c0c8867fd5835d48a"
+    },
+    {
+      "path": "skills/design-deployment-and-connectivity/assets/example.json",
+      "sha256": "5be5dbd8913fa3695989c7e82ccebca0a9bb3f3cd16e90697685c53501686689"
+    },
+    {
+      "path": "skills/design-deployment-and-connectivity/assets/example.md",
+      "sha256": "cb6edddf33cf19908b19c494f8d4b9f503982715b0ac7040480f3ec0cc311980"
+    },
+    {
+      "path": "skills/design-deployment-and-connectivity/references/design-checklist.md",
+      "sha256": "2a8dd885b5fe00df3c67a71fb9dd800649689d9653210db6ab3a03197a2c5732"
+    },
+    {
+      "path": "skills/design-deployment-and-connectivity/references/artifact-schema.json",
+      "sha256": "7d6ea02bafb2defa1e1a60ba726246ee4e6522884e9a40ac6787ec653d622992"
+    },
+    {
+      "path": "skills/design-deployment-and-connectivity/agents/openai.yaml",
+      "sha256": "5589700877ecbac16cdf74d8e44d1473bae0046395f080966b94bfe744b6f404"
+    },
+    {
+      "path": "skills/design-deployment-and-connectivity/scripts/artifact.py",
+      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+    },
+    {
+      "path": "skills/design-deployment-and-connectivity/scripts/topology.py",
+      "sha256": "4db8f5d5de7786a62cf07b8dbe347bcacd270885cee99703441656212a5eb49d"
+    },
+    {
+      "path": "skills/guide-architecture-implementation/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/guide-architecture-implementation/SKILL.md",
+      "sha256": "1a972487d9d249008079d5167174f440669883c767e69ec469fdcc213acbda8a"
+    },
+    {
+      "path": "skills/guide-architecture-implementation/assets/template.md",
+      "sha256": "3424ba2a0b26cdd9c06a5b15ab4c406130af28fce9aefd6c7ade30d92b040565"
+    },
+    {
+      "path": "skills/guide-architecture-implementation/assets/example.json",
+      "sha256": "7c44d75476352d584942e1a2bafc90a36bb5a5968f715c262145706c4a744690"
+    },
+    {
+      "path": "skills/guide-architecture-implementation/assets/example.md",
+      "sha256": "28aa56fec0efea04f8a070bcaef5d2559512ce2438759c83dab5805a581b0db8"
+    },
+    {
+      "path": "skills/guide-architecture-implementation/references/design-checklist.md",
+      "sha256": "de06a68ee108d724cc830694b8db37ea413551965b9d97dd8561c1cb9a4ff973"
+    },
+    {
+      "path": "skills/guide-architecture-implementation/references/artifact-schema.json",
+      "sha256": "33218cd2b2e68b813085f091f6f8323c8c13326c14513d0d9201af971ac782e5"
+    },
+    {
+      "path": "skills/guide-architecture-implementation/agents/openai.yaml",
+      "sha256": "fbdddb2250905c9edc349855b266710241679a410d3f91171477e33fcb676532"
+    },
+    {
+      "path": "skills/guide-architecture-implementation/scripts/artifact.py",
+      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+    },
+    {
+      "path": "skills/verify-java-architecture-rules/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/verify-java-architecture-rules/SKILL.md",
+      "sha256": "7cd81884e5f22e44b831da7d488b3ac7adf0fb3309251d6dff14d14335c5abec"
+    },
+    {
+      "path": "skills/verify-java-architecture-rules/assets/ArchitectureRulesTest.java.template",
+      "sha256": "a9a4f1098a267c1ea1a05cc62a3f81e9090aca53b810be9e2644d80e32afe2f5"
+    },
+    {
+      "path": "skills/verify-java-architecture-rules/assets/template.md",
+      "sha256": "b882d6cfc482d4c2369af15a71dfa62978124c0eb451ec4b28d7a610e66186f3"
+    },
+    {
+      "path": "skills/verify-java-architecture-rules/assets/example.json",
+      "sha256": "c71775d89346334192a5edf1ab7f6c6f4ca3878389ee06507e16d3a12e892142"
+    },
+    {
+      "path": "skills/verify-java-architecture-rules/assets/example.md",
+      "sha256": "60c63b5e86c08e510ed1d0e34dda4fdfccda7ccfefea442926130603050d5be8"
+    },
+    {
+      "path": "skills/verify-java-architecture-rules/references/design-checklist.md",
+      "sha256": "86df9300acff743b4347faa7560096e39a99f4d2d67cd36ebe002cb047da456c"
+    },
+    {
+      "path": "skills/verify-java-architecture-rules/references/artifact-schema.json",
+      "sha256": "2199b48834351755765eed6ffb87c557516f3c9c3aa6af361d5ccd903663e32b"
+    },
+    {
+      "path": "skills/verify-java-architecture-rules/agents/openai.yaml",
+      "sha256": "599ff38bf8816f6f3ac3b6db364c360619ea8f661cbcd15d27a5eb5fe0e45b21"
+    },
+    {
+      "path": "skills/verify-java-architecture-rules/scripts/artifact.py",
+      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+    },
+    {
+      "path": "skills/review-architecture-outcomes/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/review-architecture-outcomes/SKILL.md",
+      "sha256": "a1a7b3626d1c3705db69eef9c7234e36416c8cbb61c6f828d7a044a164d47f81"
+    },
+    {
+      "path": "skills/review-architecture-outcomes/assets/template.md",
+      "sha256": "ce154a58dc70d16b4931e7185860ec0f0a51967f807c4b3888d58e7686f7b63a"
+    },
+    {
+      "path": "skills/review-architecture-outcomes/assets/example.json",
+      "sha256": "16abdc618d0bc822e5be06eb09223b334088dadca6cd444daac1963e72ae4d54"
+    },
+    {
+      "path": "skills/review-architecture-outcomes/assets/example.md",
+      "sha256": "c821f61bedced6f66108c75521426193ff554dd4339f6659f0f036b36dade5a5"
+    },
+    {
+      "path": "skills/review-architecture-outcomes/references/design-checklist.md",
+      "sha256": "93c4dc7739ea10d350e9b4b59ee62eaf4bc0957cb6d7d25892750f878e78e8ea"
+    },
+    {
+      "path": "skills/review-architecture-outcomes/references/artifact-schema.json",
+      "sha256": "06c387579d08fdc7b1f46b5b959f229cad51def2ce5650572d4b04ad0301e746"
+    },
+    {
+      "path": "skills/review-architecture-outcomes/agents/openai.yaml",
+      "sha256": "21ef5ffc57843a80db0178e575e72122a65e4878b409f19bc70912872cc49ef8"
+    },
+    {
+      "path": "skills/review-architecture-outcomes/scripts/artifact.py",
+      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+    },
+    {
+      "path": "skills/learn-from-production-incidents/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/learn-from-production-incidents/SKILL.md",
+      "sha256": "82d7cc979a8608e6218a34e7fc6c71ae05740dbb6e8429e8ac4ae2ef9549a4b7"
+    },
+    {
+      "path": "skills/learn-from-production-incidents/assets/template.md",
+      "sha256": "8fd1568cd49b91499c20e593e754058895df8013a02a01ece8a6f661a9624267"
+    },
+    {
+      "path": "skills/learn-from-production-incidents/assets/example.json",
+      "sha256": "b2bfe27bc542b783c6ecf530a3bb36d75d3860c45ca7a4e307e4576842f0d24c"
+    },
+    {
+      "path": "skills/learn-from-production-incidents/assets/example.md",
+      "sha256": "b8638d5b1f7ea18382a8ad53c00927aa6d62d8d36cef469559de7590bf1fb1ce"
+    },
+    {
+      "path": "skills/learn-from-production-incidents/references/design-checklist.md",
+      "sha256": "c74106158806eb9fe0b948d42d74e79168de1f91e7f0d9dd701de6879357d47d"
+    },
+    {
+      "path": "skills/learn-from-production-incidents/references/artifact-schema.json",
+      "sha256": "c3b4b4969e0faec16fd37c44ad34a82689ec6ffc6017f031346f83fcc5f7d765"
+    },
+    {
+      "path": "skills/learn-from-production-incidents/agents/openai.yaml",
+      "sha256": "168a56ef108b0839f598ae8d326de8806f76d024438dd0574ab79709dc805a12"
+    },
+    {
+      "path": "skills/learn-from-production-incidents/scripts/artifact.py",
+      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+    },
+    {
+      "path": "skills/prioritize-architecture-debt/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/prioritize-architecture-debt/SKILL.md",
+      "sha256": "99ae70c24918f4089a2a71102d339e87d1da3ebd775b9a85bb38be902fbbc77f"
+    },
+    {
+      "path": "skills/prioritize-architecture-debt/assets/template.md",
+      "sha256": "09bd2357595d81f6cbe91ae20bf1c7309ecf33b0331edc6c4d0e03cd2f59734a"
+    },
+    {
+      "path": "skills/prioritize-architecture-debt/assets/example.json",
+      "sha256": "f10936b38b9a0a3e6291d8af16e87a061f8a181dc516037cacaaf2bc5b21b927"
+    },
+    {
+      "path": "skills/prioritize-architecture-debt/assets/example.md",
+      "sha256": "674fb3ee2730d13492380c37d6a9be610c74c9e531fd70e15cff74d95d2d5ab8"
+    },
+    {
+      "path": "skills/prioritize-architecture-debt/references/design-checklist.md",
+      "sha256": "3e52ab0f695c7627334e15d0088bb46fbcff267b2d485f3228ca51a0e95c29be"
+    },
+    {
+      "path": "skills/prioritize-architecture-debt/references/artifact-schema.json",
+      "sha256": "73af69fa32dcbf67193fbca37939e692f47781653bed67cfa9175cc2e08d0af5"
+    },
+    {
+      "path": "skills/prioritize-architecture-debt/agents/openai.yaml",
+      "sha256": "23f172704f9b36f425280de22682044f6cbfc5a5b6fcc49f4133c6ddd11b2c4c"
+    },
+    {
+      "path": "skills/prioritize-architecture-debt/scripts/artifact.py",
+      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+    },
+    {
+      "path": "skills/communicate-architecture/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/communicate-architecture/SKILL.md",
+      "sha256": "8252a76805f8884c72bfc6c952068cbe134879b93301cf644639ca4f118a0df6"
+    },
+    {
+      "path": "skills/communicate-architecture/assets/template.md",
+      "sha256": "2b389a9ff34a1b2a4c4bb66b572f92edae4ddc7c01f0c6a288aae699a013cde9"
+    },
+    {
+      "path": "skills/communicate-architecture/assets/example.json",
+      "sha256": "1365f557aafe2f90329665b4b14c54098b5b5329d749bc668919e7b19dfccc35"
+    },
+    {
+      "path": "skills/communicate-architecture/assets/example.md",
+      "sha256": "b122fc54be6615b4917067fe9453c2a809d7a75362e3e70dbdec552426be15e4"
+    },
+    {
+      "path": "skills/communicate-architecture/references/design-checklist.md",
+      "sha256": "9004fd92e99932065d599b50e3151f1d636a769e8bdc45c4273bb97aa6e0786a"
+    },
+    {
+      "path": "skills/communicate-architecture/references/artifact-schema.json",
+      "sha256": "3623951e1cef5111e08852ae72baba4fb2431fbe4368e85464c6d5dffd731b49"
+    },
+    {
+      "path": "skills/communicate-architecture/agents/openai.yaml",
+      "sha256": "d0bb92607369a62bfa24ae304acd032e3ca77a2615bd60e9f57706e5395bd676"
+    },
+    {
+      "path": "skills/communicate-architecture/scripts/artifact.py",
+      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+    },
+    {
+      "path": "skills/manage-architecture-exceptions/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/manage-architecture-exceptions/SKILL.md",
+      "sha256": "6edad10b3b97d1ead1a641df65a1af51547d2457a47e092f2ab01870472845fc"
+    },
+    {
+      "path": "skills/manage-architecture-exceptions/assets/template.md",
+      "sha256": "f6ad14bf1e1f7cece0061f690531b032e43a945806d51dc0dd610d5ed097324c"
+    },
+    {
+      "path": "skills/manage-architecture-exceptions/assets/example.json",
+      "sha256": "68c6275b70902da95849dd957ab3f67e95a70fe757764973b0986e7d7ab9502f"
+    },
+    {
+      "path": "skills/manage-architecture-exceptions/assets/example.md",
+      "sha256": "8a382d33f7503322979e26764c8abb23365336baa0b49ee104c45f9cb6269dda"
+    },
+    {
+      "path": "skills/manage-architecture-exceptions/references/design-checklist.md",
+      "sha256": "3d2f88781cc77062dcf138f3d15ed3edda11043d96a8cab46e965eb382f0e47a"
+    },
+    {
+      "path": "skills/manage-architecture-exceptions/references/artifact-schema.json",
+      "sha256": "3044f25b31614b7d8314da75123a0728442b84b35de7f11bdeacca9e9e532b1c"
+    },
+    {
+      "path": "skills/manage-architecture-exceptions/agents/openai.yaml",
+      "sha256": "d15191b600ead6d37527e4de33631ca5ec12d2ee8fbf1c5b9b0304c21aeff07b"
+    },
+    {
+      "path": "skills/manage-architecture-exceptions/scripts/artifact.py",
+      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+    },
+    {
+      "path": "skills/map-business-capabilities/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/map-business-capabilities/SKILL.md",
+      "sha256": "b95a428eab051f6327466319b7e0ac9f89a89180f279e085e33265eb35d83210"
+    },
+    {
+      "path": "skills/map-business-capabilities/assets/template.md",
+      "sha256": "df9b13a864e142fa3fa622f0e3d637e248d419c3297a97ecac991128b49412b4"
+    },
+    {
+      "path": "skills/map-business-capabilities/assets/example.json",
+      "sha256": "e712864f25b570b5917fba3ecb70f1dba530ec0f6e848b4a89a9115ebcbd3f32"
+    },
+    {
+      "path": "skills/map-business-capabilities/assets/example.md",
+      "sha256": "3a34f8e84b35a9ac2604726a3392ef0c96c4b90a10fc0b3309d20530db745523"
+    },
+    {
+      "path": "skills/map-business-capabilities/references/design-checklist.md",
+      "sha256": "7d86e95640c045d91048d9142a674bf88da9cdd71d68565c37a6839edecbaa4b"
+    },
+    {
+      "path": "skills/map-business-capabilities/references/artifact-schema.json",
+      "sha256": "d5eaea088983871cdef2b8515e09462129d54e9651a3bda7ca667a4075dc8220"
+    },
+    {
+      "path": "skills/map-business-capabilities/agents/openai.yaml",
+      "sha256": "02d927365615f1f8d46558c5b9b83f84934fe5fb571179934ee8a9d5eeee8740"
+    },
+    {
+      "path": "skills/map-business-capabilities/scripts/artifact.py",
+      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+    },
+    {
+      "path": "skills/coordinate-cross-system-solution/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/coordinate-cross-system-solution/SKILL.md",
+      "sha256": "eedb021d2c700da49e86e201ed1e7781635b1835911bebf26d27402702d646c3"
+    },
+    {
+      "path": "skills/coordinate-cross-system-solution/assets/template.md",
+      "sha256": "f58374415b27cf96baa52f6c7591ca86202ab986b3748ff3abd4a8a57984af5f"
+    },
+    {
+      "path": "skills/coordinate-cross-system-solution/assets/example.json",
+      "sha256": "eab0f03ced49f6ca9ce6f47363e60ae55ddc1775033682d881aa38af2e7f6ad9"
+    },
+    {
+      "path": "skills/coordinate-cross-system-solution/assets/example.md",
+      "sha256": "df1823e3058cb7b08c32d09e25243ae944f686693f13ccde8ae74d3d9f97f53e"
+    },
+    {
+      "path": "skills/coordinate-cross-system-solution/references/design-checklist.md",
+      "sha256": "0fb8b25957641a2a30e20895d4adfe264786760b0831c04322922d58e7568039"
+    },
+    {
+      "path": "skills/coordinate-cross-system-solution/references/artifact-schema.json",
+      "sha256": "e1c760f55eab7fefa2e2601a5b9f0bb54910f366e09090011f23edfbb34028a7"
+    },
+    {
+      "path": "skills/coordinate-cross-system-solution/agents/openai.yaml",
+      "sha256": "09afbdc9466e6783c7d5df63d013755f25c9ca7854f0c1fa133ba4369be8d3bc"
+    },
+    {
+      "path": "skills/coordinate-cross-system-solution/scripts/artifact.py",
+      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+    },
+    {
+      "path": "skills/evaluate-ai-system-quality/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/evaluate-ai-system-quality/SKILL.md",
+      "sha256": "66d9b2eb68a3be7db65d9f09e3be71c64841fd97f51cf1f3523c930e1f144ea8"
+    },
+    {
+      "path": "skills/evaluate-ai-system-quality/assets/template.md",
+      "sha256": "17bfeabcb1a84c2a2a14a85c6e7bcd44d850379a47ffdee63f6c4a22fcd16329"
+    },
+    {
+      "path": "skills/evaluate-ai-system-quality/assets/example.json",
+      "sha256": "a44bd71cc8a44c484d6e0d48edfc970bcf4669263a57f60cc27509e85e3425f3"
+    },
+    {
+      "path": "skills/evaluate-ai-system-quality/assets/example.md",
+      "sha256": "4e0eb2c3c559a8cc23fc8b895f2913f036b73507a9b3ef733bff89c58c2e0b54"
+    },
+    {
+      "path": "skills/evaluate-ai-system-quality/references/design-checklist.md",
+      "sha256": "f8cda3e6b8554301f7699d808cf4398d2eb5890c2ffd991237e39ec114ed137b"
+    },
+    {
+      "path": "skills/evaluate-ai-system-quality/references/artifact-schema.json",
+      "sha256": "4c88c5f9a02101f1b3bde0ed1ebad1c53430f7e759ff6ba9f88f9df1baf75866"
+    },
+    {
+      "path": "skills/evaluate-ai-system-quality/agents/openai.yaml",
+      "sha256": "2e7be70a5876c91f18e7722d657896846b74552523c3e69df892438aa4474e86"
+    },
+    {
+      "path": "skills/evaluate-ai-system-quality/scripts/artifact.py",
+      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+    },
+    {
+      "path": "skills/develop-team-architecture-autonomy/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/develop-team-architecture-autonomy/SKILL.md",
+      "sha256": "606e230cba61d5ad33f5fc506aa30f88a663555259e111fcdf9dca66377417d3"
+    },
+    {
+      "path": "skills/develop-team-architecture-autonomy/assets/template.md",
+      "sha256": "add6dfe6bb298f4496dc7824add3bcb70e676cd73898924d7ee56656ad52a45a"
+    },
+    {
+      "path": "skills/develop-team-architecture-autonomy/assets/example.json",
+      "sha256": "58a5e81637faf1319ba66171df44ef1ea845d7a9c14b5035b995da8abc7e6017"
+    },
+    {
+      "path": "skills/develop-team-architecture-autonomy/assets/example.md",
+      "sha256": "dc91edfeff151166bc2ccad1dda553770a549ce70e5f16d8a913239795251b78"
+    },
+    {
+      "path": "skills/develop-team-architecture-autonomy/references/design-checklist.md",
+      "sha256": "18f8cb9adf1279a34847f8e4793797f289a57a63b1d0ec634d4dc5b393e78a15"
+    },
+    {
+      "path": "skills/develop-team-architecture-autonomy/references/artifact-schema.json",
+      "sha256": "93ce9fbbeb02fc02b82a7b8b0407814002a3bc4e9b3e30b5d09fc2706c358698"
+    },
+    {
+      "path": "skills/develop-team-architecture-autonomy/agents/openai.yaml",
+      "sha256": "6679eded1db354dacdca1c7db2447f37a21a416aa3dc5ac92829aa8dcae419a4"
+    },
+    {
+      "path": "skills/develop-team-architecture-autonomy/scripts/artifact.py",
+      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
+    },
+    {
+      "path": "skills/maintain-architecture-knowledge/LICENSE",
+      "sha256": "dc94b1e872a4d66c2f0580a3eccdc964c89e17920c0ede08c050303acc9eabc8"
+    },
+    {
+      "path": "skills/maintain-architecture-knowledge/SKILL.md",
+      "sha256": "c2285dce14aa8d516fb64f36844d67e6905242e8f68d2c65d68f8ee494039b99"
+    },
+    {
+      "path": "skills/maintain-architecture-knowledge/assets/template.md",
+      "sha256": "66f60c451d51bd032fd89617dc41600b2e526bd4ecdbe6c63ad5f5340ae43c08"
+    },
+    {
+      "path": "skills/maintain-architecture-knowledge/assets/example.json",
+      "sha256": "ba8c1eb5d937b6f601ea60d0d5d2156e23502479c8f8fe4b1fe392996a0d32ca"
+    },
+    {
+      "path": "skills/maintain-architecture-knowledge/assets/example.md",
+      "sha256": "ad838d283a59326cf2105ae0bdfd37319ae754e3b42f36c5552d38ef489b80a3"
+    },
+    {
+      "path": "skills/maintain-architecture-knowledge/references/design-checklist.md",
+      "sha256": "44363cd745b6f38347f9cfcb0ce27247c759e38451514bfd86255110972701ed"
+    },
+    {
+      "path": "skills/maintain-architecture-knowledge/references/artifact-schema.json",
+      "sha256": "f54fcd60cd135165c30c1b73b6ec764137cb9608c6d5f13f45c9abb3b7c6c7c3"
+    },
+    {
+      "path": "skills/maintain-architecture-knowledge/agents/openai.yaml",
+      "sha256": "50bb2cdb5841401b03b96930625c4ed2b4d10abe5210c3764fb3658384b484ec"
+    },
+    {
+      "path": "skills/maintain-architecture-knowledge/scripts/artifact.py",
+      "sha256": "26226dae531a922d6b4f3d82f30837a2cfd95936691729ca602e17c3174e341b"
     }
   ]
 }

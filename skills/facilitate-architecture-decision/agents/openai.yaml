@@ -1,0 +1,4 @@
+interface:
+  display_name: "Architecture Decision Facilitation Record"
+  short_description: "Lead a reviewable choice by connecting evidence, alternative"
+  default_prompt: "Use $facilitate-architecture-decision to build a traceable artifact from the supplied project evidence."

@@ -1,0 +1,202 @@
+[
+  {
+    "command": [
+      "python3",
+      "/workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/conduct-architecture-threat-model/scripts/artifact.py",
+      "init",
+      "--title",
+      "Architecture Threat Model",
+      "--output",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/conduct-architecture-threat-model.json"
+    ],
+    "exit_code": 0,
+    "result": ""
+  },
+  {
+    "command": [
+      "python3",
+      "/workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/conduct-architecture-threat-model/scripts/artifact.py",
+      "validate",
+      "--input",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/conduct-architecture-threat-model.json",
+      "--strict",
+      "--report",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/conduct-architecture-threat-model.validation.json"
+    ],
+    "exit_code": 0,
+    "result": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified."
+  },
+  {
+    "command": [
+      "python3",
+      "/workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/conduct-architecture-threat-model/scripts/artifact.py",
+      "render",
+      "--input",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/conduct-architecture-threat-model.json",
+      "--output",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/conduct-architecture-threat-model.md"
+    ],
+    "exit_code": 0,
+    "result": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified."
+  },
+  {
+    "command": [
+      "python3",
+      "/workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/assess-data-exposure/scripts/artifact.py",
+      "init",
+      "--title",
+      "Data Exposure and Retention Assessment",
+      "--output",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/assess-data-exposure.json"
+    ],
+    "exit_code": 0,
+    "result": ""
+  },
+  {
+    "command": [
+      "python3",
+      "/workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/assess-data-exposure/scripts/artifact.py",
+      "validate",
+      "--input",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/assess-data-exposure.json",
+      "--strict",
+      "--report",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/assess-data-exposure.validation.json"
+    ],
+    "exit_code": 0,
+    "result": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified."
+  },
+  {
+    "command": [
+      "python3",
+      "/workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/assess-data-exposure/scripts/artifact.py",
+      "render",
+      "--input",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/assess-data-exposure.json",
+      "--output",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/assess-data-exposure.md"
+    ],
+    "exit_code": 0,
+    "result": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified."
+  },
+  {
+    "command": [
+      "python3",
+      "/workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/design-deployment-and-connectivity/scripts/artifact.py",
+      "init",
+      "--title",
+      "Deployment and Connectivity Design",
+      "--output",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/design-deployment-and-connectivity.json"
+    ],
+    "exit_code": 0,
+    "result": ""
+  },
+  {
+    "command": [
+      "python3",
+      "/workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/design-deployment-and-connectivity/scripts/artifact.py",
+      "validate",
+      "--input",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/design-deployment-and-connectivity.json",
+      "--strict",
+      "--report",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/design-deployment-and-connectivity.validation.json"
+    ],
+    "exit_code": 0,
+    "result": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified."
+  },
+  {
+    "command": [
+      "python3",
+      "/workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/design-deployment-and-connectivity/scripts/artifact.py",
+      "render",
+      "--input",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/design-deployment-and-connectivity.json",
+      "--output",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/design-deployment-and-connectivity.md"
+    ],
+    "exit_code": 0,
+    "result": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified."
+  },
+  {
+    "command": [
+      "python3",
+      "/workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/guide-architecture-implementation/scripts/artifact.py",
+      "init",
+      "--title",
+      "Architecture Implementation and Conformance Plan",
+      "--output",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/guide-architecture-implementation.json"
+    ],
+    "exit_code": 0,
+    "result": ""
+  },
+  {
+    "command": [
+      "python3",
+      "/workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/guide-architecture-implementation/scripts/artifact.py",
+      "validate",
+      "--input",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/guide-architecture-implementation.json",
+      "--strict",
+      "--report",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/guide-architecture-implementation.validation.json"
+    ],
+    "exit_code": 0,
+    "result": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified."
+  },
+  {
+    "command": [
+      "python3",
+      "/workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/guide-architecture-implementation/scripts/artifact.py",
+      "render",
+      "--input",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/guide-architecture-implementation.json",
+      "--output",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/guide-architecture-implementation.md"
+    ],
+    "exit_code": 0,
+    "result": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified."
+  },
+  {
+    "command": [
+      "python3",
+      "/workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/verify-java-architecture-rules/scripts/artifact.py",
+      "init",
+      "--title",
+      "Java Architecture Rule Verification Plan",
+      "--output",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/verify-java-architecture-rules.json"
+    ],
+    "exit_code": 0,
+    "result": ""
+  },
+  {
+    "command": [
+      "python3",
+      "/workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/verify-java-architecture-rules/scripts/artifact.py",
+      "validate",
+      "--input",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/verify-java-architecture-rules.json",
+      "--strict",
+      "--report",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/verify-java-architecture-rules.validation.json"
+    ],
+    "exit_code": 0,
+    "result": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified."
+  },
+  {
+    "command": [
+      "python3",
+      "/workspace/scratch/9432a02f5ee6/architect-skills-artifacts/skills/verify-java-architecture-rules/scripts/artifact.py",
+      "render",
+      "--input",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/verify-java-architecture-rules.json",
+      "--output",
+      "/workspace/scratch/9432a02f5ee6/artifact-eval-security/verify-java-architecture-rules.md"
+    ],
+    "exit_code": 0,
+    "result": "PASS: artifact structure only; approval, technical correctness and evidence authenticity are not verified."
+  }
+]

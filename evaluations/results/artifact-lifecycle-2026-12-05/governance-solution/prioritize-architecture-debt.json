@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "artifact_type": "prioritize-architecture-debt",
+  "title": "Architecture Debt and Evolution Roadmap",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Evidence-led proposed roadmap: establish authority and contain the screen deviation, characterize shared rules, then consider consolidation or extraction. No financial scoring or delivery estimates are supported.",
+  "context": "Fictional governance-solution case. Version 1 local proposal only; no decisions, authority assignments, stakeholder acceptance, runtime verification or implementation are asserted. Scope: one educational application, two reported validation implementations and a proposed vendor boundary; their precise relationship is unknown. All costs and workload metrics remain unknown. Proposed accountable roles must accept responsibilities before execution. Related local artifacts: assess-boundary-and-team-alignment.md, facilitate-architecture-decision.md, communicate-architecture.md, manage-architecture-exceptions.md, map-business-capabilities.md, coordinate-cross-system-solution.md.",
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Sponsor requests Kafka, microservices, three-week delivery and no additional infrastructure budget."
+    },
+    {
+      "id": "E2",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Four developers maintain one educational application and report frequent shared changes to generation and approval rules; no history is supplied."
+    },
+    {
+      "id": "E3",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Operations reports no team has accepted on-call for a new runtime."
+    },
+    {
+      "id": "E4",
+      "kind": "observation",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Workload, costs and formal decision-rights policy are absent from the case."
+    },
+    {
+      "id": "E5",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Two applications reportedly contain curriculum validation; rule versions, actual duplication and ownership remain unverified."
+    },
+    {
+      "id": "E6",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Vendor integration is proposed; vendor has not accepted an interface or date."
+    },
+    {
+      "id": "E7",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Legacy screen may temporarily call persistence directly; delivery manager approved a milestone schedule, not an architecture exception or security risk."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "Local authored governance proposal; not case evidence",
+      "claim": "Prefer reversible internal contracts initially; all owners, gates, controls and sequencing in this package are proposals awaiting explicit acceptance."
+    }
+  ],
+  "sections": {
+    "debt": [
+      {
+        "item": "Shared generation/approval change friction: candidate debt",
+        "observed_impact": "Frequent shared changes reported; no measured lead-time or failure impact",
+        "deferral_risk": "Deferral may perpetuate coordination effort; magnitude unknown",
+        "evidence_gap": "Commit history, change effort, defect evidence and intended domain coupling",
+        "id": "debt-1",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "item": "Direct persistence screen: requested trade-off, not accepted debt",
+        "observed_impact": "Temporary call is contemplated; actual implementation unknown",
+        "deferral_risk": "Could bypass application rules or make later policy changes inconsistent",
+        "evidence_gap": "Exact screen, operation, rule, affected data and permission/transaction behavior",
+        "id": "debt-2",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "item": "Validation overlap: candidate duplication",
+        "observed_impact": "Two implementations reported; duplication and versions unverified",
+        "deferral_risk": "Possible drift if same rule; consolidation could damage valid differences",
+        "evidence_gap": "Rule catalogs, effective dates, owners and outcome comparison",
+        "id": "debt-3",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "item": "Kafka/microservices request: desired design, not proven debt",
+        "observed_impact": "No workload or service isolation evidence supplied",
+        "deferral_risk": "Deferring technology has no demonstrated loss; avoid unowned runtime exposure",
+        "evidence_gap": "Independent operation need, full costs and support acceptance",
+        "id": "debt-4",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      }
+    ],
+    "options": [
+      {
+        "item": "Shared changes",
+        "option": "Reduce via internal contracts and characterization; alternatively accept coordinated changes if domain-correct",
+        "effort_and_uncertainty": "Estimate unavailable; proposed discovery first; confidence low until representative changes reviewed",
+        "exit_condition": "Demonstrate agreed rule cases pass and representative change paths have explicit reviewed contracts",
+        "id": "options-1",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "item": "Screen deviation",
+        "option": "Prefer remediate through application service; contain only through separately accepted scoped controls; reject or defer feature otherwise",
+        "effort_and_uncertainty": "Unknown implementation and assurance effort; no range is defensible before operation identified",
+        "exit_condition": "Direct persistence path removed; permission, transaction and rule tests reviewed by named owners",
+        "id": "options-2",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "item": "Validation overlap",
+        "option": "Coordinate rule catalog first; consolidate only equivalent rules; retain intentional variants with version ownership",
+        "effort_and_uncertainty": "Unknown comparative effort; confidence low until two implementations examined",
+        "exit_condition": "Every sampled rule has owner/version and equivalence or justified divergence; chosen option explicitly decided",
+        "id": "options-3",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "item": "Runtime evolution",
+        "option": "Accept current topology provisionally or replace boundary only with demonstrated benefit",
+        "effort_and_uncertainty": "Unknown migration, support and infrastructure costs; zero additional budget is constraint, not zero cost",
+        "exit_condition": "Extraction only after operational acceptance, budget fit and rollback plan",
+        "id": "options-4",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      }
+    ],
+    "roadmap": [
+      {
+        "increment": "First: define decision rights and exception scope before commitment",
+        "prerequisite": "Identify accountable architecture/security roles and exact legacy operation",
+        "owner": "Proposed sponsor delegate plus maintainers; none assigned",
+        "review_trigger": "Before milestone commitment or any deviation use",
+        "id": "roadmap-1",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "increment": "Next: characterize shared rules alongside agreed feature scope",
+        "prerequisite": "Representative cases and business rule owner acceptance",
+        "owner": "Proposed application maintainers and rule steward; acceptance pending",
+        "review_trigger": "If evidence shows required isolation, re-open topology decision",
+        "id": "roadmap-2",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "increment": "Then: compare curriculum rules before cross-system change",
+        "prerequisite": "Both catalogs, versions and owners; vendor work separable",
+        "owner": "Proposed two application representatives; unidentified",
+        "review_trigger": "At semantic differences or interface change",
+        "id": "roadmap-3",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "increment": "Later/conditional: vendor integration and service extraction",
+        "prerequisite": "Vendor interface/date accepted; support, cost and runtime gates met",
+        "owner": "Proposed integration lead and runtime owner; unaccepted",
+        "review_trigger": "Before integration rehearsal or cutover; retain no-integration fallback",
+        "id": "roadmap-4",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "review-1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers must validate case claims, ownership and acceptance conditions; no meeting or technical execution has occurred. Structure-only validation is recorded separately in validation report and construction log."
+    },
+    {
+      "id": "review-2",
+      "result": "planned",
+      "evidence_ids": [
+        "E4",
+        "P1"
+      ],
+      "notes": "Obtain missing evidence and record decision/revision rationale before implementing any recommendation; revisit on new workload, rule, ownership or contract evidence."
+    }
+  ],
+  "open_questions": [
+    "What observed impact makes each candidate debt worth addressing?",
+    "Who can estimate effort after discovery and accept roadmap priorities?",
+    "Which feature scope can coexist with these gates inside the requested timeline?"
+  ]
+}

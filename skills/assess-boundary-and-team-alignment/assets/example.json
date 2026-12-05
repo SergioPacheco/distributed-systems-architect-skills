@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "artifact_type": "assess-boundary-and-team-alignment",
+  "title": "System Boundaries and Team Ownership Assessment \u2014 fictional teaching-plan case",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Evaluate domain, data and deployment boundaries against actual ownership, change coupling and support capability.",
+  "context": "Synthetic teaching-plan generation example. All rows are proposals or scenario assumptions; no runtime test, approval or organizational assignment occurred.",
+  "evidence": [
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "Repository-authored fictional exercise",
+      "claim": "Illustrative architecture proposal for a teaching-plan generation system; not an observation or approved design."
+    }
+  ],
+  "sections": {
+    "ownership": [
+      {
+        "id": "ROW-1",
+        "domain": "Teaching plans",
+        "module": "Plan generation module",
+        "data_owner": "Proposed teaching-plan team",
+        "operational_owner": "Support responsibility not yet agreed",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ],
+    "coupling": [
+      {
+        "id": "ROW-2",
+        "boundary": "Plan generation and approval",
+        "observation": "Fictional example assumes frequent joint rule changes",
+        "impact": "Independent service split could increase cross-team changes",
+        "alternative": "Evaluate an internal module contract first",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ],
+    "decision": [
+      {
+        "id": "ROW-3",
+        "option": "Modular boundary in current deployment",
+        "reason": "Small-team operational simplicity is a proposal, not measured benefit",
+        "reversibility": "Extract later if independent needs are evidenced",
+        "validation": "Review actual change history and dependency rules",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "CHECK-1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers must validate domain-specific assumptions; no application or infrastructure experiment was executed."
+    }
+  ],
+  "open_questions": [
+    "Confirm actual requirements, decision authority, system version and workload before accepting the proposal."
+  ]
+}

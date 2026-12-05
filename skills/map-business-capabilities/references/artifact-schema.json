@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "map-business-capabilities",
+  "title": "Business Capability and System Map",
+  "sections": [
+    {
+      "id": "capabilities",
+      "title": "Business capabilities",
+      "columns": [
+        "capability",
+        "outcome",
+        "process_owner",
+        "source_status"
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "Capability and application mapping",
+      "columns": [
+        "capability",
+        "application",
+        "data",
+        "owner"
+      ]
+    },
+    {
+      "id": "roadmap",
+      "title": "Coordination opportunities",
+      "columns": [
+        "observation",
+        "option",
+        "impact",
+        "validation"
+      ]
+    }
+  ]
+}

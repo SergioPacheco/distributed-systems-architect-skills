@@ -1,0 +1,30 @@
+{
+  "name": "artifact-lifecycle",
+  "purpose": "Select task-relevant original artifact workflows; do not activate every workflow for every request.",
+  "skills": [
+    "design-reliable-event-publication",
+    "design-worker-recovery",
+    "assess-event-ordering-and-replay",
+    "plan-data-migration-and-reconciliation",
+    "evolve-api-and-event-contracts",
+    "conduct-architecture-threat-model",
+    "assess-data-exposure",
+    "assess-boundary-and-team-alignment",
+    "facilitate-architecture-decision",
+    "design-deployment-and-connectivity",
+    "guide-architecture-implementation",
+    "verify-java-architecture-rules",
+    "review-architecture-outcomes",
+    "learn-from-production-incidents",
+    "prioritize-architecture-debt",
+    "communicate-architecture",
+    "manage-architecture-exceptions",
+    "map-business-capabilities",
+    "coordinate-cross-system-solution",
+    "evaluate-ai-system-quality",
+    "develop-team-architecture-autonomy",
+    "maintain-architecture-knowledge"
+  ],
+  "kiro_status": "not-tested",
+  "installation": "Selection profile only, not a Kiro agent configuration."
+}

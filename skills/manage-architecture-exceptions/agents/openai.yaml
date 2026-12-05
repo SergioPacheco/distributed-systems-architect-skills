@@ -1,0 +1,4 @@
+interface:
+  display_name: "Architecture Exception Register"
+  short_description: "Control departures from architecture rules with bounded scop"
+  default_prompt: "Use $manage-architecture-exceptions to build a traceable artifact from the supplied project evidence."

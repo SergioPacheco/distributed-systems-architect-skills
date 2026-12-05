@@ -1,0 +1,4 @@
+interface:
+  display_name: "Event Ordering and Replay Plan"
+  short_description: "Define ordering scope, replay safety, offsets, schema histor"
+  default_prompt: "Use $assess-event-ordering-and-replay to build a traceable artifact from the supplied project evidence."

@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "artifact_type": "conduct-architecture-threat-model",
+  "title": "Architecture Threat Model",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Prioritize object authorization and prompt disclosure before external processing; treat generated output as untrusted data.",
+  "context": "Fictional plan-service review. Supplied proposal is evidence of intent, not observed runtime behavior. Only local artifact construction is authorized. No approvals, runtime measurements or application test results exist. Named roles below are proposed responsibilities, not assigned owners.",
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Browser supplies course and teacher IDs; proposal checks login but does not state object-level authorization."
+    },
+    {
+      "id": "E2",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Proposal sends full prompts externally and logs them generally. Classification and provider retention terms are unavailable."
+    },
+    {
+      "id": "E3",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Generated content may contain HTML and administrative tool instructions; no tool access is authorized."
+    },
+    {
+      "id": "E4",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Java/Jakarta presentation, application and persistence packages exist conceptually; exact names, source, classes, versions and build are unavailable."
+    },
+    {
+      "id": "E5",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Platform proposes separate worker, PostgreSQL and external HTTPS; topology, credentials, capacity and readiness evidence are absent."
+    },
+    {
+      "id": "E6",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Only local artifact scripts and fixture data may execute; no Java, database, network or provider tests may run."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "This review artifact; not stakeholder approval",
+      "claim": "Controls, roles, gates and tests below are proposed; role nominees and authority remain unconfirmed."
+    }
+  ],
+  "sections": {
+    "boundaries": [
+      {
+        "id": "boundaries-R1",
+        "asset": "Course/teacher relationship and plan records",
+        "flow": "Browser IDs -> presentation -> application -> persistence",
+        "trust_boundary": "Untrusted browser to authenticated service; object ownership boundary",
+        "protection": "Proposed application-layer permission check for authenticated actor, course, teacher relationship and action; derive actor from server identity, never request teacher ID.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "boundaries-R2",
+        "asset": "Prompts and model responses",
+        "flow": "Application/worker -> external model -> browser; prompts -> general logs",
+        "trust_boundary": "External provider, log readers and browser HTML execution",
+        "protection": "Proposed minimization and logging allowlist; safe text rendering or reviewed HTML sanitizer; no model-to-administration execution path.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "boundaries-R3",
+        "asset": "Worker credentials and persisted jobs",
+        "flow": "Application and worker -> PostgreSQL; worker -> HTTPS provider",
+        "trust_boundary": "Separate processes, data store and external dependency",
+        "protection": "Proposed least-privilege separate identities and egress allowlist; topology not yet observed.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      }
+    ],
+    "threats": [
+      {
+        "id": "threats-R1",
+        "abuse": "Authenticated user substitutes course or teacher ID",
+        "impact": "High impact: unauthorized plan read/write. Likelihood plausible because login alone is specified; actual exploitability unknown. Priority 1.",
+        "mitigation": "Application team proposed owner: authorize every action and resource relationship on server; deny on missing relationship; recheck for delayed jobs.",
+        "verification": "Planned synthetic two-user/two-course tests, forged IDs and permission-revocation race; no tests executed.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "threats-R2",
+        "abuse": "Prompt content disclosed through provider and broad logs",
+        "impact": "Potentially high impact; classification unknown, likelihood plausible from full-prompt proposal. Priority 1.",
+        "mitigation": "Application and privacy role nominees: stop full-prompt logging and gate external sensitive payloads until classification and terms review; minimize and redact.",
+        "verification": "Planned canary data inspection across logs, traces, errors and provider-adapter fixtures; terms review separately needed.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "threats-R3",
+        "abuse": "Generated HTML or tool instructions treated as trusted",
+        "impact": "High browser compromise/privilege impact; output may contain both, likelihood unmeasured. Priority 1.",
+        "mitigation": "Presentation nominee: encode text by default; isolate/sanitize any necessary HTML. Worker nominee: output is data, no administrative dispatcher or credentials.",
+        "verification": "Planned hostile HTML and instruction fixtures; browser tests and capability review later, not run here.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "threats-R4",
+        "abuse": "Compromised provider/library or abusive job submission",
+        "impact": "Availability loss, exfiltration or malicious output; likelihood unknown. Priority 2.",
+        "mitigation": "Platform nominee: restrict destinations, cap payload/concurrency, time out calls, bound retries; review dependency provenance and updates.",
+        "verification": "Planned outage, rate-limit and dependency review; denied-egress and credential-scope tests later.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      }
+    ],
+    "residual": [
+      {
+        "id": "residual-R1",
+        "risk": "External disclosure may be irreversible even after feature rollback",
+        "uncertainty": "Retention, jurisdiction, backups and classification unknown",
+        "authority": "Data owner and qualified privacy/security authority must be identified",
+        "decision_status": "Not accepted; proposed release gate until review records a decision.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "residual-R2",
+        "risk": "Authorization race and injection defenses remain unverified",
+        "uncertainty": "No application source/runtime evidence; controls above are proposals",
+        "authority": "Application owner and security risk authority unresolved",
+        "decision_status": "Not approved; require runtime evidence and explicit residual-risk decision before enablement.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "C1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1",
+        "E6"
+      ],
+      "notes": "Security review of each boundary with actual source and policy."
+    },
+    {
+      "id": "C2",
+      "result": "planned",
+      "evidence_ids": [
+        "P1",
+        "E6"
+      ],
+      "notes": "Runtime authorization and malicious output tests after a separately authorized implementation."
+    }
+  ],
+  "open_questions": [
+    "Who owns course/teacher authorization policy and risk acceptance?",
+    "What are actual identity, tenant and object relationships?",
+    "What provider and dependency compromise controls already exist?"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "evaluate-ai-system-quality",
+  "title": "AI System Evaluation Protocol",
+  "sections": [
+    {
+      "id": "dataset",
+      "title": "Evaluation dataset",
+      "columns": [
+        "case_group",
+        "representation",
+        "expected_property",
+        "reviewer"
+      ]
+    },
+    {
+      "id": "metrics",
+      "title": "Quality and operational measures",
+      "columns": [
+        "measure",
+        "baseline",
+        "candidate_protocol",
+        "limitation"
+      ]
+    },
+    {
+      "id": "release",
+      "title": "Release and monitoring gates",
+      "columns": [
+        "gate",
+        "threshold_status",
+        "evidence",
+        "rollback"
+      ]
+    }
+  ]
+}

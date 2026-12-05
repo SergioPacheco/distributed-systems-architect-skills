@@ -1,0 +1,246 @@
+{
+  "schema_version": 1,
+  "artifact_type": "assess-data-exposure",
+  "title": "Data Exposure and Retention Assessment",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Full prompts should not enter general logs; external disclosure remains gated on classification and verified provider terms.",
+  "context": "Fictional plan-service review. Supplied proposal is evidence of intent, not observed runtime behavior. Only local artifact construction is authorized. No approvals, runtime measurements or application test results exist. Named roles below are proposed responsibilities, not assigned owners.",
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Browser supplies course and teacher IDs; proposal checks login but does not state object-level authorization."
+    },
+    {
+      "id": "E2",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Proposal sends full prompts externally and logs them generally. Classification and provider retention terms are unavailable."
+    },
+    {
+      "id": "E3",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Generated content may contain HTML and administrative tool instructions; no tool access is authorized."
+    },
+    {
+      "id": "E4",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Java/Jakarta presentation, application and persistence packages exist conceptually; exact names, source, classes, versions and build are unavailable."
+    },
+    {
+      "id": "E5",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Platform proposes separate worker, PostgreSQL and external HTTPS; topology, credentials, capacity and readiness evidence are absent."
+    },
+    {
+      "id": "E6",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Only local artifact scripts and fixture data may execute; no Java, database, network or provider tests may run."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "This review artifact; not stakeholder approval",
+      "claim": "Controls, roles, gates and tests below are proposed; role nominees and authority remain unconfirmed."
+    }
+  ],
+  "sections": {
+    "inventory": [
+      {
+        "id": "inventory-R1",
+        "category": "Course ID and teacher ID",
+        "purpose": "Select requested plan; authorization meaning must be confirmed",
+        "destination": "Browser -> application; persistence lookup proposed",
+        "classification": "Actual classification unknown; possible linkable identifiers. Data owner unresolved.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "inventory-R2",
+        "category": "Full prompt including any selected course/teacher content",
+        "purpose": "Model generation; necessity of each field unproven",
+        "destination": "Application -> external model and general application logs in supplied proposal",
+        "classification": "Unknown; do not assume public or assert particular personal data fields.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "inventory-R3",
+        "category": "Generated response, errors and usage metadata",
+        "purpose": "Return plan and diagnose service",
+        "destination": "Browser; persistence, traces and backups not evidenced and require discovery",
+        "classification": "Unknown; generated content may repeat input or include malicious HTML/instructions.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      }
+    ],
+    "controls": [
+      {
+        "id": "controls-R1",
+        "surface": "Provider request and response",
+        "minimization": "Proposed allowlisted purpose-specific fields; remove direct identifiers where unnecessary; redact secrets; reject disallowed categories",
+        "access_rule": "Server enforces actor/resource authorization before collection and dispatch; model instructions are not an access boundary",
+        "retention": "No provider retention commitment established; require contract on retention, training, deletion, region and subprocessors before sensitive traffic.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "controls-R2",
+        "surface": "General application logs and telemetry",
+        "minimization": "Replace prompt/response bodies with correlation ID, bounded status and safe metrics; redact error paths too",
+        "access_rule": "Proposed restricted operations/support roles with audited access, tenant boundaries and no prompt bodies",
+        "retention": "No actual duration supplied; data owner must approve a short operational schedule, deletion job and evidence. Do not invent a retention term.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "controls-R3",
+        "surface": "Database, backups and restored copies if present",
+        "minimization": "Discover stores first; avoid duplicating prompts; retain only necessary plan/job state",
+        "access_rule": "Proposed least privilege service identities and time-limited audited support access",
+        "retention": "Define deletion propagation, backup expiry and restoration re-deletion; backup presence and durations unknown.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "controls-R4",
+        "surface": "Accidental disclosure response",
+        "minimization": "Disable external dispatch, preserve minimal restricted incident evidence and identify affected data",
+        "access_rule": "Proposed incident lead, privacy/security reviewer and data owner; identities unresolved",
+        "retention": "Request provider deletion under verified terms; confirm limits and notifications with qualified reviewers; no compliance claim.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      }
+    ],
+    "verification": [
+      {
+        "id": "verification-R1",
+        "scenario": "Canary sensitive text in synthetic prompt and error",
+        "method": "Planned adapter/log sink fixture tests assert absence in logs/traces/errors and expected minimized outbound fields",
+        "limitation": "Local artifact validation does not test redaction; real provider deletion/retention cannot be inferred",
+        "owner": "Application and privacy nominees; unassigned",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "verification-R2",
+        "scenario": "Unauthorized actor requests another course",
+        "method": "Planned runtime integration matrix for cross-user, cross-tenant if applicable, and mismatched teacher/course; verify no model dispatch",
+        "limitation": "Static dependency tests cannot prove authorization; tenancy is not supplied",
+        "owner": "Application/security nominees; unassigned",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "verification-R3",
+        "scenario": "Delete then restore hypothetical stored data",
+        "method": "Planned synthetic database and backup lifecycle experiment after inventory and authorization",
+        "limitation": "No backup implementation, recovery test or deletion guarantee available",
+        "owner": "Data/platform nominees; unassigned",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "C1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1",
+        "E6"
+      ],
+      "notes": "Review synthetic outbound payloads and all telemetry sinks after implementation."
+    },
+    {
+      "id": "C2",
+      "result": "planned",
+      "evidence_ids": [
+        "P1",
+        "E6"
+      ],
+      "notes": "Confirm retention and deletion evidence with provider/data owner; no legal compliance finding is asserted."
+    }
+  ],
+  "open_questions": [
+    "What data fields actually enter prompts, outputs, errors, traces and backups?",
+    "Who classifies data and approves retention and support access?",
+    "What verified provider contract, deletion, region and training terms apply?"
+  ]
+}

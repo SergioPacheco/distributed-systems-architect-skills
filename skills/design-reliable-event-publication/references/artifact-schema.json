@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "design-reliable-event-publication",
+  "title": "Reliable Event Publication Design",
+  "sections": [
+    {
+      "id": "boundaries",
+      "title": "Transaction and publication boundaries",
+      "columns": [
+        "component",
+        "atomic_scope",
+        "external_effect",
+        "confirmation"
+      ]
+    },
+    {
+      "id": "failures",
+      "title": "Failure and recovery matrix",
+      "columns": [
+        "failure",
+        "outcome",
+        "recovery",
+        "owner"
+      ]
+    },
+    {
+      "id": "verification",
+      "title": "Verification protocol",
+      "columns": [
+        "scenario",
+        "invariant",
+        "method",
+        "execution_status"
+      ]
+    }
+  ]
+}

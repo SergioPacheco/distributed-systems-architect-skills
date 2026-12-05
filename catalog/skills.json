@@ -46,7 +46,7 @@
         "CAP-14"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "core-discovery-v1",
+      "original_revision": "artifact-suite-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "structural-only",
@@ -375,6 +375,96 @@
       ]
     },
     {
+      "name": "assess-boundary-and-team-alignment",
+      "path": "skills/assess-boundary-and-team-alignment/SKILL.md",
+      "description": "Evaluate domain, data and deployment boundaries against actual ownership, change coupling and support capability. Use when preparing or reviewing system boundaries and team ownership assessment.",
+      "capabilities": [
+        "CAP-04"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "artifact-suite-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-and-script-tested",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 5275,
+      "sections": [
+        "Objective and inputs",
+        "Procedure",
+        "Build the artifact",
+        "Required sections",
+        "Completion and handoff",
+        "Counterexample and limits"
+      ],
+      "evaluation_results": [
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
+      ]
+    },
+    {
+      "name": "assess-data-exposure",
+      "path": "skills/assess-data-exposure/SKILL.md",
+      "description": "Trace sensitive data through services, models, logs and backups, and propose minimization, access and retention controls. Use when preparing or reviewing data exposure and retention assessment.",
+      "capabilities": [
+        "CAP-08"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "artifact-suite-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-and-script-tested",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 5343,
+      "sections": [
+        "Objective and inputs",
+        "Procedure",
+        "Build the artifact",
+        "Required sections",
+        "Completion and handoff",
+        "Counterexample and limits"
+      ],
+      "evaluation_results": [
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
+      ]
+    },
+    {
+      "name": "assess-event-ordering-and-replay",
+      "path": "skills/assess-event-ordering-and-replay/SKILL.md",
+      "description": "Define ordering scope, replay safety, offsets, schema history and side-effect boundaries for event consumers. Use when preparing or reviewing event ordering and replay plan.",
+      "capabilities": [
+        "CAP-06"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "artifact-suite-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-and-script-tested",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 5337,
+      "sections": [
+        "Objective and inputs",
+        "Procedure",
+        "Build the artifact",
+        "Required sections",
+        "Completion and handoff",
+        "Counterexample and limits"
+      ],
+      "evaluation_results": [
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
+      ]
+    },
+    {
       "name": "async-messaging-architecture",
       "path": "skills/async-messaging-architecture/SKILL.md",
       "description": "Designs producer/consumer messaging systems (Kafka, RabbitMQ, SQS) with an explicit delivery guarantee, ordering scope, and backpressure mechanism, rather than defaulting to 'exactly-once' or 'FIFO' without checking whether the broker and consumer logic actually provide it. Use when introducing a queue or stream between services, when consumers are falling behind or duplicating work, or when a design review can't answer 'what happens if this message is delivered twice, out of order, or the consumer is slower than the producer.'",
@@ -652,6 +742,66 @@
       ]
     },
     {
+      "name": "communicate-architecture",
+      "path": "skills/communicate-architecture/SKILL.md",
+      "description": "Explain an architecture decision to business, engineering and operations audiences with explicit evidence, trade-offs and decision requests. Use when preparing or reviewing architecture communication package.",
+      "capabilities": [
+        "CAP-14"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "artifact-suite-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-and-script-tested",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 5225,
+      "sections": [
+        "Objective and inputs",
+        "Procedure",
+        "Build the artifact",
+        "Required sections",
+        "Completion and handoff",
+        "Counterexample and limits"
+      ],
+      "evaluation_results": [
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
+      ]
+    },
+    {
+      "name": "conduct-architecture-threat-model",
+      "path": "skills/conduct-architecture-threat-model/SKILL.md",
+      "description": "Construct an evidence-based threat model with assets, data flows, trust boundaries, abuse cases and verifiable mitigations. Use when preparing or reviewing architecture threat model.",
+      "capabilities": [
+        "CAP-08"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "artifact-suite-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-and-script-tested",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 5297,
+      "sections": [
+        "Objective and inputs",
+        "Procedure",
+        "Build the artifact",
+        "Required sections",
+        "Completion and handoff",
+        "Counterexample and limits"
+      ],
+      "evaluation_results": [
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
+      ]
+    },
+    {
       "name": "context-engineering",
       "path": "skills/context-engineering/SKILL.md",
       "description": "How to structure a repository so AI coding agents perform well. Use when setting up AGENTS.md/CLAUDE.md/.cursor rules, architecture docs, ADRs, context budgets, feature workflows, and reducing architecture drift.",
@@ -684,6 +834,36 @@
         "Architecture decision tree",
         "Anti-patterns",
         "Architecture prompts"
+      ]
+    },
+    {
+      "name": "coordinate-cross-system-solution",
+      "path": "skills/coordinate-cross-system-solution/SKILL.md",
+      "description": "Coordinate interfaces, dependencies, responsibility and phased cutover across systems and teams. Use when preparing or reviewing cross-system solution coordination plan.",
+      "capabilities": [
+        "CAP-15"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "artifact-suite-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-and-script-tested",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 5140,
+      "sections": [
+        "Objective and inputs",
+        "Procedure",
+        "Build the artifact",
+        "Required sections",
+        "Completion and handoff",
+        "Counterexample and limits"
+      ],
+      "evaluation_results": [
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
       ]
     },
     {
@@ -878,6 +1058,127 @@
       ]
     },
     {
+      "name": "design-deployment-and-connectivity",
+      "path": "skills/design-deployment-and-connectivity/SKILL.md",
+      "description": "Describe deployable units, networks, identity, runtime dependencies, resource limits and recovery paths without assuming infrastructure exists. Use when preparing or reviewing deployment and connectivity design.",
+      "capabilities": [
+        "CAP-10"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "artifact-suite-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-and-script-tested",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 5669,
+      "sections": [
+        "Objective and inputs",
+        "Procedure",
+        "Build the artifact",
+        "Required sections",
+        "Completion and handoff",
+        "Counterexample and limits",
+        "Construct a topology view"
+      ],
+      "evaluation_results": [
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
+      ]
+    },
+    {
+      "name": "design-reliable-event-publication",
+      "path": "skills/design-reliable-event-publication/SKILL.md",
+      "description": "Design the boundary between a durable business update and downstream event publication, including outbox alternatives, duplicates and recovery. Use when preparing or reviewing reliable event publication design.",
+      "capabilities": [
+        "CAP-06"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "artifact-suite-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-and-script-tested",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 5463,
+      "sections": [
+        "Objective and inputs",
+        "Procedure",
+        "Build the artifact",
+        "Required sections",
+        "Completion and handoff",
+        "Counterexample and limits"
+      ],
+      "evaluation_results": [
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
+      ]
+    },
+    {
+      "name": "design-worker-recovery",
+      "path": "skills/design-worker-recovery/SKILL.md",
+      "description": "Specify durable job ownership, lease expiry, retry budgets and stale-worker protection without assuming external calls execute once. Use when preparing or reviewing worker recovery and concurrency protocol.",
+      "capabilities": [
+        "CAP-06"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "artifact-suite-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-and-script-tested",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 5357,
+      "sections": [
+        "Objective and inputs",
+        "Procedure",
+        "Build the artifact",
+        "Required sections",
+        "Completion and handoff",
+        "Counterexample and limits"
+      ],
+      "evaluation_results": [
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
+      ]
+    },
+    {
+      "name": "develop-team-architecture-autonomy",
+      "path": "skills/develop-team-architecture-autonomy/SKILL.md",
+      "description": "Build team autonomy through explanation, paired decisions, ownership transfer and practical teach-back exercises. Use when preparing or reviewing architecture knowledge transfer plan.",
+      "capabilities": [
+        "CAP-17"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "artifact-suite-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-and-script-tested",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 5335,
+      "sections": [
+        "Objective and inputs",
+        "Procedure",
+        "Build the artifact",
+        "Required sections",
+        "Completion and handoff",
+        "Counterexample and limits"
+      ],
+      "evaluation_results": [
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
+      ]
+    },
+    {
       "name": "disaster-recovery-architecture-planning",
       "path": "skills/disaster-recovery-architecture-planning/SKILL.md",
       "description": "Defines per-tier RTO/RPO targets and designs the backup, replication, and failover architecture needed to actually meet them when a whole region, data store, or environment is lost \u2014 not just a single node. Use when a system has never had its recovery time quantified, after a near-miss outage, or as a compliance requirement (SOC 2, ISO 27001, banking regulation).",
@@ -917,7 +1218,7 @@
         "CAP-01"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "core-discovery-v1",
+      "original_revision": "artifact-suite-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "structural-only",
@@ -977,7 +1278,7 @@
         "CAP-03"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "core-discovery-v1",
+      "original_revision": "artifact-suite-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "structural-only",
@@ -997,6 +1298,36 @@
       ],
       "evaluation_results": [
         "evaluations/results/core-discovery-2026-12-05/README.md"
+      ]
+    },
+    {
+      "name": "evaluate-ai-system-quality",
+      "path": "skills/evaluate-ai-system-quality/SKILL.md",
+      "description": "Evaluate AI usefulness, correctness, safety, latency and cost with representative cases, baselines and human review. Use when preparing or reviewing ai system evaluation protocol.",
+      "capabilities": [
+        "CAP-16"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "artifact-suite-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-and-script-tested",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 5338,
+      "sections": [
+        "Objective and inputs",
+        "Procedure",
+        "Build the artifact",
+        "Required sections",
+        "Completion and handoff",
+        "Counterexample and limits"
+      ],
+      "evaluation_results": [
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
       ]
     },
     {
@@ -1033,6 +1364,66 @@
       ]
     },
     {
+      "name": "evolve-api-and-event-contracts",
+      "path": "skills/evolve-api-and-event-contracts/SKILL.md",
+      "description": "Evolve producer/consumer contracts with explicit compatibility direction, schema semantics and retirement evidence. Use when preparing or reviewing api and event contract evolution plan.",
+      "capabilities": [
+        "CAP-07"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "artifact-suite-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-and-script-tested",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 5286,
+      "sections": [
+        "Objective and inputs",
+        "Procedure",
+        "Build the artifact",
+        "Required sections",
+        "Completion and handoff",
+        "Counterexample and limits"
+      ],
+      "evaluation_results": [
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
+      ]
+    },
+    {
+      "name": "facilitate-architecture-decision",
+      "path": "skills/facilitate-architecture-decision/SKILL.md",
+      "description": "Lead a reviewable choice by connecting evidence, alternatives, trade-offs, decision rights and actual approval conditions. Use when preparing or reviewing architecture decision facilitation record.",
+      "capabilities": [
+        "CAP-05"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "artifact-suite-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-and-script-tested",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 5271,
+      "sections": [
+        "Objective and inputs",
+        "Procedure",
+        "Build the artifact",
+        "Required sections",
+        "Completion and handoff",
+        "Counterexample and limits"
+      ],
+      "evaluation_results": [
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
+      ]
+    },
+    {
       "name": "grpc-vs-rest-vs-graphql-decision",
       "path": "skills/grpc-vs-rest-vs-graphql-decision/SKILL.md",
       "description": "Picks the right API style \u2014 gRPC, REST, or GraphQL \u2014 per use case based on latency needs, client diversity, payload shape flexibility, and team/tooling maturity, instead of defaulting to whichever style is currently fashionable. Use when designing a new API or when an existing API style is causing friction for its actual consumers.",
@@ -1059,6 +1450,36 @@
         "Example",
         "Common pitfalls",
         "Output"
+      ]
+    },
+    {
+      "name": "guide-architecture-implementation",
+      "path": "skills/guide-architecture-implementation/SKILL.md",
+      "description": "Translate agreed design into staged work, acceptance evidence, review checkpoints and controlled deviations. Use when preparing or reviewing architecture implementation and conformance plan.",
+      "capabilities": [
+        "CAP-11"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "artifact-suite-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-and-script-tested",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 5238,
+      "sections": [
+        "Objective and inputs",
+        "Procedure",
+        "Build the artifact",
+        "Required sections",
+        "Completion and handoff",
+        "Counterexample and limits"
+      ],
+      "evaluation_results": [
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
       ]
     },
     {
@@ -1159,7 +1580,7 @@
         "CAP-02"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "core-discovery-v1",
+      "original_revision": "artifact-suite-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "structural-only",
@@ -1209,6 +1630,36 @@
       ]
     },
     {
+      "name": "learn-from-production-incidents",
+      "path": "skills/learn-from-production-incidents/SKILL.md",
+      "description": "Turn an incident into an evidence-based timeline, contributing-factor analysis and verifiable prevention work without assigning blame. Use when preparing or reviewing incident learning and architecture actions.",
+      "capabilities": [
+        "CAP-12"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "artifact-suite-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-and-script-tested",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 5276,
+      "sections": [
+        "Objective and inputs",
+        "Procedure",
+        "Build the artifact",
+        "Required sections",
+        "Completion and handoff",
+        "Counterexample and limits"
+      ],
+      "evaluation_results": [
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
+      ]
+    },
+    {
       "name": "legacy-integration-adapter-design",
       "path": "skills/legacy-integration-adapter-design/SKILL.md",
       "description": "Designs anti-corruption adapters that translate between a new system's clean domain model and a legacy system's constraints, protocols, and data quirks \u2014 so legacy debt doesn't leak into new code. Use when a new service or system must integrate with a legacy system it doesn't control and shouldn't be shaped by.",
@@ -1237,6 +1688,96 @@
         "Example",
         "Common pitfalls",
         "Output"
+      ]
+    },
+    {
+      "name": "maintain-architecture-knowledge",
+      "path": "skills/maintain-architecture-knowledge/SKILL.md",
+      "description": "Keep diagrams, decisions, dependencies, risks and runbooks aligned with code and runtime changes through ownership and review triggers. Use when preparing or reviewing architecture knowledge maintenance plan.",
+      "capabilities": [
+        "CAP-18"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "artifact-suite-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-and-script-tested",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 5306,
+      "sections": [
+        "Objective and inputs",
+        "Procedure",
+        "Build the artifact",
+        "Required sections",
+        "Completion and handoff",
+        "Counterexample and limits"
+      ],
+      "evaluation_results": [
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
+      ]
+    },
+    {
+      "name": "manage-architecture-exceptions",
+      "path": "skills/manage-architecture-exceptions/SKILL.md",
+      "description": "Control departures from architecture rules with bounded scope, compensating controls, accountable authority and expiry. Use when preparing or reviewing architecture exception register.",
+      "capabilities": [
+        "CAP-14"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "artifact-suite-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-and-script-tested",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 5169,
+      "sections": [
+        "Objective and inputs",
+        "Procedure",
+        "Build the artifact",
+        "Required sections",
+        "Completion and handoff",
+        "Counterexample and limits"
+      ],
+      "evaluation_results": [
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
+      ]
+    },
+    {
+      "name": "map-business-capabilities",
+      "path": "skills/map-business-capabilities/SKILL.md",
+      "description": "Relate business capabilities, processes, applications and ownership for architecture scope and investment discussions. Use when preparing or reviewing business capability and system map.",
+      "capabilities": [
+        "CAP-15"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "artifact-suite-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-and-script-tested",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 5155,
+      "sections": [
+        "Objective and inputs",
+        "Procedure",
+        "Build the artifact",
+        "Required sections",
+        "Completion and handoff",
+        "Counterexample and limits"
+      ],
+      "evaluation_results": [
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
       ]
     },
     {
@@ -1429,6 +1970,36 @@
       ]
     },
     {
+      "name": "plan-data-migration-and-reconciliation",
+      "path": "skills/plan-data-migration-and-reconciliation/SKILL.md",
+      "description": "Plan expand/backfill/cutover/contract data changes with explicit locking, concurrent writes, reconciliation and rollback limits. Use when preparing or reviewing data migration and reconciliation plan.",
+      "capabilities": [
+        "CAP-07"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "artifact-suite-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-and-script-tested",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 5403,
+      "sections": [
+        "Objective and inputs",
+        "Procedure",
+        "Build the artifact",
+        "Required sections",
+        "Completion and handoff",
+        "Counterexample and limits"
+      ],
+      "evaluation_results": [
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
+      ]
+    },
+    {
       "name": "plugin-and-extension-architecture",
       "path": "skills/plugin-and-extension-architecture/SKILL.md",
       "description": "Designs extension points \u2014 plugin APIs, hooks, or an SDK \u2014 so third parties or other teams can extend a system's behavior without forking or modifying core code. Use when a system needs to support variable, growing, or third-party-authored behavior without every addition requiring a core code change and redeploy.",
@@ -1454,6 +2025,36 @@
         "Example",
         "Common pitfalls",
         "Output"
+      ]
+    },
+    {
+      "name": "prioritize-architecture-debt",
+      "path": "skills/prioritize-architecture-debt/SKILL.md",
+      "description": "Prioritize architectural debt using observed impact, risk, effort uncertainty and dependencies rather than fashion or unsupported scores. Use when preparing or reviewing architecture debt and evolution roadmap.",
+      "capabilities": [
+        "CAP-13"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "artifact-suite-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-and-script-tested",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 5321,
+      "sections": [
+        "Objective and inputs",
+        "Procedure",
+        "Build the artifact",
+        "Required sections",
+        "Completion and handoff",
+        "Counterexample and limits"
+      ],
+      "evaluation_results": [
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
       ]
     },
     {
@@ -1553,6 +2154,36 @@
         "Common Mistakes",
         "Real Examples",
         "GitHub Thread Replies"
+      ]
+    },
+    {
+      "name": "review-architecture-outcomes",
+      "path": "skills/review-architecture-outcomes/SKILL.md",
+      "description": "Compare delivered behavior with agreed business and quality goals, preserving observation limits and follow-up ownership. Use when preparing or reviewing architecture outcome review.",
+      "capabilities": [
+        "CAP-12"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "artifact-suite-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-and-script-tested",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 5235,
+      "sections": [
+        "Objective and inputs",
+        "Procedure",
+        "Build the artifact",
+        "Required sections",
+        "Completion and handoff",
+        "Counterexample and limits"
+      ],
+      "evaluation_results": [
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
       ]
     },
     {
@@ -1949,7 +2580,7 @@
         "CAP-09"
       ],
       "source": "SergioPacheco/distributed-systems-architect-skills",
-      "original_revision": "core-discovery-v1",
+      "original_revision": "artifact-suite-v1",
       "license": "MIT",
       "content_status": "repository-original",
       "validation_status": "structural-only",
@@ -2027,6 +2658,37 @@
         "Rationalization Prevention",
         "Key Patterns",
         "When To Apply"
+      ]
+    },
+    {
+      "name": "verify-java-architecture-rules",
+      "path": "skills/verify-java-architecture-rules/SKILL.md",
+      "description": "Turn Java module and dependency decisions into meaningful architecture checks with explicit import scope and non-vacuous test evidence. Use when preparing or reviewing java architecture rule verification plan.",
+      "capabilities": [
+        "CAP-11"
+      ],
+      "source": "SergioPacheco/distributed-systems-architect-skills",
+      "original_revision": "artifact-suite-v1",
+      "license": "MIT",
+      "content_status": "repository-original",
+      "validation_status": "structural-and-script-tested",
+      "behavioral_status": "preliminary-evaluated",
+      "kiro_status": "not-tested",
+      "referenced_skills": [],
+      "external_skill_references": [],
+      "extra_frontmatter_fields": [],
+      "characters": 5738,
+      "sections": [
+        "Objective and inputs",
+        "Procedure",
+        "Build the artifact",
+        "Required sections",
+        "Completion and handoff",
+        "Counterexample and limits",
+        "Java integration asset"
+      ],
+      "evaluation_results": [
+        "evaluations/results/artifact-lifecycle-2026-12-05/README.md"
       ]
     },
     {

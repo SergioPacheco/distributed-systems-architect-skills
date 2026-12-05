@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "artifact_type": "manage-architecture-exceptions",
+  "title": "Architecture Exception Register \u2014 fictional teaching-plan case",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Control departures from architecture rules with bounded scope, compensating controls, accountable authority and expiry.",
+  "context": "Synthetic teaching-plan generation example. All rows are proposals or scenario assumptions; no runtime test, approval or organizational assignment occurred.",
+  "evidence": [
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "Repository-authored fictional exercise",
+      "claim": "Illustrative architecture proposal for a teaching-plan generation system; not an observation or approved design."
+    }
+  ],
+  "sections": {
+    "requests": [
+      {
+        "id": "ROW-1",
+        "rule": "No presentation-to-repository dependency",
+        "deviation": "Legacy screen still calls adapter",
+        "reason": "Proposed staged migration constraint",
+        "scope": "Named legacy controller only; exact class to inspect",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ],
+    "controls": [
+      {
+        "id": "ROW-2",
+        "control": "Restrict new callers to application service",
+        "owner": "Proposed module owner",
+        "verification": "Architecture test flags new violations",
+        "expiry": "Review date and migration exit criteria require agreement",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "id": "ROW-3",
+        "authority": "Not supplied",
+        "evidence": "No approval evidence",
+        "decision": "No exception accepted by this document",
+        "status": "Requested; review pending",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "CHECK-1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers must validate domain-specific assumptions; no application or infrastructure experiment was executed."
+    }
+  ],
+  "open_questions": [
+    "Confirm actual requirements, decision authority, system version and workload before accepting the proposal."
+  ]
+}

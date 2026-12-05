@@ -1,0 +1,271 @@
+{
+  "schema_version": 1,
+  "runtime_source": "tools/artifact_runtime.py",
+  "contract": "Section/field contract for this toolkit; not JSON Schema or OpenAPI.",
+  "workflows": [
+    {
+      "skill": "design-reliable-event-publication",
+      "capability": "CAP-06",
+      "artifact": "Reliable Event Publication Design",
+      "sections": [
+        "boundaries",
+        "failures",
+        "verification"
+      ],
+      "schema": "skills/design-reliable-event-publication/references/artifact-schema.json",
+      "script": "skills/design-reliable-event-publication/scripts/artifact.py"
+    },
+    {
+      "skill": "design-worker-recovery",
+      "capability": "CAP-06",
+      "artifact": "Worker Recovery and Concurrency Protocol",
+      "sections": [
+        "states",
+        "ownership",
+        "recovery"
+      ],
+      "schema": "skills/design-worker-recovery/references/artifact-schema.json",
+      "script": "skills/design-worker-recovery/scripts/artifact.py"
+    },
+    {
+      "skill": "assess-event-ordering-and-replay",
+      "capability": "CAP-06",
+      "artifact": "Event Ordering and Replay Plan",
+      "sections": [
+        "ordering",
+        "replay",
+        "reconciliation"
+      ],
+      "schema": "skills/assess-event-ordering-and-replay/references/artifact-schema.json",
+      "script": "skills/assess-event-ordering-and-replay/scripts/artifact.py"
+    },
+    {
+      "skill": "plan-data-migration-and-reconciliation",
+      "capability": "CAP-07",
+      "artifact": "Data Migration and Reconciliation Plan",
+      "sections": [
+        "phases",
+        "backfill",
+        "reconciliation"
+      ],
+      "schema": "skills/plan-data-migration-and-reconciliation/references/artifact-schema.json",
+      "script": "skills/plan-data-migration-and-reconciliation/scripts/artifact.py"
+    },
+    {
+      "skill": "evolve-api-and-event-contracts",
+      "capability": "CAP-07",
+      "artifact": "API and Event Contract Evolution Plan",
+      "sections": [
+        "changes",
+        "matrix",
+        "retirement"
+      ],
+      "schema": "skills/evolve-api-and-event-contracts/references/artifact-schema.json",
+      "script": "skills/evolve-api-and-event-contracts/scripts/artifact.py"
+    },
+    {
+      "skill": "conduct-architecture-threat-model",
+      "capability": "CAP-08",
+      "artifact": "Architecture Threat Model",
+      "sections": [
+        "boundaries",
+        "threats",
+        "residual"
+      ],
+      "schema": "skills/conduct-architecture-threat-model/references/artifact-schema.json",
+      "script": "skills/conduct-architecture-threat-model/scripts/artifact.py"
+    },
+    {
+      "skill": "assess-data-exposure",
+      "capability": "CAP-08",
+      "artifact": "Data Exposure and Retention Assessment",
+      "sections": [
+        "inventory",
+        "controls",
+        "verification"
+      ],
+      "schema": "skills/assess-data-exposure/references/artifact-schema.json",
+      "script": "skills/assess-data-exposure/scripts/artifact.py"
+    },
+    {
+      "skill": "assess-boundary-and-team-alignment",
+      "capability": "CAP-04",
+      "artifact": "System Boundaries and Team Ownership Assessment",
+      "sections": [
+        "ownership",
+        "coupling",
+        "decision"
+      ],
+      "schema": "skills/assess-boundary-and-team-alignment/references/artifact-schema.json",
+      "script": "skills/assess-boundary-and-team-alignment/scripts/artifact.py"
+    },
+    {
+      "skill": "facilitate-architecture-decision",
+      "capability": "CAP-05",
+      "artifact": "Architecture Decision Facilitation Record",
+      "sections": [
+        "options",
+        "rights",
+        "followup"
+      ],
+      "schema": "skills/facilitate-architecture-decision/references/artifact-schema.json",
+      "script": "skills/facilitate-architecture-decision/scripts/artifact.py"
+    },
+    {
+      "skill": "design-deployment-and-connectivity",
+      "capability": "CAP-10",
+      "artifact": "Deployment and Connectivity Design",
+      "sections": [
+        "units",
+        "connectivity",
+        "readiness"
+      ],
+      "schema": "skills/design-deployment-and-connectivity/references/artifact-schema.json",
+      "script": "skills/design-deployment-and-connectivity/scripts/artifact.py"
+    },
+    {
+      "skill": "guide-architecture-implementation",
+      "capability": "CAP-11",
+      "artifact": "Architecture Implementation and Conformance Plan",
+      "sections": [
+        "slices",
+        "conformance",
+        "rollout"
+      ],
+      "schema": "skills/guide-architecture-implementation/references/artifact-schema.json",
+      "script": "skills/guide-architecture-implementation/scripts/artifact.py"
+    },
+    {
+      "skill": "verify-java-architecture-rules",
+      "capability": "CAP-11",
+      "artifact": "Java Architecture Rule Verification Plan",
+      "sections": [
+        "rules",
+        "fixtures",
+        "exceptions"
+      ],
+      "schema": "skills/verify-java-architecture-rules/references/artifact-schema.json",
+      "script": "skills/verify-java-architecture-rules/scripts/artifact.py"
+    },
+    {
+      "skill": "review-architecture-outcomes",
+      "capability": "CAP-12",
+      "artifact": "Architecture Outcome Review",
+      "sections": [
+        "targets",
+        "attribution",
+        "actions"
+      ],
+      "schema": "skills/review-architecture-outcomes/references/artifact-schema.json",
+      "script": "skills/review-architecture-outcomes/scripts/artifact.py"
+    },
+    {
+      "skill": "learn-from-production-incidents",
+      "capability": "CAP-12",
+      "artifact": "Incident Learning and Architecture Actions",
+      "sections": [
+        "timeline",
+        "factors",
+        "actions"
+      ],
+      "schema": "skills/learn-from-production-incidents/references/artifact-schema.json",
+      "script": "skills/learn-from-production-incidents/scripts/artifact.py"
+    },
+    {
+      "skill": "prioritize-architecture-debt",
+      "capability": "CAP-13",
+      "artifact": "Architecture Debt and Evolution Roadmap",
+      "sections": [
+        "debt",
+        "options",
+        "roadmap"
+      ],
+      "schema": "skills/prioritize-architecture-debt/references/artifact-schema.json",
+      "script": "skills/prioritize-architecture-debt/scripts/artifact.py"
+    },
+    {
+      "skill": "communicate-architecture",
+      "capability": "CAP-14",
+      "artifact": "Architecture Communication Package",
+      "sections": [
+        "audiences",
+        "briefing",
+        "feedback"
+      ],
+      "schema": "skills/communicate-architecture/references/artifact-schema.json",
+      "script": "skills/communicate-architecture/scripts/artifact.py"
+    },
+    {
+      "skill": "manage-architecture-exceptions",
+      "capability": "CAP-14",
+      "artifact": "Architecture Exception Register",
+      "sections": [
+        "requests",
+        "controls",
+        "decisions"
+      ],
+      "schema": "skills/manage-architecture-exceptions/references/artifact-schema.json",
+      "script": "skills/manage-architecture-exceptions/scripts/artifact.py"
+    },
+    {
+      "skill": "map-business-capabilities",
+      "capability": "CAP-15",
+      "artifact": "Business Capability and System Map",
+      "sections": [
+        "capabilities",
+        "systems",
+        "roadmap"
+      ],
+      "schema": "skills/map-business-capabilities/references/artifact-schema.json",
+      "script": "skills/map-business-capabilities/scripts/artifact.py"
+    },
+    {
+      "skill": "coordinate-cross-system-solution",
+      "capability": "CAP-15",
+      "artifact": "Cross-System Solution Coordination Plan",
+      "sections": [
+        "boundaries",
+        "dependencies",
+        "cutover"
+      ],
+      "schema": "skills/coordinate-cross-system-solution/references/artifact-schema.json",
+      "script": "skills/coordinate-cross-system-solution/scripts/artifact.py"
+    },
+    {
+      "skill": "evaluate-ai-system-quality",
+      "capability": "CAP-16",
+      "artifact": "AI System Evaluation Protocol",
+      "sections": [
+        "dataset",
+        "metrics",
+        "release"
+      ],
+      "schema": "skills/evaluate-ai-system-quality/references/artifact-schema.json",
+      "script": "skills/evaluate-ai-system-quality/scripts/artifact.py"
+    },
+    {
+      "skill": "develop-team-architecture-autonomy",
+      "capability": "CAP-17",
+      "artifact": "Architecture Knowledge Transfer Plan",
+      "sections": [
+        "outcomes",
+        "practice",
+        "handover"
+      ],
+      "schema": "skills/develop-team-architecture-autonomy/references/artifact-schema.json",
+      "script": "skills/develop-team-architecture-autonomy/scripts/artifact.py"
+    },
+    {
+      "skill": "maintain-architecture-knowledge",
+      "capability": "CAP-18",
+      "artifact": "Architecture Knowledge Maintenance Plan",
+      "sections": [
+        "inventory",
+        "drift",
+        "maintenance"
+      ],
+      "schema": "skills/maintain-architecture-knowledge/references/artifact-schema.json",
+      "script": "skills/maintain-architecture-knowledge/scripts/artifact.py"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Data Exposure and Retention Assessment"
+  short_description: "Trace sensitive data through services, models, logs and back"
+  default_prompt: "Use $assess-data-exposure to build a traceable artifact from the supplied project evidence."

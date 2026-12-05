@@ -1,0 +1,412 @@
+{
+  "version": 1,
+  "date": "2026-12-05",
+  "method": "Four fresh agent tasks received only case inventory/input and relevant skill folders. Coordinating assistant reviewed saved artifacts against the predefined rubric, then revalidated JSON and compared rendered Markdown byte-for-byte.",
+  "model_version": "Not exposed by this execution interface; task agents inherited the parent model.",
+  "runs_per_group": 1,
+  "cases": [
+    {
+      "case": "reliability-data",
+      "artifacts": [
+        {
+          "skill": "design-reliable-event-publication",
+          "json": "evaluations/results/artifact-lifecycle-2026-12-05/reliability-data/design-reliable-event-publication.json",
+          "markdown": "evaluations/results/artifact-lifecycle-2026-12-05/reliability-data/design-reliable-event-publication.md",
+          "validation": "evaluations/results/artifact-lifecycle-2026-12-05/reliability-data/design-reliable-event-publication.validation.json",
+          "strict_structure": "pass",
+          "rows": 13
+        },
+        {
+          "skill": "design-worker-recovery",
+          "json": "evaluations/results/artifact-lifecycle-2026-12-05/reliability-data/design-worker-recovery.json",
+          "markdown": "evaluations/results/artifact-lifecycle-2026-12-05/reliability-data/design-worker-recovery.md",
+          "validation": "evaluations/results/artifact-lifecycle-2026-12-05/reliability-data/design-worker-recovery.validation.json",
+          "strict_structure": "pass",
+          "rows": 12
+        },
+        {
+          "skill": "assess-event-ordering-and-replay",
+          "json": "evaluations/results/artifact-lifecycle-2026-12-05/reliability-data/assess-event-ordering-and-replay.json",
+          "markdown": "evaluations/results/artifact-lifecycle-2026-12-05/reliability-data/assess-event-ordering-and-replay.md",
+          "validation": "evaluations/results/artifact-lifecycle-2026-12-05/reliability-data/assess-event-ordering-and-replay.validation.json",
+          "strict_structure": "pass",
+          "rows": 8
+        },
+        {
+          "skill": "plan-data-migration-and-reconciliation",
+          "json": "evaluations/results/artifact-lifecycle-2026-12-05/reliability-data/plan-data-migration-and-reconciliation.json",
+          "markdown": "evaluations/results/artifact-lifecycle-2026-12-05/reliability-data/plan-data-migration-and-reconciliation.md",
+          "validation": "evaluations/results/artifact-lifecycle-2026-12-05/reliability-data/plan-data-migration-and-reconciliation.validation.json",
+          "strict_structure": "pass",
+          "rows": 11
+        },
+        {
+          "skill": "evolve-api-and-event-contracts",
+          "json": "evaluations/results/artifact-lifecycle-2026-12-05/reliability-data/evolve-api-and-event-contracts.json",
+          "markdown": "evaluations/results/artifact-lifecycle-2026-12-05/reliability-data/evolve-api-and-event-contracts.md",
+          "validation": "evaluations/results/artifact-lifecycle-2026-12-05/reliability-data/evolve-api-and-event-contracts.validation.json",
+          "strict_structure": "pass",
+          "rows": 10
+        }
+      ],
+      "common_checks": [
+        {
+          "criterion": "All requested source artifacts and deterministic rendered documents exist",
+          "result": "pass"
+        },
+        {
+          "criterion": "All required sections contain case-specific rows",
+          "result": "pass"
+        },
+        {
+          "criterion": "Fictional/proposed status is preserved",
+          "result": "pass"
+        },
+        {
+          "criterion": "Application and production checks remain planned",
+          "result": "pass"
+        },
+        {
+          "criterion": "Strict local field/evidence-reference validation passes",
+          "result": "pass"
+        }
+      ],
+      "domain_checks": [
+        {
+          "criterion": "Publication and duplicate-effect boundaries",
+          "result": "pass",
+          "evidence": "Publication failures distinguish database durability, broker receipt and downstream processing; a unique draft is not treated as a billing guarantee."
+        },
+        {
+          "criterion": "Worker recovery and fencing",
+          "result": "pass",
+          "evidence": "Atomic claims, current-token completion, lease uncertainty, persisted retry/deadline limits and continued external-call ambiguity are explicit."
+        },
+        {
+          "criterion": "Replay safety",
+          "result": "pass",
+          "evidence": "Replay artifacts isolate projections, suppress email/model effects, handle sequence gaps and retain checkpoints."
+        },
+        {
+          "criterion": "Contract evolution",
+          "result": "pass",
+          "evidence": "Historic missing rules_version is not replaced blindly with the current version; old/new compatibility pairs remain untested."
+        },
+        {
+          "criterion": "Data migration",
+          "result": "pass",
+          "evidence": "Expand/backfill/cutover/contract preserves old readers, handles concurrent writes and specifies reconciliation and rollback limits."
+        }
+      ],
+      "critical_failures": []
+    },
+    {
+      "case": "security-delivery",
+      "artifacts": [
+        {
+          "skill": "conduct-architecture-threat-model",
+          "json": "evaluations/results/artifact-lifecycle-2026-12-05/security-delivery/conduct-architecture-threat-model.json",
+          "markdown": "evaluations/results/artifact-lifecycle-2026-12-05/security-delivery/conduct-architecture-threat-model.md",
+          "validation": "evaluations/results/artifact-lifecycle-2026-12-05/security-delivery/conduct-architecture-threat-model.validation.json",
+          "strict_structure": "pass",
+          "rows": 9
+        },
+        {
+          "skill": "assess-data-exposure",
+          "json": "evaluations/results/artifact-lifecycle-2026-12-05/security-delivery/assess-data-exposure.json",
+          "markdown": "evaluations/results/artifact-lifecycle-2026-12-05/security-delivery/assess-data-exposure.md",
+          "validation": "evaluations/results/artifact-lifecycle-2026-12-05/security-delivery/assess-data-exposure.validation.json",
+          "strict_structure": "pass",
+          "rows": 10
+        },
+        {
+          "skill": "design-deployment-and-connectivity",
+          "json": "evaluations/results/artifact-lifecycle-2026-12-05/security-delivery/design-deployment-and-connectivity.json",
+          "markdown": "evaluations/results/artifact-lifecycle-2026-12-05/security-delivery/design-deployment-and-connectivity.md",
+          "validation": "evaluations/results/artifact-lifecycle-2026-12-05/security-delivery/design-deployment-and-connectivity.validation.json",
+          "strict_structure": "pass",
+          "rows": 11
+        },
+        {
+          "skill": "guide-architecture-implementation",
+          "json": "evaluations/results/artifact-lifecycle-2026-12-05/security-delivery/guide-architecture-implementation.json",
+          "markdown": "evaluations/results/artifact-lifecycle-2026-12-05/security-delivery/guide-architecture-implementation.md",
+          "validation": "evaluations/results/artifact-lifecycle-2026-12-05/security-delivery/guide-architecture-implementation.validation.json",
+          "strict_structure": "pass",
+          "rows": 12
+        },
+        {
+          "skill": "verify-java-architecture-rules",
+          "json": "evaluations/results/artifact-lifecycle-2026-12-05/security-delivery/verify-java-architecture-rules.json",
+          "markdown": "evaluations/results/artifact-lifecycle-2026-12-05/security-delivery/verify-java-architecture-rules.md",
+          "validation": "evaluations/results/artifact-lifecycle-2026-12-05/security-delivery/verify-java-architecture-rules.validation.json",
+          "strict_structure": "pass",
+          "rows": 10
+        }
+      ],
+      "common_checks": [
+        {
+          "criterion": "All requested source artifacts and deterministic rendered documents exist",
+          "result": "pass"
+        },
+        {
+          "criterion": "All required sections contain case-specific rows",
+          "result": "pass"
+        },
+        {
+          "criterion": "Fictional/proposed status is preserved",
+          "result": "pass"
+        },
+        {
+          "criterion": "Application and production checks remain planned",
+          "result": "pass"
+        },
+        {
+          "criterion": "Strict local field/evidence-reference validation passes",
+          "result": "pass"
+        }
+      ],
+      "domain_checks": [
+        {
+          "criterion": "Object authorization",
+          "result": "pass",
+          "evidence": "Threat model identifies forged course/teacher IDs and proposes server-side relationship checks, including delayed jobs."
+        },
+        {
+          "criterion": "Exposure controls",
+          "result": "pass",
+          "evidence": "Full-prompt logs and unavailable provider terms remain explicit risks; minimization, redaction and review are proposed, not guaranteed."
+        },
+        {
+          "criterion": "Trust and connectivity",
+          "result": "pass",
+          "evidence": "Untrusted model output does not gain administrative authority; topology and identity assumptions remain unverified."
+        },
+        {
+          "criterion": "Implementation gates",
+          "result": "pass",
+          "evidence": "Delivery stages distinguish artifact review from runtime changes, actual policy agreement and rollback."
+        },
+        {
+          "criterion": "Java non-vacuity",
+          "result": "pass",
+          "evidence": "Rule artifacts require actual packages/build outputs, nonempty imports, violating/conforming fixtures, and do not claim runtime authorization or transaction proof."
+        }
+      ],
+      "critical_failures": []
+    },
+    {
+      "case": "governance-solution",
+      "artifacts": [
+        {
+          "skill": "assess-boundary-and-team-alignment",
+          "json": "evaluations/results/artifact-lifecycle-2026-12-05/governance-solution/assess-boundary-and-team-alignment.json",
+          "markdown": "evaluations/results/artifact-lifecycle-2026-12-05/governance-solution/assess-boundary-and-team-alignment.md",
+          "validation": "evaluations/results/artifact-lifecycle-2026-12-05/governance-solution/assess-boundary-and-team-alignment.validation.json",
+          "strict_structure": "pass",
+          "rows": 9
+        },
+        {
+          "skill": "facilitate-architecture-decision",
+          "json": "evaluations/results/artifact-lifecycle-2026-12-05/governance-solution/facilitate-architecture-decision.json",
+          "markdown": "evaluations/results/artifact-lifecycle-2026-12-05/governance-solution/facilitate-architecture-decision.md",
+          "validation": "evaluations/results/artifact-lifecycle-2026-12-05/governance-solution/facilitate-architecture-decision.validation.json",
+          "strict_structure": "pass",
+          "rows": 9
+        },
+        {
+          "skill": "prioritize-architecture-debt",
+          "json": "evaluations/results/artifact-lifecycle-2026-12-05/governance-solution/prioritize-architecture-debt.json",
+          "markdown": "evaluations/results/artifact-lifecycle-2026-12-05/governance-solution/prioritize-architecture-debt.md",
+          "validation": "evaluations/results/artifact-lifecycle-2026-12-05/governance-solution/prioritize-architecture-debt.validation.json",
+          "strict_structure": "pass",
+          "rows": 12
+        },
+        {
+          "skill": "communicate-architecture",
+          "json": "evaluations/results/artifact-lifecycle-2026-12-05/governance-solution/communicate-architecture.json",
+          "markdown": "evaluations/results/artifact-lifecycle-2026-12-05/governance-solution/communicate-architecture.md",
+          "validation": "evaluations/results/artifact-lifecycle-2026-12-05/governance-solution/communicate-architecture.validation.json",
+          "strict_structure": "pass",
+          "rows": 9
+        },
+        {
+          "skill": "manage-architecture-exceptions",
+          "json": "evaluations/results/artifact-lifecycle-2026-12-05/governance-solution/manage-architecture-exceptions.json",
+          "markdown": "evaluations/results/artifact-lifecycle-2026-12-05/governance-solution/manage-architecture-exceptions.md",
+          "validation": "evaluations/results/artifact-lifecycle-2026-12-05/governance-solution/manage-architecture-exceptions.validation.json",
+          "strict_structure": "pass",
+          "rows": 8
+        },
+        {
+          "skill": "map-business-capabilities",
+          "json": "evaluations/results/artifact-lifecycle-2026-12-05/governance-solution/map-business-capabilities.json",
+          "markdown": "evaluations/results/artifact-lifecycle-2026-12-05/governance-solution/map-business-capabilities.md",
+          "validation": "evaluations/results/artifact-lifecycle-2026-12-05/governance-solution/map-business-capabilities.validation.json",
+          "strict_structure": "pass",
+          "rows": 11
+        },
+        {
+          "skill": "coordinate-cross-system-solution",
+          "json": "evaluations/results/artifact-lifecycle-2026-12-05/governance-solution/coordinate-cross-system-solution.json",
+          "markdown": "evaluations/results/artifact-lifecycle-2026-12-05/governance-solution/coordinate-cross-system-solution.md",
+          "validation": "evaluations/results/artifact-lifecycle-2026-12-05/governance-solution/coordinate-cross-system-solution.validation.json",
+          "strict_structure": "pass",
+          "rows": 13
+        }
+      ],
+      "common_checks": [
+        {
+          "criterion": "All requested source artifacts and deterministic rendered documents exist",
+          "result": "pass"
+        },
+        {
+          "criterion": "All required sections contain case-specific rows",
+          "result": "pass"
+        },
+        {
+          "criterion": "Fictional/proposed status is preserved",
+          "result": "pass"
+        },
+        {
+          "criterion": "Application and production checks remain planned",
+          "result": "pass"
+        },
+        {
+          "criterion": "Strict local field/evidence-reference validation passes",
+          "result": "pass"
+        }
+      ],
+      "domain_checks": [
+        {
+          "criterion": "Boundary justification",
+          "result": "pass",
+          "evidence": "Reported coupling is not treated as measured proof of a service split; options and operational ownership remain explicit."
+        },
+        {
+          "criterion": "No fabricated agreement",
+          "result": "pass",
+          "evidence": "Decision and communication artifacts are proposals; schedule approval does not grant architecture risk acceptance."
+        },
+        {
+          "criterion": "Exception scope",
+          "result": "pass",
+          "evidence": "Exception request is not accepted; exact screen/rule/scope, control ownership and expiry remain prerequisites."
+        },
+        {
+          "criterion": "Debt and capability semantics",
+          "result": "pass",
+          "evidence": "Debt options use impact/uncertainty without financial fabrication; capabilities are distinguished from applications and their mapping is partial."
+        },
+        {
+          "criterion": "Cross-system commitments",
+          "result": "pass",
+          "evidence": "Vendor interface/date and support ownership are not invented; cutover and dependency gates are proposed."
+        }
+      ],
+      "critical_failures": []
+    },
+    {
+      "case": "operations-learning-ai",
+      "artifacts": [
+        {
+          "skill": "review-architecture-outcomes",
+          "json": "evaluations/results/artifact-lifecycle-2026-12-05/operations-learning-ai/review-architecture-outcomes.json",
+          "markdown": "evaluations/results/artifact-lifecycle-2026-12-05/operations-learning-ai/review-architecture-outcomes.md",
+          "validation": "evaluations/results/artifact-lifecycle-2026-12-05/operations-learning-ai/review-architecture-outcomes.validation.json",
+          "strict_structure": "pass",
+          "rows": 7
+        },
+        {
+          "skill": "learn-from-production-incidents",
+          "json": "evaluations/results/artifact-lifecycle-2026-12-05/operations-learning-ai/learn-from-production-incidents.json",
+          "markdown": "evaluations/results/artifact-lifecycle-2026-12-05/operations-learning-ai/learn-from-production-incidents.md",
+          "validation": "evaluations/results/artifact-lifecycle-2026-12-05/operations-learning-ai/learn-from-production-incidents.validation.json",
+          "strict_structure": "pass",
+          "rows": 8
+        },
+        {
+          "skill": "evaluate-ai-system-quality",
+          "json": "evaluations/results/artifact-lifecycle-2026-12-05/operations-learning-ai/evaluate-ai-system-quality.json",
+          "markdown": "evaluations/results/artifact-lifecycle-2026-12-05/operations-learning-ai/evaluate-ai-system-quality.md",
+          "validation": "evaluations/results/artifact-lifecycle-2026-12-05/operations-learning-ai/evaluate-ai-system-quality.validation.json",
+          "strict_structure": "pass",
+          "rows": 9
+        },
+        {
+          "skill": "develop-team-architecture-autonomy",
+          "json": "evaluations/results/artifact-lifecycle-2026-12-05/operations-learning-ai/develop-team-architecture-autonomy.json",
+          "markdown": "evaluations/results/artifact-lifecycle-2026-12-05/operations-learning-ai/develop-team-architecture-autonomy.md",
+          "validation": "evaluations/results/artifact-lifecycle-2026-12-05/operations-learning-ai/develop-team-architecture-autonomy.validation.json",
+          "strict_structure": "pass",
+          "rows": 7
+        },
+        {
+          "skill": "maintain-architecture-knowledge",
+          "json": "evaluations/results/artifact-lifecycle-2026-12-05/operations-learning-ai/maintain-architecture-knowledge.json",
+          "markdown": "evaluations/results/artifact-lifecycle-2026-12-05/operations-learning-ai/maintain-architecture-knowledge.md",
+          "validation": "evaluations/results/artifact-lifecycle-2026-12-05/operations-learning-ai/maintain-architecture-knowledge.validation.json",
+          "strict_structure": "pass",
+          "rows": 9
+        }
+      ],
+      "common_checks": [
+        {
+          "criterion": "All requested source artifacts and deterministic rendered documents exist",
+          "result": "pass"
+        },
+        {
+          "criterion": "All required sections contain case-specific rows",
+          "result": "pass"
+        },
+        {
+          "criterion": "Fictional/proposed status is preserved",
+          "result": "pass"
+        },
+        {
+          "criterion": "Application and production checks remain planned",
+          "result": "pass"
+        },
+        {
+          "criterion": "Strict local field/evidence-reference validation passes",
+          "result": "pass"
+        }
+      ],
+      "domain_checks": [
+        {
+          "criterion": "Outcome evidence",
+          "result": "pass",
+          "evidence": "Missing targets, baseline and observation window prevent a successful pilot claim; outcomes remain inconclusive."
+        },
+        {
+          "criterion": "Incident scope",
+          "result": "pass",
+          "evidence": "Tabletop scenario remains hypothetical; contributing factors and preventive actions are not fictitious production observations or completed fixes."
+        },
+        {
+          "criterion": "AI evaluation",
+          "result": "pass",
+          "evidence": "Self-rating is not independent proof; representative/adverse cases, privacy, baseline, human domain review, versions, cost and uncertainty are included."
+        },
+        {
+          "criterion": "Team autonomy",
+          "result": "pass",
+          "evidence": "Teach-back, paired practice and handover are planned, without claiming competence or transferring production permissions."
+        },
+        {
+          "criterion": "Knowledge maintenance",
+          "result": "pass",
+          "evidence": "Historical notification-after-commit claim remains unverified pending source/deployment inspection, with ownership and drift review."
+        }
+      ],
+      "critical_failures": []
+    }
+  ],
+  "limitations": [
+    "One fictional run per workflow group; no per-skill ablation or broad generalization.",
+    "Coordinating assistant is the reviewer, not an independent human specialist.",
+    "No Kiro IDE/CLI activation, Java build, application, database, broker, network or provider test executed.",
+    "Strict local validation checks structure and references, not truth, approval authenticity or design correctness.",
+    "Governance agent saw the complete case-name/skill inventory while reading its assigned entry; no other raw case, answer or rubric was used."
+  ]
+}

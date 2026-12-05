@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "artifact_type": "map-business-capabilities",
+  "title": "Business Capability and System Map \u2014 fictional teaching-plan case",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Relate business capabilities, processes, applications and ownership for architecture scope and investment discussions.",
+  "context": "Synthetic teaching-plan generation example. All rows are proposals or scenario assumptions; no runtime test, approval or organizational assignment occurred.",
+  "evidence": [
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "Repository-authored fictional exercise",
+      "claim": "Illustrative architecture proposal for a teaching-plan generation system; not an observation or approved design."
+    }
+  ],
+  "sections": {
+    "capabilities": [
+      {
+        "id": "ROW-1",
+        "capability": "Teaching planning",
+        "outcome": "Prepare a usable curriculum-aligned plan",
+        "process_owner": "Teaching process owner not supplied",
+        "source_status": "Fictional illustrative capability",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ],
+    "systems": [
+      {
+        "id": "ROW-2",
+        "capability": "Teaching planning",
+        "application": "Educational system and model integration",
+        "data": "Curriculum rules and draft plans",
+        "owner": "Application/data owners to confirm",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ],
+    "roadmap": [
+      {
+        "id": "ROW-3",
+        "observation": "Potential duplicated planning rules",
+        "option": "Investigate shared rule ownership before consolidation",
+        "impact": "Could reduce divergent validation; benefit unmeasured",
+        "validation": "Interview owners and compare actual rule versions",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "CHECK-1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers must validate domain-specific assumptions; no application or infrastructure experiment was executed."
+    }
+  ],
+  "open_questions": [
+    "Confirm actual requirements, decision authority, system version and workload before accepting the proposal."
+  ]
+}

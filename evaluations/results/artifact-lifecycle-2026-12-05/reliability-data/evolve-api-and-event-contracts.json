@@ -1,0 +1,211 @@
+{
+  "schema_version": 1,
+  "artifact_type": "evolve-api-and-event-contracts",
+  "title": "API and Event Contract Evolution Plan",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Historic PlanCompleted v1 without rules_version cannot be assumed compatible with a new required-field reader. Propose tolerant readers or explicit upcasting with truthful unknown semantics, then staged producer evolution and evidence-based retirement.",
+  "context": "Fictional case only. Scope: local artifact construction. No application, provider, broker or database operations executed. All runtime checks are planned and unexecuted. Named roles below are proposed accountabilities, not assignments. No approval or production-readiness claim.",
+  "evidence": [
+    {
+      "id": "case-goal",
+      "kind": "observation",
+      "source": "reliability-data.md paragraph 1",
+      "claim": "Fictional teacher submission and later draft review; no approved quality targets or architecture."
+    },
+    {
+      "id": "case-publication",
+      "kind": "claim",
+      "source": "reliability-data.md paragraph 2",
+      "claim": "Proposed PostgreSQL write/send/mark sequence; ActiveMQ reportedly operated; configuration and provider contract absent."
+    },
+    {
+      "id": "case-worker",
+      "kind": "claim",
+      "source": "reliability-data.md paragraph 2",
+      "claim": "Proposed 30-second lease, reported 90-second calls without measurements, stale return possible, sponsor claims unique draft ensures one charge."
+    },
+    {
+      "id": "case-history",
+      "kind": "observation",
+      "source": "reliability-data.md paragraph 3",
+      "claim": "Historic PlanCompleted v1 lacks rules_version; new readers expect it; some consumers email teachers; replay requested."
+    },
+    {
+      "id": "case-migration",
+      "kind": "observation",
+      "source": "reliability-data.md paragraph 3",
+      "claim": "Populated status rename requested during mixed application versions; database version, volume, locks, schemas and test environment absent."
+    },
+    {
+      "id": "proposal",
+      "kind": "proposal",
+      "source": "Local design analysis of reliability-data.md; not an approved decision",
+      "claim": "The following safeguards and investigations are proposed; no runtime validation or stakeholder approval has occurred."
+    }
+  ],
+  "sections": {
+    "changes": [
+      {
+        "id": "changes-1",
+        "contract": "PlanCompleted v1 to proposed version with rules_version",
+        "change": "Add field and preserve original event identity and schema version",
+        "semantic_risk": "Missing is not null or current rules; historic rules cannot be inferred merely from replay time",
+        "strategy": "Inventory real schemas/consumers; recover historic value only from authoritative record, otherwise explicit legacy-unknown representation or quarantine under approved policy",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "changes-2",
+        "contract": "rules_version semantics",
+        "change": "Define identifier type, allowed values and policy provenance; distinguish absent, explicit null, unknown and unsupported version",
+        "semantic_risk": "A default can silently misrepresent the rules that generated a draft",
+        "strategy": "Domain owner must choose semantics; new reader accepts historical form through audited adapter before producers require new form",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "changes-3",
+        "contract": "Status API and data coupling",
+        "change": "Inventory API clients/events coupled to DB status name and enum; no actual API schema supplied",
+        "semantic_risk": "Database rename need not rename public contract; unknown enum and changed meaning can break clients",
+        "strategy": "Keep stable API representation via mapping; stage DB migration independently; contract tests include errors and unknown enum behavior",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      }
+    ],
+    "matrix": [
+      {
+        "id": "matrix-1",
+        "producer_version": "Historic v1 without rules_version",
+        "consumer_version": "Existing v1 consumer",
+        "expected_behavior": "Behavior unknown until actual consumer fixture tests; email consumers suppressed during replay",
+        "test_status": "Unverified; planned original historical fixture and side-effect assertions",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "matrix-2",
+        "producer_version": "Historic v1 without rules_version",
+        "consumer_version": "New strict reader expecting field",
+        "expected_behavior": "Likely rejected or semantically incomplete based on stated expectation; exact behavior untested",
+        "test_status": "Unverified; planned absent/null tests; deployment blocked without compatible policy",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "matrix-3",
+        "producer_version": "Historic v1 via proposed adapter",
+        "consumer_version": "New tolerant reader",
+        "expected_behavior": "Accept only if approved legacy-unknown/recovered-version semantics; otherwise quarantine visibly",
+        "test_status": "Unverified; planned golden historical corpus, provenance and business assertions",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "matrix-4",
+        "producer_version": "Proposed new producer with rules_version",
+        "consumer_version": "Old consumer",
+        "expected_behavior": "Forward compatibility unknown: additional-field tolerance and enum handling must be tested",
+        "test_status": "Unverified; planned old-reader tests against new payloads including unknown values",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "matrix-5",
+        "producer_version": "Proposed new producer with rules_version",
+        "consumer_version": "New reader",
+        "expected_behavior": "Validate identifier and semantics; invalid/null fields follow explicit error/quarantine policy",
+        "test_status": "Unverified; planned pairwise consumer contracts and replay tests",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      }
+    ],
+    "retirement": [
+      {
+        "id": "retirement-1",
+        "old_version": "PlanCompleted v1",
+        "usage_evidence": "Historic presence established by case; no producer/client usage metrics or consumer registry supplied",
+        "exit_condition": "Deploy tolerant readers first; verify v1/new payload pairs; then producers; retire active v1 emission only after measured zero use over agreed window, owner notifications and rollback rehearsal",
+        "rollback": "Retain historical decoder/upcaster for replay horizon; rollback producer while readers remain tolerant; do not rewrite history",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "retirement-2",
+        "old_version": "Old reader and status representation",
+        "usage_evidence": "Old instances reportedly running; actual versions, owners and usage absent",
+        "exit_condition": "Inventory reader/client owners and notify through designated contract role (unassigned); separate deprecation date and migration gate require agreement",
+        "rollback": "Keep both representations and compatibility reader during rollback window; removal after DB deletion needs restore rather than code-only rollback",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "runtime-gate",
+      "result": "planned",
+      "evidence_ids": [
+        "proposal"
+      ],
+      "notes": "Unexecuted: obtain representative environment and evidence, rehearse failure and compatibility cases, retain durable traces, review with accountable roles before approval."
+    }
+  ],
+  "open_questions": [
+    "Who owns rules semantics and can historic policy provenance be reconstructed?",
+    "What exact producer/consumer/client versions and schemas exist?",
+    "What deprecation and replay retention windows are required, and who owns notifications?",
+    "What executable pairwise contract tests and historical fixtures can be supplied?"
+  ]
+}

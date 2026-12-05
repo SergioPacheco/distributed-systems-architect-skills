@@ -1,0 +1,227 @@
+{
+  "schema_version": 1,
+  "artifact_type": "manage-architecture-exceptions",
+  "title": "Architecture Exception Register",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "EX-01 is a draft request only. The exact applicable architecture rule and screen operation are unknown; schedule approval supplies no exception or security acceptance.",
+  "context": "Fictional governance-solution case. Version 1 local proposal only; no decisions, authority assignments, stakeholder acceptance, runtime verification or implementation are asserted. Scope: one educational application, two reported validation implementations and a proposed vendor boundary; their precise relationship is unknown. All costs and workload metrics remain unknown. Proposed accountable roles must accept responsibilities before execution. Related local artifacts: assess-boundary-and-team-alignment.md, facilitate-architecture-decision.md, prioritize-architecture-debt.md, communicate-architecture.md, map-business-capabilities.md, coordinate-cross-system-solution.md.",
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Sponsor requests Kafka, microservices, three-week delivery and no additional infrastructure budget."
+    },
+    {
+      "id": "E2",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Four developers maintain one educational application and report frequent shared changes to generation and approval rules; no history is supplied."
+    },
+    {
+      "id": "E3",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Operations reports no team has accepted on-call for a new runtime."
+    },
+    {
+      "id": "E4",
+      "kind": "observation",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Workload, costs and formal decision-rights policy are absent from the case."
+    },
+    {
+      "id": "E5",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Two applications reportedly contain curriculum validation; rule versions, actual duplication and ownership remain unverified."
+    },
+    {
+      "id": "E6",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Vendor integration is proposed; vendor has not accepted an interface or date."
+    },
+    {
+      "id": "E7",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Legacy screen may temporarily call persistence directly; delivery manager approved a milestone schedule, not an architecture exception or security risk."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "Local authored governance proposal; not case evidence",
+      "claim": "Prefer reversible internal contracts initially; all owners, gates, controls and sequencing in this package are proposals awaiting explicit acceptance."
+    }
+  ],
+  "sections": {
+    "requests": [
+      {
+        "rule": "Proposed rule to confirm: UI accesses persistence through application service enforcing policy and transaction boundary",
+        "deviation": "One legacy screen may call persistence directly temporarily; implementation not established",
+        "reason": "Milestone pressure implied, not demonstrated necessity; first estimate service-layer remediation",
+        "scope": "EX-01 limited to one specifically inventoried legacy screen/operation and data set; identifiers unknown, so not eligible for execution",
+        "id": "requests-1",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "rule": "Same proposed rule; validate normative authority before decision",
+        "deviation": "No blanket bypass, new screens or additional operations covered",
+        "reason": "Compare service facade remediation, defer operation, or request limited containment; costs unknown",
+        "scope": "Exclude authorization bypass and uncontrolled data access; exact data sensitivity/security impact require assessment",
+        "id": "requests-2",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      }
+    ],
+    "controls": [
+      {
+        "control": "Proposed: preserve authorization, validation and transaction rules; parameterized access and least privilege; log access without sensitive payloads",
+        "owner": "Proposed maintainer plus security/data reviewer, not assigned",
+        "verification": "Planned code-path review and positive/negative authorization, rule and rollback tests; confirm controls before activation",
+        "expiry": "Proposed expires at earlier of next milestone review or 21 days after any explicit approval; actual calendar date must be recorded before use; no approval exists",
+        "id": "controls-1",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "control": "Proposed monitor unauthorized attempts, rule errors and transaction failures; named support path and stop/disable action required",
+        "owner": "Existing runtime support owner unknown; request identification before activation",
+        "verification": "Planned review of logs/alerts and rehearsed disable path; exit by application-service route and removal of direct persistence access",
+        "expiry": "No automatic renewal; at expiry remove/disable affected operation or obtain new explicit bounded decision; milestone date change does not extend it",
+        "id": "controls-2",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "control": "Preferred exit: implement application service facade; no unrelated refactoring",
+        "owner": "Proposed application maintainer; reviewer and priority unassigned",
+        "verification": "Planned regression and permission tests show original behavior preserved and bypass removed",
+        "expiry": "Review before milestone or any scope/data/permission change; effort and actual date unresolved",
+        "id": "controls-3",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      }
+    ],
+    "decisions": [
+      {
+        "authority": "Architecture exception approver unidentified; formal rights policy absent",
+        "evidence": "E7 records schedule approval only; no architecture-risk acceptance evidence",
+        "decision": "Not decided; request exact rule/screen/data/control/expiry details and authorized reviewer",
+        "status": "Draft request; not approved or implemented",
+        "id": "decisions-1",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "authority": "Security/data risk acceptance authority unidentified",
+        "evidence": "No security assessment or acceptance supplied",
+        "decision": "Do not infer acceptance from delivery manager approval; residual bypass/security impact needs explicit assessment",
+        "status": "Unaccepted risk; gate any deviation use",
+        "id": "decisions-2",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "authority": "Escalation authority unknown; proposed sponsor identify delegate",
+        "evidence": "No documented governance process supplied",
+        "decision": "Propose escalate missing owners or expiry breach to identified authority; do not normalize indefinite exception",
+        "status": "Proposed process only; no escalation performed",
+        "id": "decisions-3",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "review-1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers must validate case claims, ownership and acceptance conditions; no meeting or technical execution has occurred. Structure-only validation is recorded separately in validation report and construction log."
+    },
+    {
+      "id": "review-2",
+      "result": "planned",
+      "evidence_ids": [
+        "E4",
+        "P1"
+      ],
+      "notes": "Obtain missing evidence and record decision/revision rationale before implementing any recommendation; revisit on new workload, rule, ownership or contract evidence."
+    }
+  ],
+  "open_questions": [
+    "Which screen, operation, data and architecture rule are actually affected?",
+    "Who can independently approve architecture exception and residual security/data risk?",
+    "What dated milestone and rollback/disable owner bound the request?"
+  ]
+}

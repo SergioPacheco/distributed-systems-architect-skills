@@ -1,0 +1,4 @@
+interface:
+  display_name: "Architecture Debt and Evolution Roadmap"
+  short_description: "Prioritize architectural debt using observed impact, risk, e"
+  default_prompt: "Use $prioritize-architecture-debt to build a traceable artifact from the supplied project evidence."

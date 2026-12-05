@@ -1,0 +1,4 @@
+interface:
+  display_name: "Cross-System Solution Coordination Plan"
+  short_description: "Coordinate interfaces, dependencies, responsibility and phas"
+  default_prompt: "Use $coordinate-cross-system-solution to build a traceable artifact from the supplied project evidence."

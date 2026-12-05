@@ -1,0 +1,32 @@
+// Illustrative integration asset. Not compiled or executed by this toolkit.
+// Replace the package/import scope with actual application packages and use
+// the ArchUnit/JUnit versions verified for the target build.
+package com.example.architecture;
+
+import com.tngtech.archunit.core.domain.JavaClass;
+import com.tngtech.archunit.core.domain.JavaClasses;
+import com.tngtech.archunit.junit.AnalyzeClasses;
+import com.tngtech.archunit.junit.ArchTest;
+import com.tngtech.archunit.lang.ArchRule;
+import static com.tngtech.archunit.lang.syntax.ArchRuleDefinition.noClasses;
+
+@AnalyzeClasses(packages = "com.example.sgn")
+public class ArchitectureRulesTest {
+    @ArchTest
+    static void importedScopeMustContainPresentationClasses(JavaClasses classes) {
+        boolean foundPresentation = false;
+        for (JavaClass type : classes) {
+            if (type.getPackageName().contains(".presentation")) {
+                foundPresentation = true;
+            }
+        }
+        if (!foundPresentation) {
+            throw new AssertionError("No presentation classes imported; check packages and build outputs");
+        }
+    }
+
+    @ArchTest
+    static final ArchRule presentationMustNotDependOnPersistence =
+        noClasses().that().resideInAPackage("..presentation..")
+            .should().dependOnClassesThat().resideInAPackage("..persistence..");
+}

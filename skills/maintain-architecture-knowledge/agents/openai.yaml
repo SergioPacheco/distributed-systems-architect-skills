@@ -1,0 +1,4 @@
+interface:
+  display_name: "Architecture Knowledge Maintenance Plan"
+  short_description: "Keep diagrams, decisions, dependencies, risks and runbooks a"
+  default_prompt: "Use $maintain-architecture-knowledge to build a traceable artifact from the supplied project evidence."

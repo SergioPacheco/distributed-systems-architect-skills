@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "coordinate-cross-system-solution",
+  "title": "Cross-System Solution Coordination Plan",
+  "sections": [
+    {
+      "id": "boundaries",
+      "title": "Cross-system responsibility",
+      "columns": [
+        "from",
+        "to",
+        "contract",
+        "ownership"
+      ]
+    },
+    {
+      "id": "dependencies",
+      "title": "Delivery dependencies",
+      "columns": [
+        "deliverable",
+        "provider",
+        "consumer",
+        "status"
+      ]
+    },
+    {
+      "id": "cutover",
+      "title": "Integration and cutover",
+      "columns": [
+        "stage",
+        "validation",
+        "failure_owner",
+        "rollback_limit"
+      ]
+    }
+  ]
+}

@@ -47,3 +47,7 @@ Skills do not supply actual production metrics, authoritative business rules, bu
 **Operational outcome verified:** the defined observation period has elapsed, production indicators and business feedback have been reviewed, and remaining risks or follow-up work have owners. A design report cannot claim this stage in advance.
 
 Read [the ten-step workflow](ARCHITECT-WORKFLOW.md), [coverage and gaps](COVERAGE-AND-GAPS.md), and use the [architecture case template](../templates/ARCHITECTURE-CASE.md).
+
+## Cross-cutting responsibilities
+
+Develop team autonomy through explanation, paired review and teach-back, and maintain architecture knowledge as the system changes. Use [the artifact construction guide](ARTIFACT-CONSTRUCTION.md) for concrete handover, freshness, drift and ownership records.

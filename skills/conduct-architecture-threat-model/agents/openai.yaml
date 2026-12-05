@@ -1,0 +1,4 @@
+interface:
+  display_name: "Architecture Threat Model"
+  short_description: "Construct an evidence-based threat model with assets, data f"
+  default_prompt: "Use $conduct-architecture-threat-model to build a traceable artifact from the supplied project evidence."

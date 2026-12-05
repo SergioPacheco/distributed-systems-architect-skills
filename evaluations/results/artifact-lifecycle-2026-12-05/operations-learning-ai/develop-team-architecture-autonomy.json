@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "artifact_type": "develop-team-architecture-autonomy",
+  "title": "Recovery Autonomy and Teach-Back Plan",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Recovery understanding is reportedly concentrated in one engineer. No training, competence demonstration, ownership acceptance or production permission transfer has occurred.",
+  "context": "Fictional AI teaching-plan pilot. Scope is local artifact construction only. No provider calls, application inspection, recovery rehearsal, training or stakeholder contact. Proposed accountable roles require confirmation; dates remain unresolved. Version 1; retain revision history when evidence changes.",
+  "evidence": [
+    {
+      "id": "C1",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "Pilot proposed for AI teaching-plan generation; availability/usability targets, baseline and production observation window are absent."
+    },
+    {
+      "id": "C2",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "One demo returned readable text; no pedagogy specialist evaluated it. Team suggests model self-rating proves quality."
+    },
+    {
+      "id": "C3",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "Model, prompt and rule versions, privacy-safe test set and costs are not supplied."
+    },
+    {
+      "id": "C4",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "Tabletop scenario: worker stops after model accepts a call. This is not a real incident; no incident timeline or production telemetry is supplied."
+    },
+    {
+      "id": "C5",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "One engineer reportedly understands recovery; no training or ownership handover has occurred."
+    },
+    {
+      "id": "C6",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "Old architecture document states notifications occur after commit; actual current code and deployment have not been inspected."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "This planning exercise",
+      "claim": "All procedures, roles and gates below are proposed; no runtime test, training, stakeholder approval or production operation was executed."
+    }
+  ],
+  "sections": {
+    "outcomes": [
+      {
+        "id": "O1",
+        "responsibility": "Diagnose an ambiguous model call and recommend safe recovery",
+        "current_dependency": "One engineer reportedly understands recovery; this claim does not prove competence or establish a sole owner.",
+        "learning_outcome": "Learners explain local versus provider state, identify missing evidence, justify retry/hold/escalate and discuss duplicate-cost risk.",
+        "owner": "Proposed team lead accountable for arranging learning; recovery engineer proposed mentor; neither assignment confirmed.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "O2",
+        "responsibility": "Review AI quality and maintenance decisions",
+        "current_dependency": "No pedagogy review or ownership handover has occurred.",
+        "learning_outcome": "Learners distinguish readability from human-evaluated usefulness, identify missing baseline/versions and challenge stale notification claims.",
+        "owner": "Proposed evaluation lead with pedagogy and document reviewers; appointments unresolved.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      }
+    ],
+    "practice": [
+      {
+        "id": "E1",
+        "exercise": "Decision walkthrough followed by paired tabletop with ambiguous provider completion branches",
+        "artifact": "Incident-learning tabletop JSON/Markdown in this output set; recovery runbook still to be authored against actual implementation.",
+        "success_evidence": "Planned assessor checklist: learner reconstructs hypothetical sequence, states unknowns, explains duplication boundaries and selects evidence-based next action. Record errors, prompting and unobserved skills; no attendance or pass is claimed.",
+        "access_boundary": "Discussion and synthetic examples only. No provider/application/production access; training does not grant permissions.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "E2",
+        "exercise": "Independent teach-back: second learner leads a fresh stop-after-acceptance variant; mentor observes without supplying answers",
+        "artifact": "Proposed annotated decision tree, escalation contacts by role and versioned runbook; actual contacts not supplied.",
+        "success_evidence": "Planned evidence: learner explanation and assessor notes against agreed criteria; failed/partial criteria lead to revised instruction and another exercise, never assumed success.",
+        "access_boundary": "Recovery execution must later use an authorized controlled environment; not part of this artifact construction.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "E3",
+        "exercise": "Paired review of a sample teaching-plan evaluation and document drift claim",
+        "artifact": "AI evaluation protocol and maintenance plan in this output set; use synthetic example only.",
+        "success_evidence": "Planned demonstration: separates supplied claims/proposals, demands pedagogy review and baseline comparison, and refuses to mark old document current without source evidence.",
+        "access_boundary": "No real student data or live model requests.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      }
+    ],
+    "handover": [
+      {
+        "id": "H1",
+        "task": "Accept primary and backup recovery/runbook responsibility with escalation route",
+        "new_owner": "Unassigned; proposed team lead to nominate willing primary and backup.",
+        "acceptance_evidence": "None supplied. Require explicit acceptance, agreed responsibilities, access review and recorded teach-back limitations; mentor remains available until accepted handover.",
+        "followup": "Propose review after first authorized exercise and first substantive recovery change; date unresolved.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "H2",
+        "task": "Own evaluation protocol and document freshness checks",
+        "new_owner": "Unassigned; proposed evaluation and document owners require confirmation.",
+        "acceptance_evidence": "None supplied; capture review acceptance and follow-up tasks separately from attendance.",
+        "followup": "Propose follow-up after first human evaluation and every model/prompt/rule or worker-boundary change; revisit any unobserved ability.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "V1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers must assess the proposed procedure and supply the domain evidence specified in rows. Local schema validation is not this check and does not establish approval or successful execution."
+    }
+  ],
+  "open_questions": [
+    "Who will mentor, assess, learn and explicitly accept primary/backup responsibility?",
+    "What success rubric and schedule will participants agree?",
+    "Which abilities remain unobserved after each future exercise, and who can authorize later controlled execution?"
+  ]
+}

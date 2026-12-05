@@ -1,0 +1,4 @@
+interface:
+  display_name: "Architecture Knowledge Transfer Plan"
+  short_description: "Build team autonomy through explanation, paired decisions, o"
+  default_prompt: "Use $develop-team-architecture-autonomy to build a traceable artifact from the supplied project evidence."

@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "artifact_type": "design-deployment-and-connectivity",
+  "title": "Deployment and Connectivity Design",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Separate worker is a proposal; identity, topology, readiness and capacity must be established before deployment.",
+  "context": "Fictional plan-service review. Supplied proposal is evidence of intent, not observed runtime behavior. Only local artifact construction is authorized. No approvals, runtime measurements or application test results exist. Named roles below are proposed responsibilities, not assigned owners.",
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Browser supplies course and teacher IDs; proposal checks login but does not state object-level authorization."
+    },
+    {
+      "id": "E2",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Proposal sends full prompts externally and logs them generally. Classification and provider retention terms are unavailable."
+    },
+    {
+      "id": "E3",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Generated content may contain HTML and administrative tool instructions; no tool access is authorized."
+    },
+    {
+      "id": "E4",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Java/Jakarta presentation, application and persistence packages exist conceptually; exact names, source, classes, versions and build are unavailable."
+    },
+    {
+      "id": "E5",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Platform proposes separate worker, PostgreSQL and external HTTPS; topology, credentials, capacity and readiness evidence are absent."
+    },
+    {
+      "id": "E6",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Only local artifact scripts and fixture data may execute; no Java, database, network or provider tests may run."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "This review artifact; not stakeholder approval",
+      "claim": "Controls, roles, gates and tests below are proposed; role nominees and authority remain unconfirmed."
+    }
+  ],
+  "sections": {
+    "units": [
+      {
+        "id": "units-R1",
+        "unit": "Java/Jakarta web application",
+        "environment": "Target nonproduction first; no deployed environment supplied",
+        "dependencies": "Browser ingress; application/persistence packages; PostgreSQL relationship to web app to confirm",
+        "failure_domain": "Process/node/zone placement unknown; web/worker separation may isolate process failures but shared DB/provider remain dependencies.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "units-R2",
+        "unit": "Separate worker process (platform proposal)",
+        "environment": "Target nonproduction experiment, then gated staged rollout",
+        "dependencies": "PostgreSQL and external HTTPS model; job handoff mechanism not specified",
+        "failure_domain": "Proposed independent process and bounded concurrency; host/zone/failure-domain independence unverified.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "units-R3",
+        "unit": "PostgreSQL and external provider",
+        "environment": "Actual database placement and provider region unknown",
+        "dependencies": "Database schema/driver/version and provider endpoint unavailable",
+        "failure_domain": "Shared database and provider outage risks; redundancy and recovery capabilities unknown.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      }
+    ],
+    "connectivity": [
+      {
+        "id": "connectivity-R1",
+        "from": "Browser",
+        "to": "Web presentation",
+        "protocol": "Proposed HTTPS 443; actual ingress/DNS/certificate configuration unknown",
+        "identity_and_controls": "Authenticate server/session; anti-CSRF and actor/resource checks to verify; no direct DB/worker administrative exposure.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "connectivity-R2",
+        "from": "Worker; web if confirmed necessary",
+        "to": "PostgreSQL",
+        "protocol": "PostgreSQL protocol with TLS proposed; host/port must be discovered, not assumed deployed",
+        "identity_and_controls": "Separate least-privilege identities, restricted source destinations, certificate verification and managed secrets; rotation and pool refresh tests planned.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "connectivity-R3",
+        "from": "Worker",
+        "to": "External model endpoint",
+        "protocol": "HTTPS 443 proposed; DNS, proxy and endpoint allowlist unresolved",
+        "identity_and_controls": "Validate certificates, use scoped provider secret; default-deny other egress; no administrative tool access; redact outbound payload.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "connectivity-R4",
+        "from": "Web application",
+        "to": "Worker job handoff",
+        "protocol": "Mechanism unresolved: document contract before choosing database polling or another transport",
+        "identity_and_controls": "No invented queue or open inbound worker port; require authenticated publisher/consumer and replay/idempotency design.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      }
+    ],
+    "readiness": [
+      {
+        "id": "readiness-R1",
+        "condition": "Provider outage or timeout",
+        "behavior": "Proposed bounded timeout/retry with backoff and retry budget; expose delayed/failure status; do not retry permanent authorization failures",
+        "verification": "Planned synthetic timeout/rate-limit tests later; resource limits need measured workload and service objective",
+        "owner": "Platform/application nominees; ownership unresolved",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "readiness-R2",
+        "condition": "Database inaccessible or credentials rotate",
+        "behavior": "Separate process liveness from ability to accept/process jobs; fail safe and avoid claiming business readiness when dependencies fail",
+        "verification": "Planned DB outage, DNS/TLS rejection and credential rotation tests later; no network or DB tests executed",
+        "owner": "Platform nominee; ownership unresolved",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "readiness-R3",
+        "condition": "Load spike or rollout incompatibility",
+        "behavior": "Proposed bounded worker concurrency/connection pool and queue/backlog limits derived from load experiment; expand-compatible schema before worker enablement",
+        "verification": "Planned capacity/recovery experiment; record throughput, memory, DB connections and recovery objective before selecting sizes",
+        "owner": "Platform/application nominees; ownership unresolved",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "readiness-R4",
+        "condition": "Bad configuration or worker release",
+        "behavior": "Proposed feature flag disables new dispatch; drain/stop safely and restore prior compatible binary/configuration; external calls already sent cannot be recalled",
+        "verification": "Planned staged rollback and in-flight job recovery rehearsal; no readiness evidence exists",
+        "owner": "Release owner nominee; identity unresolved",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "C1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1",
+        "E6"
+      ],
+      "notes": "Inspect actual topology/configuration later under separate authority."
+    },
+    {
+      "id": "C2",
+      "result": "planned",
+      "evidence_ids": [
+        "P1",
+        "E6"
+      ],
+      "notes": "Run nonproduction connectivity, rotation, failure and load tests only after scope authorization."
+    }
+  ],
+  "open_questions": [
+    "What are actual hosts, trust zones, endpoints, DNS, certificates and ports?",
+    "Who owns secrets, rotation, release and rollback?",
+    "What are traffic, latency, recovery objectives and provider quotas?",
+    "What durable handoff and worker recovery contract is proposed?"
+  ]
+}

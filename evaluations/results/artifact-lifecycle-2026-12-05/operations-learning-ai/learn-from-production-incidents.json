@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "artifact_type": "learn-from-production-incidents",
+  "title": "Worker Recovery Incident-Learning Tabletop",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "This is a planned tabletop about an ambiguous external-call outcome, not a production postmortem. No actual impact, recovery or successful rehearsal is claimed.",
+  "context": "Fictional AI teaching-plan pilot. Scope is local artifact construction only. No provider calls, application inspection, recovery rehearsal, training or stakeholder contact. Proposed accountable roles require confirmation; dates remain unresolved. Version 1; retain revision history when evidence changes.",
+  "evidence": [
+    {
+      "id": "C1",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "Pilot proposed for AI teaching-plan generation; availability/usability targets, baseline and production observation window are absent."
+    },
+    {
+      "id": "C2",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "One demo returned readable text; no pedagogy specialist evaluated it. Team suggests model self-rating proves quality."
+    },
+    {
+      "id": "C3",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "Model, prompt and rule versions, privacy-safe test set and costs are not supplied."
+    },
+    {
+      "id": "C4",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "Tabletop scenario: worker stops after model accepts a call. This is not a real incident; no incident timeline or production telemetry is supplied."
+    },
+    {
+      "id": "C5",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "One engineer reportedly understands recovery; no training or ownership handover has occurred."
+    },
+    {
+      "id": "C6",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "Old architecture document states notifications occur after commit; actual current code and deployment have not been inspected."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "This planning exercise",
+      "claim": "All procedures, roles and gates below are proposed; no runtime test, training, stakeholder approval or production operation was executed."
+    }
+  ],
+  "sections": {
+    "timeline": [
+      {
+        "id": "L1",
+        "time": "Scenario order only, no timestamp",
+        "event": "Model accepts a call before the worker stops.",
+        "evidence_status": "Supplied hypothetical event; not measured telemetry.",
+        "user_impact": "No observed users affected; possible delayed or duplicate teaching-plan result is a hypothesis.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "L2",
+        "time": "After hypothetical stop; detection and recovery times unknown",
+        "event": "Discuss whether provider work completed and whether a result was persisted; neither is supplied.",
+        "evidence_status": "Open tabletop branch, not an actual event.",
+        "user_impact": "Unknown; do not invent duration, affected count, detection or successful recovery.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      }
+    ],
+    "factors": [
+      {
+        "id": "F1",
+        "factor": "Ambiguous external-call completion",
+        "mechanism": "A local worker stop cannot prove provider rejection; blind retry may duplicate external work and cost.",
+        "uncertainty": "Provider idempotency, lookup and billing behavior unknown; this is a risk hypothesis, not a root cause.",
+        "defense": "Propose durable request identity, provider status reconciliation and bounded retry decisions; do not equate local commit with atomic external effect.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "F2",
+        "factor": "Recovery knowledge concentration",
+        "mechanism": "Reported single-engineer understanding may delay safe diagnosis and escalation.",
+        "uncertainty": "Competence has not been assessed; no training evidence exists.",
+        "defense": "Propose paired walkthrough and teach-back with accepted runbook ownership.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "F3",
+        "factor": "Unverified notification assumption",
+        "mechanism": "Old after-commit wording may obscure the boundary between local state, provider effect and notification delivery.",
+        "uncertainty": "Code, deployment, alerts and existing defenses uninspected; cannot say why a real defense failed.",
+        "defense": "Inspect authorized versioned evidence later; document ordering and notification retry/deduplication assumptions separately.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "M1",
+        "action": "P0 mitigation plan: preserve request ID and investigate provider outcome before retrying ambiguous calls.",
+        "owner": "Proposed recovery lead; not assigned.",
+        "verification": "Planned tabletop branches: provider completed, still running, failed, or unknowable. Require evidence supporting retry/hold/escalate and cost implications.",
+        "status": "Proposed; not rehearsed; due date unresolved before pilot.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "M2",
+        "action": "P1 prevention: specify reconciliation, duplicate handling, alert and runbook tests; link findings to design decisions and risk register.",
+        "owner": "Proposed worker owner with operations reviewer; confirmation unresolved.",
+        "verification": "Planned controlled tests must demonstrate no duplicate visible effect or explain bounded residual risk; record actual evidence before closure.",
+        "status": "Proposed; no tests executed; schedule after authorized design review.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "M3",
+        "action": "P1 learning: facilitator records hypotheses, unresolved evidence and teach-back observations without attributing blame.",
+        "owner": "Proposed facilitator and team lead; not assigned.",
+        "verification": "Retain scenario record separately from future incident timelines; update autonomy and document maintenance plans with accepted actions.",
+        "status": "Proposed; dates and participants unresolved.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "V1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers must assess the proposed procedure and supply the domain evidence specified in rows. Local schema validation is not this check and does not establish approval or successful execution."
+    }
+  ],
+  "open_questions": [
+    "What telemetry and provider request semantics would resolve ambiguous outcomes?",
+    "Who owns recovery, escalation and the runbook?",
+    "What authorized environment and date could support a future controlled recovery rehearsal?"
+  ]
+}

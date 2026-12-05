@@ -1,0 +1,4 @@
+interface:
+  display_name: "Incident Learning and Architecture Actions"
+  short_description: "Turn an incident into an evidence-based timeline, contributi"
+  default_prompt: "Use $learn-from-production-incidents to build a traceable artifact from the supplied project evidence."

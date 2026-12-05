@@ -97,7 +97,8 @@ def validate(root):
                 fail(f"Original content hash mismatch: {item['path']}")
         except (OSError, ValueError, KeyError) as exc:
             fail(f'Original provenance: {exc}')
-    actual_files = {str(p.relative_to(root)) for p in (root / 'skills').rglob('*') if p.is_file()}
+    actual_files = {str(p.relative_to(root)) for p in (root / 'skills').rglob('*')
+                    if p.is_file() and '__pycache__' not in p.parts}
     if tracked != actual_files:
         fail('Skill file inventory and provenance differ')
     for skill in skills:

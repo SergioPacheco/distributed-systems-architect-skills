@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "artifact_type": "coordinate-cross-system-solution",
+  "title": "Cross-System Solution Coordination Plan",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Proposed coordination plan with unaccepted vendor dependency. No cutover date or shared transaction is assumed; the three-week request is not an integration commitment.",
+  "context": "Fictional governance-solution case. Version 1 local proposal only; no decisions, authority assignments, stakeholder acceptance, runtime verification or implementation are asserted. Scope: one educational application, two reported validation implementations and a proposed vendor boundary; their precise relationship is unknown. All costs and workload metrics remain unknown. Proposed accountable roles must accept responsibilities before execution. Related local artifacts: assess-boundary-and-team-alignment.md, facilitate-architecture-decision.md, prioritize-architecture-debt.md, communicate-architecture.md, manage-architecture-exceptions.md, map-business-capabilities.md.",
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Sponsor requests Kafka, microservices, three-week delivery and no additional infrastructure budget."
+    },
+    {
+      "id": "E2",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Four developers maintain one educational application and report frequent shared changes to generation and approval rules; no history is supplied."
+    },
+    {
+      "id": "E3",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Operations reports no team has accepted on-call for a new runtime."
+    },
+    {
+      "id": "E4",
+      "kind": "observation",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Workload, costs and formal decision-rights policy are absent from the case."
+    },
+    {
+      "id": "E5",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Two applications reportedly contain curriculum validation; rule versions, actual duplication and ownership remain unverified."
+    },
+    {
+      "id": "E6",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Vendor integration is proposed; vendor has not accepted an interface or date."
+    },
+    {
+      "id": "E7",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Legacy screen may temporarily call persistence directly; delivery manager approved a milestone schedule, not an architecture exception or security risk."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "Local authored governance proposal; not case evidence",
+      "claim": "Prefer reversible internal contracts initially; all owners, gates, controls and sequencing in this package are proposals awaiting explicit acceptance."
+    }
+  ],
+  "sections": {
+    "boundaries": [
+      {
+        "from": "Generation capability",
+        "to": "Approval capability in existing application",
+        "contract": "Propose application service contract; exact operation and rule versions unknown",
+        "ownership": "Propose maintainers review technical interface and process steward own rules; existing runtime support unresolved",
+        "id": "boundaries-1",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "from": "Reported validation application A",
+        "to": "Reported validation application B",
+        "contract": "No exchange established; first compare rule versions and equivalence, then decide coexistence or contract",
+        "ownership": "Each application owner unknown; do not designate one authoritative without evidence",
+        "id": "boundaries-2",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "from": "Educational application; relationship to vendor unconfirmed",
+        "to": "Vendor service proposed",
+        "contract": "Draft versioned interface needed: payload/schema, authorization and identity propagation, timeouts, idempotency, error semantics and compatibility",
+        "ownership": "Propose internal adapter owner, vendor interface owner and support escalation; none accepted. Local commit cannot prove vendor effect; reconciliation required",
+        "id": "boundaries-3",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      }
+    ],
+    "dependencies": [
+      {
+        "deliverable": "Minimum internal feature scope and representative rule scenarios",
+        "provider": "Proposed sponsor/process owners",
+        "consumer": "Four existing maintainers",
+        "status": "Requested three weeks only; scope and capacity not accepted; no dated baseline",
+        "id": "dependencies-1",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "deliverable": "Rule catalogs, effective versions and ownership for both applications",
+        "provider": "Unidentified application representatives",
+        "consumer": "Proposed rule steward/decision facilitator",
+        "status": "Unverified; discovery prerequisite to any consolidation; no agreed delivery date",
+        "id": "dependencies-2",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "deliverable": "Versioned vendor contract, test endpoint, security review, support and date acceptance",
+        "provider": "Vendor plus proposed integration owner",
+        "consumer": "Application maintainers and runtime support owner",
+        "status": "Interface/date unaccepted; version unknown; block integrated release commitment",
+        "id": "dependencies-3",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "deliverable": "Support acceptance, operational design and total cost assessment if extracting",
+        "provider": "Proposed runtime owner and budget authority",
+        "consumer": "Any proposed microservice/Kafka rollout",
+        "status": "No on-call accepted; workload/cost unknown; no date commitment",
+        "id": "dependencies-4",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "deliverable": "EX-01 disposition if deviation still required",
+        "provider": "Unidentified architecture and security authorities",
+        "consumer": "Legacy screen delivery",
+        "status": "Schedule approval only; request not approved; gate deviation independently of milestone",
+        "id": "dependencies-5",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      }
+    ],
+    "cutover": [
+      {
+        "stage": "Discovery and contract preparation; no runtime operations",
+        "validation": "Planned: agree required business flow, data authority, rule versions, authentication context and contract compatibility",
+        "failure_owner": "Proposed integration lead; owner not accepted",
+        "rollback_limit": "No external effects at this stage; return to existing workflow if unresolved",
+        "id": "cutover-1",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "stage": "Conditional rehearsal in separately authorized test environment",
+        "validation": "Planned: timeout/retry/duplicate/partial-failure cases, denied access, version mismatch and reconciliation of application records with vendor outcomes",
+        "failure_owner": "Proposed internal adapter owner plus vendor support; acceptance required",
+        "rollback_limit": "Disabling calls cannot undo vendor side effects; agree compensation and ambiguous-outcome handling before rehearsal",
+        "id": "cutover-2",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "stage": "Compatible internal release before enabling vendor exchange",
+        "validation": "Planned: backward-compatible adapter behind disabled control; retain existing behavior and verify rollback compatibility",
+        "failure_owner": "Proposed existing runtime owner, unidentified",
+        "rollback_limit": "Binary rollback may not undo schema/data changes; avoid destructive changes until separate migration decision",
+        "id": "cutover-3",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "stage": "Conditional enablement/cutover; no date promised",
+        "validation": "Planned: contract acceptance, support signoff, completed rehearsal, reconciled outcomes and explicit go/no-go authority",
+        "failure_owner": "Proposed named cutover coordinator plus vendor incident contact; absent now",
+        "rollback_limit": "Stop new submissions on failure; reconcile in-flight/unknown outcomes before retry. Vendor effects may require compensation, not local rollback",
+        "id": "cutover-4",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "stage": "Post-cutover review if later authorized",
+        "validation": "Planned compare agreed business outcomes and rule versions; record failures and unresolved reconciliation",
+        "failure_owner": "Proposed application/process owners and vendor support",
+        "rollback_limit": "Retain audit/reconciliation evidence; no automatic deletion or irreversible consolidation",
+        "id": "cutover-5",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "review-1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers must validate case claims, ownership and acceptance conditions; no meeting or technical execution has occurred. Structure-only validation is recorded separately in validation report and construction log."
+    },
+    {
+      "id": "review-2",
+      "result": "planned",
+      "evidence_ids": [
+        "E4",
+        "P1"
+      ],
+      "notes": "Obtain missing evidence and record decision/revision rationale before implementing any recommendation; revisit on new workload, rule, ownership or contract evidence."
+    }
+  ],
+  "open_questions": [
+    "What exact end-to-end business flow includes the vendor, if any?",
+    "Who accepts each interface version, support escalation and cutover decision?",
+    "What are vendor retry, idempotency, compensation and reconciliation capabilities?"
+  ]
+}

@@ -1,0 +1,183 @@
+{
+  "scope": "Artifact assembly and structural validation only; cross-document design consistency and evidence authenticity are not verified.",
+  "strict": false,
+  "missing_artifact_types": [],
+  "artifacts": [
+    {
+      "artifact_type": "assess-boundary-and-team-alignment",
+      "source_file": "assess-boundary-and-team-alignment.json",
+      "source_sha256": "40f20d4e8616e17d1b76fd279203da2be0d297a45f1fa487e6b25c5d63f42bd5",
+      "document": "assess-boundary-and-team-alignment.md",
+      "status": "proposed",
+      "fictional": true
+    },
+    {
+      "artifact_type": "assess-data-exposure",
+      "source_file": "assess-data-exposure.json",
+      "source_sha256": "ba1bf2a4c3cb85fcccaca78bcbed0a23f2ec8239934a6006b6b38bc420696181",
+      "document": "assess-data-exposure.md",
+      "status": "proposed",
+      "fictional": true
+    },
+    {
+      "artifact_type": "assess-event-ordering-and-replay",
+      "source_file": "assess-event-ordering-and-replay.json",
+      "source_sha256": "a99e0ce436483cfa93f79fd31e16a31824dfd58cc20b0f00a437714d5fbbc5e1",
+      "document": "assess-event-ordering-and-replay.md",
+      "status": "proposed",
+      "fictional": true
+    },
+    {
+      "artifact_type": "communicate-architecture",
+      "source_file": "communicate-architecture.json",
+      "source_sha256": "1365f557aafe2f90329665b4b14c54098b5b5329d749bc668919e7b19dfccc35",
+      "document": "communicate-architecture.md",
+      "status": "proposed",
+      "fictional": true
+    },
+    {
+      "artifact_type": "conduct-architecture-threat-model",
+      "source_file": "conduct-architecture-threat-model.json",
+      "source_sha256": "7684f0917e99094558961bdc66b5547d949b3419c1f078c942f59c76d4107e56",
+      "document": "conduct-architecture-threat-model.md",
+      "status": "proposed",
+      "fictional": true
+    },
+    {
+      "artifact_type": "coordinate-cross-system-solution",
+      "source_file": "coordinate-cross-system-solution.json",
+      "source_sha256": "eab0f03ced49f6ca9ce6f47363e60ae55ddc1775033682d881aa38af2e7f6ad9",
+      "document": "coordinate-cross-system-solution.md",
+      "status": "proposed",
+      "fictional": true
+    },
+    {
+      "artifact_type": "design-deployment-and-connectivity",
+      "source_file": "design-deployment-and-connectivity.json",
+      "source_sha256": "5be5dbd8913fa3695989c7e82ccebca0a9bb3f3cd16e90697685c53501686689",
+      "document": "design-deployment-and-connectivity.md",
+      "status": "proposed",
+      "fictional": true
+    },
+    {
+      "artifact_type": "design-reliable-event-publication",
+      "source_file": "design-reliable-event-publication.json",
+      "source_sha256": "366026af326129c3e0a9b51cac120c37701317cf0a44011be8bed05c222e7317",
+      "document": "design-reliable-event-publication.md",
+      "status": "proposed",
+      "fictional": true
+    },
+    {
+      "artifact_type": "design-worker-recovery",
+      "source_file": "design-worker-recovery.json",
+      "source_sha256": "0deef2c91001a13681404b789d50601bdf41e905c2807572215074cc9666d5c1",
+      "document": "design-worker-recovery.md",
+      "status": "proposed",
+      "fictional": true
+    },
+    {
+      "artifact_type": "develop-team-architecture-autonomy",
+      "source_file": "develop-team-architecture-autonomy.json",
+      "source_sha256": "58a5e81637faf1319ba66171df44ef1ea845d7a9c14b5035b995da8abc7e6017",
+      "document": "develop-team-architecture-autonomy.md",
+      "status": "proposed",
+      "fictional": true
+    },
+    {
+      "artifact_type": "evaluate-ai-system-quality",
+      "source_file": "evaluate-ai-system-quality.json",
+      "source_sha256": "a44bd71cc8a44c484d6e0d48edfc970bcf4669263a57f60cc27509e85e3425f3",
+      "document": "evaluate-ai-system-quality.md",
+      "status": "proposed",
+      "fictional": true
+    },
+    {
+      "artifact_type": "evolve-api-and-event-contracts",
+      "source_file": "evolve-api-and-event-contracts.json",
+      "source_sha256": "c543ed4aa99821ef93acb687bbf113b72e87f93e3128a403a2c694c691b34daf",
+      "document": "evolve-api-and-event-contracts.md",
+      "status": "proposed",
+      "fictional": true
+    },
+    {
+      "artifact_type": "facilitate-architecture-decision",
+      "source_file": "facilitate-architecture-decision.json",
+      "source_sha256": "f180cc382dd6f099129939a380ad6631fec81901fcfddcc866152df776db5364",
+      "document": "facilitate-architecture-decision.md",
+      "status": "proposed",
+      "fictional": true
+    },
+    {
+      "artifact_type": "guide-architecture-implementation",
+      "source_file": "guide-architecture-implementation.json",
+      "source_sha256": "7c44d75476352d584942e1a2bafc90a36bb5a5968f715c262145706c4a744690",
+      "document": "guide-architecture-implementation.md",
+      "status": "proposed",
+      "fictional": true
+    },
+    {
+      "artifact_type": "learn-from-production-incidents",
+      "source_file": "learn-from-production-incidents.json",
+      "source_sha256": "b2bfe27bc542b783c6ecf530a3bb36d75d3860c45ca7a4e307e4576842f0d24c",
+      "document": "learn-from-production-incidents.md",
+      "status": "proposed",
+      "fictional": true
+    },
+    {
+      "artifact_type": "maintain-architecture-knowledge",
+      "source_file": "maintain-architecture-knowledge.json",
+      "source_sha256": "ba8c1eb5d937b6f601ea60d0d5d2156e23502479c8f8fe4b1fe392996a0d32ca",
+      "document": "maintain-architecture-knowledge.md",
+      "status": "proposed",
+      "fictional": true
+    },
+    {
+      "artifact_type": "manage-architecture-exceptions",
+      "source_file": "manage-architecture-exceptions.json",
+      "source_sha256": "68c6275b70902da95849dd957ab3f67e95a70fe757764973b0986e7d7ab9502f",
+      "document": "manage-architecture-exceptions.md",
+      "status": "proposed",
+      "fictional": true
+    },
+    {
+      "artifact_type": "map-business-capabilities",
+      "source_file": "map-business-capabilities.json",
+      "source_sha256": "e712864f25b570b5917fba3ecb70f1dba530ec0f6e848b4a89a9115ebcbd3f32",
+      "document": "map-business-capabilities.md",
+      "status": "proposed",
+      "fictional": true
+    },
+    {
+      "artifact_type": "plan-data-migration-and-reconciliation",
+      "source_file": "plan-data-migration-and-reconciliation.json",
+      "source_sha256": "d171e2315c4e245941383e4146f3bf0a1e81ce57fed604c2228d50949e5b6a05",
+      "document": "plan-data-migration-and-reconciliation.md",
+      "status": "proposed",
+      "fictional": true
+    },
+    {
+      "artifact_type": "prioritize-architecture-debt",
+      "source_file": "prioritize-architecture-debt.json",
+      "source_sha256": "f10936b38b9a0a3e6291d8af16e87a061f8a181dc516037cacaaf2bc5b21b927",
+      "document": "prioritize-architecture-debt.md",
+      "status": "proposed",
+      "fictional": true
+    },
+    {
+      "artifact_type": "review-architecture-outcomes",
+      "source_file": "review-architecture-outcomes.json",
+      "source_sha256": "16abdc618d0bc822e5be06eb09223b334088dadca6cd444daac1963e72ae4d54",
+      "document": "review-architecture-outcomes.md",
+      "status": "proposed",
+      "fictional": true
+    },
+    {
+      "artifact_type": "verify-java-architecture-rules",
+      "source_file": "verify-java-architecture-rules.json",
+      "source_sha256": "c71775d89346334192a5edf1ab7f6c6f4ca3878389ee06507e16d3a12e892142",
+      "document": "verify-java-architecture-rules.md",
+      "status": "proposed",
+      "fictional": true
+    }
+  ]
+}

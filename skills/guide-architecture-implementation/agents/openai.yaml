@@ -1,0 +1,4 @@
+interface:
+  display_name: "Architecture Implementation and Conformance Plan"
+  short_description: "Translate agreed design into staged work, acceptance evidenc"
+  default_prompt: "Use $guide-architecture-implementation to build a traceable artifact from the supplied project evidence."

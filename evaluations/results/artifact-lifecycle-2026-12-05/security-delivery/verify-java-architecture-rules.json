@@ -1,0 +1,256 @@
+{
+  "schema_version": 1,
+  "artifact_type": "verify-java-architecture-rules",
+  "title": "Java Architecture Rule Verification Plan",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Conditional static conformance plan with explicit import and non-vacuity requirements; execution blocked by absent source/build evidence and exercise scope.",
+  "context": "Fictional plan-service review. Supplied proposal is evidence of intent, not observed runtime behavior. Only local artifact construction is authorized. No approvals, runtime measurements or application test results exist. Named roles below are proposed responsibilities, not assigned owners.",
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Browser supplies course and teacher IDs; proposal checks login but does not state object-level authorization."
+    },
+    {
+      "id": "E2",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Proposal sends full prompts externally and logs them generally. Classification and provider retention terms are unavailable."
+    },
+    {
+      "id": "E3",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Generated content may contain HTML and administrative tool instructions; no tool access is authorized."
+    },
+    {
+      "id": "E4",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Java/Jakarta presentation, application and persistence packages exist conceptually; exact names, source, classes, versions and build are unavailable."
+    },
+    {
+      "id": "E5",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Platform proposes separate worker, PostgreSQL and external HTTPS; topology, credentials, capacity and readiness evidence are absent."
+    },
+    {
+      "id": "E6",
+      "kind": "claim",
+      "source": "security-delivery.md (fictional case supplied for this exercise)",
+      "claim": "Only local artifact scripts and fixture data may execute; no Java, database, network or provider tests may run."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "This review artifact; not stakeholder approval",
+      "claim": "Controls, roles, gates and tests below are proposed; role nominees and authority remain unconfirmed."
+    }
+  ],
+  "sections": {
+    "rules": [
+      {
+        "id": "rules-R1",
+        "rule_id": "J1",
+        "invariant": "Proposed: presentation classes do not depend directly on persistence; application mediates use cases",
+        "scope": "Resolve actual production package roots from source/build first. Import compiled production output for all relevant modules; exclude only documented test/fixture/generated roots, separately inventory generated application code. Exact patterns not supplied.",
+        "verification": "Before rule, assert total production imported classes > 0 and presentation/application/persistence sets each > 0; assert representative known class from each after discovery. Fail if any relevant set empty. Record imported names/counts and revision. Then check forbidden dependencies.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "rules-R2",
+        "rule_id": "J2",
+        "invariant": "Proposed: persistence does not depend on presentation or application; application does not depend on presentation",
+        "scope": "Same explicitly enumerated production module output and actual roots as J1; dependency targets include cross-module classes, not only a single package sample",
+        "verification": "Assert source and target layer populations and expected module coverage nonzero; reject cycles among the three layers. Reflection/framework injection may evade static analysis; review separately.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "rules-R3",
+        "rule_id": "J3",
+        "invariant": "Proposed: code with provider interaction cannot depend on administrative execution adapters",
+        "scope": "Identify actual provider and admin capability packages/classes from code and build before writing selectors; no actual names exist in evidence",
+        "verification": "Assert provider relevant set nonempty; absence of admin package is documented capability-review evidence, never manufactured nonempty count. If selector-based forbidden-dependency rule has no targets, explicitly report not applicable/inconclusive and review external execution paths. Static test cannot prove no runtime tool execution.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "rules-R4",
+        "rule_id": "L1",
+        "invariant": "Runtime object authorization and transaction atomicity are outside static rule guarantees",
+        "scope": "Application endpoints, worker execution and DB transaction integration tests are future separately scoped work",
+        "verification": "Authorization tests cover identity/resource/action/revocation; DB tests cover commit/rollback/crash and duplicate effects. Annotation or bytecode dependencies do not prove runtime authorization, proxy interception or distributed atomicity.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      }
+    ],
+    "fixtures": [
+      {
+        "id": "fixtures-R1",
+        "rule_id": "J1",
+        "conforming": "Planned fixture: synthetic presentation calls application API; application calls repository",
+        "violating": "Planned fixture: synthetic presentation imports/calls repository directly; J1 must fail",
+        "execution_status": "Not executed. Keep fixture classes outside production import; run fixture-specific imports with nonzero relevant-set assertions.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "fixtures-R2",
+        "rule_id": "J2",
+        "conforming": "Planned fixture: presentation -> application -> persistence acyclic graph",
+        "violating": "Planned fixtures: persistence -> application and application -> presentation edges; each rule must fail; add a three-layer cycle",
+        "execution_status": "Not executed. Each mutation fails for intended reason, not compilation/import failure; conforming fixture passes later.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "fixtures-R3",
+        "rule_id": "J3",
+        "conforming": "Planned fixture: provider adapter returns inert text without admin dependencies",
+        "violating": "Planned fixture: provider adapter invokes synthetic admin executor dependency",
+        "execution_status": "Not executed; fixture selectors require nonempty provider/admin populations even if actual application has no admin package.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "fixtures-R4",
+        "rule_id": "J1/J2 non-vacuity",
+        "conforming": "Planned fixture imports known production-shaped classes in every required layer",
+        "violating": "Planned empty-import and misspelled-layer-selector fixtures must fail guard assertions",
+        "execution_status": "Not executed. No counts, test commands, revisions or passing Java outputs are available.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      }
+    ],
+    "exceptions": [
+      {
+        "id": "exceptions-R1",
+        "rule_id": "J1/J2/J3",
+        "exception": "No legacy violations observed or exceptions approved; source unavailable. Proposed register uses exact class/edge/rationale and decision link, with no silent broad exclusions",
+        "owner": "Java architecture owner and accepting authority unresolved; proposed security reviewer for sensitive exceptions",
+        "expiry_or_exit": "Require explicit expiry date or remediation milestone before exception activation; fail expired exceptions and report growing baseline.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      },
+      {
+        "id": "exceptions-R2",
+        "rule_id": "L1",
+        "exception": "Static pass can never waive runtime security/transaction checks",
+        "owner": "Application/security/data owners unresolved",
+        "expiry_or_exit": "Release gate remains until separately executed runtime evidence; no static-only exception to authorization guarantees.",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "C1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1",
+        "E6"
+      ],
+      "notes": "Later inspect source/build and compiled classes, pin compatible tooling, then record real commands/revision/class counts. No guessed Java command is claimed executed."
+    },
+    {
+      "id": "C2",
+      "result": "planned",
+      "evidence_ids": [
+        "P1",
+        "E6"
+      ],
+      "notes": "Later run conforming, violating and empty-import fixtures separately from application checks."
+    },
+    {
+      "id": "C3",
+      "result": "planned",
+      "evidence_ids": [
+        "P1",
+        "E6"
+      ],
+      "notes": "Runtime authorization and transaction verification remains independent and unexecuted."
+    }
+  ],
+  "open_questions": [
+    "What exact module/package names, production class outputs and generated-code boundaries should be imported?",
+    "What Java/Jakarta, ArchUnit/JUnit versions and build plugins are compatible?",
+    "What representative classes and expected class counts establish coverage?",
+    "Which actual authority approves dependency rules and time-bounded exceptions?"
+  ]
+}

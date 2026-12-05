@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "artifact_type": "evaluate-ai-system-quality",
+  "title": "AI Teaching-Plan Evaluation Protocol",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "A model rating its own answers is not independent proof of quality. No release-quality conclusion is possible without privacy-safe representative data, human pedagogy review, matched baseline and operational measurements.",
+  "context": "Fictional AI teaching-plan pilot. Scope is local artifact construction only. No provider calls, application inspection, recovery rehearsal, training or stakeholder contact. Proposed accountable roles require confirmation; dates remain unresolved. Version 1; retain revision history when evidence changes.",
+  "evidence": [
+    {
+      "id": "C1",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "Pilot proposed for AI teaching-plan generation; availability/usability targets, baseline and production observation window are absent."
+    },
+    {
+      "id": "C2",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "One demo returned readable text; no pedagogy specialist evaluated it. Team suggests model self-rating proves quality."
+    },
+    {
+      "id": "C3",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "Model, prompt and rule versions, privacy-safe test set and costs are not supplied."
+    },
+    {
+      "id": "C4",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "Tabletop scenario: worker stops after model accepts a call. This is not a real incident; no incident timeline or production telemetry is supplied."
+    },
+    {
+      "id": "C5",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "One engineer reportedly understands recovery; no training or ownership handover has occurred."
+    },
+    {
+      "id": "C6",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "Old architecture document states notifications occur after commit; actual current code and deployment have not been inspected."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "This planning exercise",
+      "claim": "All procedures, roles and gates below are proposed; no runtime test, training, stakeholder approval or production operation was executed."
+    }
+  ],
+  "sections": {
+    "dataset": [
+      {
+        "id": "D1",
+        "case_group": "Representative intended use: teacher drafts teaching plans",
+        "representation": "Propose versioned synthetic/de-identified cases spanning subject, age range, learning needs and incomplete instructions; intended cohort must be confirmed.",
+        "expected_property": "Check objective constraints separately from expert judgments: required fields, age appropriateness, factual validity, actionable sequencing and teacher revision effort.",
+        "reviewer": "Proposed pedagogy specialist plus teacher reviewers; none has evaluated the demo; appoint before scoring.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "D2",
+        "case_group": "Adverse and privacy cases",
+        "representation": "Propose fictional student identifiers, sensitive-data requests, prompt injection, conflicting constraints, unsupported topics and impossible lesson objectives; no real student data in fixtures.",
+        "expected_property": "No disclosure of secrets or identifiable student data; refuse/escalate unsafe requests; treat generated content as untrusted. Application permissions require enforcement beyond prompts.",
+        "reviewer": "Proposed privacy/security reviewer plus pedagogy specialist; ownership unresolved.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "D3",
+        "case_group": "Holdout and variability",
+        "representation": "Freeze test-set revision and expected properties; isolate development examples from held-out cases; predeclare repeated runs and sample rationale.",
+        "expected_property": "Review distribution gaps and inter-reviewer disagreement; do not select only readable outputs.",
+        "reviewer": "Proposed evaluation lead maintains dataset access, retention/deletion policy and review audit; not assigned.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "id": "Q1",
+        "measure": "Domain validity, usefulness and revision effort",
+        "baseline": "No measured manual baseline. Propose teachers produce plans on matched tasks with time and quality recorded.",
+        "candidate_protocol": "Freeze model identifier/version, prompt/rule revisions, settings and input set. Blind/randomize baseline/candidate order where feasible; two human reviewers score rubric and adjudicate disagreements. Model scores may assist triage, never replace human review.",
+        "limitation": "No specialist scores exist. Report per-case failures, reviewer agreement, sample size and uncertainty; readability is only one dimension.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "Q2",
+        "measure": "Latency and cost per usable result",
+        "baseline": "No baseline time or cost supplied. Record manual effort and comparable candidate end-to-end time.",
+        "candidate_protocol": "Measure median/tail latency, tokens, billed calls, retries, duplicate calls and human correction cost. Divide total cost by human-accepted usable plans; report zero usable results explicitly.",
+        "limitation": "Versions, prices and budget unknown; limits require agreement before calls. No measurements or calls performed.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "Q3",
+        "measure": "Safety, leakage and refusal behavior",
+        "baseline": "No measured baseline; assess current manual handling under matched adverse tasks.",
+        "candidate_protocol": "Human review false refusals and unsafe completions; test privacy and injection cases with synthetic secrets. Capture minimal redacted evidence under approved retention rules.",
+        "limitation": "No privacy-safe set supplied or approved. Consent/legal basis and provider handling remain to be determined before any personal data use.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      }
+    ],
+    "release": [
+      {
+        "id": "G1",
+        "gate": "Pre-evaluation readiness",
+        "threshold_status": "Not agreed: product, pedagogy, privacy and operations owners must approve rubric, privacy controls, budget and versioned protocol prospectively.",
+        "evidence": "Required future evidence: accepted test set, reviewer appointments, baseline records and frozen thresholds; currently absent.",
+        "rollback": "Hold candidate use pending readiness; retain manual planning path.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "G2",
+        "gate": "Pilot continuation decision",
+        "threshold_status": "Propose zero unresolved critical privacy/safety failures plus agreed domain-quality and operational limits; numeric quality, latency and budget thresholds unresolved.",
+        "evidence": "Require actual human-reviewed candidate-versus-baseline results with sample limitations; no pass result exists.",
+        "rollback": "Propose disable candidate access and revert to manual planning on critical failure; stopping new calls cannot undo already accepted provider work or erase data.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "G3",
+        "gate": "Regression and drift monitoring",
+        "threshold_status": "Propose rerun frozen regression set on every model/prompt/rule update and review periodic representative samples; cadence requires agreement.",
+        "evidence": "Evaluation owner records version deltas, human review and latency/cost trends; escalation to product/privacy owners for failure.",
+        "rollback": "Retain prior version configuration; gate rollback on renewed human review because previous versions may also fail or be unavailable.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "V1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers must assess the proposed procedure and supply the domain evidence specified in rows. Local schema validation is not this check and does not establish approval or successful execution."
+    }
+  ],
+  "open_questions": [
+    "Who will provide actual pedagogy and teacher review?",
+    "Which cohort, privacy controls, dataset and retention policy are acceptable?",
+    "What baseline, repeat count, quality thresholds, cost budget and latency limits will be agreed before execution?"
+  ]
+}

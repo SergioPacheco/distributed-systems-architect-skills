@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "artifact_type": "guide-architecture-implementation",
+  "title": "Architecture Implementation and Conformance Plan \u2014 fictional teaching-plan case",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Translate agreed design into staged work, acceptance evidence, review checkpoints and controlled deviations.",
+  "context": "Synthetic teaching-plan generation example. All rows are proposals or scenario assumptions; no runtime test, approval or organizational assignment occurred.",
+  "evidence": [
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "Repository-authored fictional exercise",
+      "claim": "Illustrative architecture proposal for a teaching-plan generation system; not an observation or approved design."
+    }
+  ],
+  "sections": {
+    "slices": [
+      {
+        "id": "ROW-1",
+        "slice": "Persist generation request",
+        "requirement": "Recover accepted work after process restart",
+        "acceptance": "Durability and restart test to be executed",
+        "owner": "Proposed backend owner",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ],
+    "conformance": [
+      {
+        "id": "ROW-2",
+        "rule": "UI does not call provider directly",
+        "implementation_check": "Review service boundary and automated dependency rule",
+        "deviation": "No implementation inspected in this fictional case",
+        "decision_reference": "Proposed ADR for execution boundary",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ],
+    "rollout": [
+      {
+        "id": "ROW-3",
+        "stage": "Limited pilot",
+        "entry_criteria": "Evidence of agreed access/recovery checks",
+        "rollback": "Disable new submissions while preserving accepted jobs",
+        "outcome_review": "Review teacher feedback and completion metrics after agreed window",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "CHECK-1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers must validate domain-specific assumptions; no application or infrastructure experiment was executed."
+    }
+  ],
+  "open_questions": [
+    "Confirm actual requirements, decision authority, system version and workload before accepting the proposal."
+  ]
+}

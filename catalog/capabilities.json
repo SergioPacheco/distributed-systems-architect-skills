@@ -96,14 +96,21 @@
         "hexagonal-architecture-design",
         "layered-architecture-design",
         "database-per-service-design",
-        "plugin-and-extension-architecture"
-      ],
-      "candidate_gaps": [
+        "plugin-and-extension-architecture",
         "assess-boundary-and-team-alignment"
       ],
+      "candidate_gaps": [],
       "owner": "unassigned",
-      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
-      "evaluation_cases": []
+      "coverage_evidence": "Listed candidate workflows are implemented with artifact bundles; preliminary grouped construction/domain exercises passed. Broad capability, Kiro and production validation remains partial.",
+      "evaluation_cases": [
+        "evaluations/cases/artifact-lifecycle/governance-solution.md"
+      ],
+      "implemented_gap_workflows": [
+        {
+          "skill": "assess-boundary-and-team-alignment",
+          "status": "artifact-implemented-and-preliminary-evaluated"
+        }
+      ]
     },
     {
       "id": "CAP-05",
@@ -117,14 +124,21 @@
         "architecture-review-board-prep",
         "serverless-architecture-fit-assessment",
         "service-mesh-evaluation",
-        "grpc-vs-rest-vs-graphql-decision"
-      ],
-      "candidate_gaps": [
+        "grpc-vs-rest-vs-graphql-decision",
         "facilitate-architecture-decision"
       ],
+      "candidate_gaps": [],
       "owner": "unassigned",
-      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
-      "evaluation_cases": []
+      "coverage_evidence": "Listed candidate workflows are implemented with artifact bundles; preliminary grouped construction/domain exercises passed. Broad capability, Kiro and production validation remains partial.",
+      "evaluation_cases": [
+        "evaluations/cases/artifact-lifecycle/governance-solution.md"
+      ],
+      "implemented_gap_workflows": [
+        {
+          "skill": "facilitate-architecture-decision",
+          "status": "artifact-implemented-and-preliminary-evaluated"
+        }
+      ]
     },
     {
       "id": "CAP-06",
@@ -142,16 +156,31 @@
         "data-consistency-model-selection",
         "cqrs-pattern-application",
         "batch-processing-pipeline-design",
-        "rate-limiting-strategy-design"
-      ],
-      "candidate_gaps": [
+        "rate-limiting-strategy-design",
         "design-reliable-event-publication",
         "design-worker-recovery",
         "assess-event-ordering-and-replay"
       ],
+      "candidate_gaps": [],
       "owner": "unassigned",
-      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
-      "evaluation_cases": []
+      "coverage_evidence": "Listed candidate workflows are implemented with artifact bundles; preliminary grouped construction/domain exercises passed. Broad capability, Kiro and production validation remains partial.",
+      "evaluation_cases": [
+        "evaluations/cases/artifact-lifecycle/reliability-data.md"
+      ],
+      "implemented_gap_workflows": [
+        {
+          "skill": "design-reliable-event-publication",
+          "status": "artifact-implemented-and-preliminary-evaluated"
+        },
+        {
+          "skill": "design-worker-recovery",
+          "status": "artifact-implemented-and-preliminary-evaluated"
+        },
+        {
+          "skill": "assess-event-ordering-and-replay",
+          "status": "artifact-implemented-and-preliminary-evaluated"
+        }
+      ]
     },
     {
       "id": "CAP-07",
@@ -168,15 +197,26 @@
         "database-per-service-design",
         "legacy-integration-adapter-design",
         "multi-tenant-architecture-design",
-        "caching-layer-architecture"
-      ],
-      "candidate_gaps": [
+        "caching-layer-architecture",
         "plan-data-migration-and-reconciliation",
         "evolve-api-and-event-contracts"
       ],
+      "candidate_gaps": [],
       "owner": "unassigned",
-      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
-      "evaluation_cases": []
+      "coverage_evidence": "Listed candidate workflows are implemented with artifact bundles; preliminary grouped construction/domain exercises passed. Broad capability, Kiro and production validation remains partial.",
+      "evaluation_cases": [
+        "evaluations/cases/artifact-lifecycle/reliability-data.md"
+      ],
+      "implemented_gap_workflows": [
+        {
+          "skill": "plan-data-migration-and-reconciliation",
+          "status": "artifact-implemented-and-preliminary-evaluated"
+        },
+        {
+          "skill": "evolve-api-and-event-contracts",
+          "status": "artifact-implemented-and-preliminary-evaluated"
+        }
+      ]
     },
     {
       "id": "CAP-08",
@@ -188,15 +228,26 @@
         "security-by-design",
         "security-architecture-review",
         "api-gateway-design",
-        "multi-tenant-architecture-design"
-      ],
-      "candidate_gaps": [
+        "multi-tenant-architecture-design",
         "conduct-architecture-threat-model",
         "assess-data-exposure"
       ],
+      "candidate_gaps": [],
       "owner": "unassigned",
-      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
-      "evaluation_cases": []
+      "coverage_evidence": "Listed candidate workflows are implemented with artifact bundles; preliminary grouped construction/domain exercises passed. Broad capability, Kiro and production validation remains partial.",
+      "evaluation_cases": [
+        "evaluations/cases/artifact-lifecycle/security-delivery.md"
+      ],
+      "implemented_gap_workflows": [
+        {
+          "skill": "conduct-architecture-threat-model",
+          "status": "artifact-implemented-and-preliminary-evaluated"
+        },
+        {
+          "skill": "assess-data-exposure",
+          "status": "artifact-implemented-and-preliminary-evaluated"
+        }
+      ]
     },
     {
       "id": "CAP-09",
@@ -238,14 +289,21 @@
         "capacity-planning-and-scaling-model",
         "serverless-architecture-fit-assessment",
         "service-mesh-evaluation",
-        "api-gateway-design"
-      ],
-      "candidate_gaps": [
+        "api-gateway-design",
         "design-deployment-and-connectivity"
       ],
+      "candidate_gaps": [],
       "owner": "unassigned",
-      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
-      "evaluation_cases": []
+      "coverage_evidence": "Listed candidate workflows are implemented with artifact bundles; preliminary grouped construction/domain exercises passed. Broad capability, Kiro and production validation remains partial.",
+      "evaluation_cases": [
+        "evaluations/cases/artifact-lifecycle/security-delivery.md"
+      ],
+      "implemented_gap_workflows": [
+        {
+          "skill": "design-deployment-and-connectivity",
+          "status": "artifact-implemented-and-preliminary-evaluated"
+        }
+      ]
     },
     {
       "id": "CAP-11",
@@ -261,15 +319,26 @@
         "legacy-integration-adapter-design",
         "architecture-fitness-function-design",
         "receiving-code-review",
-        "test-driven-development"
-      ],
-      "candidate_gaps": [
+        "test-driven-development",
         "guide-architecture-implementation",
         "verify-java-architecture-rules"
       ],
+      "candidate_gaps": [],
       "owner": "unassigned",
-      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
-      "evaluation_cases": []
+      "coverage_evidence": "Listed candidate workflows are implemented with artifact bundles; preliminary grouped construction/domain exercises passed. Broad capability, Kiro and production validation remains partial.",
+      "evaluation_cases": [
+        "evaluations/cases/artifact-lifecycle/security-delivery.md"
+      ],
+      "implemented_gap_workflows": [
+        {
+          "skill": "guide-architecture-implementation",
+          "status": "artifact-implemented-and-preliminary-evaluated"
+        },
+        {
+          "skill": "verify-java-architecture-rules",
+          "status": "artifact-implemented-and-preliminary-evaluated"
+        }
+      ]
     },
     {
       "id": "CAP-12",
@@ -283,15 +352,26 @@
         "disaster-recovery-architecture-planning",
         "systematic-debugging",
         "verification-before-completion",
-        "high-availability-architecture-design"
-      ],
-      "candidate_gaps": [
+        "high-availability-architecture-design",
         "review-architecture-outcomes",
         "learn-from-production-incidents"
       ],
+      "candidate_gaps": [],
       "owner": "unassigned",
-      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
-      "evaluation_cases": []
+      "coverage_evidence": "Listed candidate workflows are implemented with artifact bundles; preliminary grouped construction/domain exercises passed. Broad capability, Kiro and production validation remains partial.",
+      "evaluation_cases": [
+        "evaluations/cases/artifact-lifecycle/operations-learning-ai.md"
+      ],
+      "implemented_gap_workflows": [
+        {
+          "skill": "review-architecture-outcomes",
+          "status": "artifact-implemented-and-preliminary-evaluated"
+        },
+        {
+          "skill": "learn-from-production-incidents",
+          "status": "artifact-implemented-and-preliminary-evaluated"
+        }
+      ]
     },
     {
       "id": "CAP-13",
@@ -303,14 +383,21 @@
         "cost-aware-architecture-design",
         "build-vs-buy-decision-framework",
         "vendor-lock-in-risk-assessment",
-        "technology-radar-evaluation"
-      ],
-      "candidate_gaps": [
+        "technology-radar-evaluation",
         "prioritize-architecture-debt"
       ],
+      "candidate_gaps": [],
       "owner": "unassigned",
-      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
-      "evaluation_cases": []
+      "coverage_evidence": "Listed candidate workflows are implemented with artifact bundles; preliminary grouped construction/domain exercises passed. Broad capability, Kiro and production validation remains partial.",
+      "evaluation_cases": [
+        "evaluations/cases/artifact-lifecycle/governance-solution.md"
+      ],
+      "implemented_gap_workflows": [
+        {
+          "skill": "prioritize-architecture-debt",
+          "status": "artifact-implemented-and-preliminary-evaluated"
+        }
+      ]
     },
     {
       "id": "CAP-14",
@@ -323,16 +410,26 @@
         "context-engineering",
         "architecture-review",
         "architecture-decision-record-authoring",
-        "align-architecture-stakeholders"
-      ],
-      "candidate_gaps": [
+        "align-architecture-stakeholders",
         "communicate-architecture",
         "manage-architecture-exceptions"
       ],
+      "candidate_gaps": [],
       "owner": "unassigned",
-      "coverage_evidence": "Original gap workflows implemented and exercised on two fictional grouped cases; scope remains partial. See evaluations/results/core-discovery-2026-12-05/README.md",
+      "coverage_evidence": "Listed candidate workflows are implemented with artifact bundles; preliminary grouped construction/domain exercises passed. Broad capability, Kiro and production validation remains partial.",
       "evaluation_cases": [
-        "evaluations/cases/core-discovery/business-request.md"
+        "evaluations/cases/core-discovery/business-request.md",
+        "evaluations/cases/artifact-lifecycle/governance-solution.md"
+      ],
+      "implemented_gap_workflows": [
+        {
+          "skill": "communicate-architecture",
+          "status": "artifact-implemented-and-preliminary-evaluated"
+        },
+        {
+          "skill": "manage-architecture-exceptions",
+          "status": "artifact-implemented-and-preliminary-evaluated"
+        }
       ]
     },
     {
@@ -345,15 +442,26 @@
         "domain-driven-design-context-mapping",
         "system-context-diagram-authoring",
         "api-domain-architecture",
-        "legacy-integration-adapter-design"
-      ],
-      "candidate_gaps": [
+        "legacy-integration-adapter-design",
         "map-business-capabilities",
         "coordinate-cross-system-solution"
       ],
+      "candidate_gaps": [],
       "owner": "unassigned",
-      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
-      "evaluation_cases": []
+      "coverage_evidence": "Listed candidate workflows are implemented with artifact bundles; preliminary grouped construction/domain exercises passed. Broad capability, Kiro and production validation remains partial.",
+      "evaluation_cases": [
+        "evaluations/cases/artifact-lifecycle/governance-solution.md"
+      ],
+      "implemented_gap_workflows": [
+        {
+          "skill": "map-business-capabilities",
+          "status": "artifact-implemented-and-preliminary-evaluated"
+        },
+        {
+          "skill": "coordinate-cross-system-solution",
+          "status": "artifact-implemented-and-preliminary-evaluated"
+        }
+      ]
     },
     {
       "id": "CAP-16",
@@ -364,14 +472,65 @@
       "skills": [
         "ai-system-architecture",
         "security-by-design",
-        "cost-aware-architecture-design"
-      ],
-      "candidate_gaps": [
+        "cost-aware-architecture-design",
         "evaluate-ai-system-quality"
       ],
+      "candidate_gaps": [],
       "owner": "unassigned",
-      "coverage_evidence": "Static responsibility mapping; behavior has not been evaluated.",
-      "evaluation_cases": []
+      "coverage_evidence": "Listed candidate workflows are implemented with artifact bundles; preliminary grouped construction/domain exercises passed. Broad capability, Kiro and production validation remains partial.",
+      "evaluation_cases": [
+        "evaluations/cases/artifact-lifecycle/operations-learning-ai.md"
+      ],
+      "implemented_gap_workflows": [
+        {
+          "skill": "evaluate-ai-system-quality",
+          "status": "artifact-implemented-and-preliminary-evaluated"
+        }
+      ]
+    },
+    {
+      "id": "CAP-17",
+      "title": "Team architecture autonomy and knowledge transfer",
+      "priority": "P1",
+      "status": "partial",
+      "expected_output": "Learning outcomes, practical exercises and ownership handover",
+      "skills": [
+        "develop-team-architecture-autonomy"
+      ],
+      "candidate_gaps": [],
+      "owner": "unassigned",
+      "coverage_evidence": "Listed candidate workflows are implemented with artifact bundles; preliminary grouped construction/domain exercises passed. Broad capability, Kiro and production validation remains partial.",
+      "evaluation_cases": [
+        "evaluations/cases/artifact-lifecycle/operations-learning-ai.md"
+      ],
+      "implemented_gap_workflows": [
+        {
+          "skill": "develop-team-architecture-autonomy",
+          "status": "artifact-implemented-and-preliminary-evaluated"
+        }
+      ]
+    },
+    {
+      "id": "CAP-18",
+      "title": "Architecture knowledge maintenance",
+      "priority": "P1",
+      "status": "partial",
+      "expected_output": "Artifact ownership, freshness triggers and drift review",
+      "skills": [
+        "maintain-architecture-knowledge"
+      ],
+      "candidate_gaps": [],
+      "owner": "unassigned",
+      "coverage_evidence": "Listed candidate workflows are implemented with artifact bundles; preliminary grouped construction/domain exercises passed. Broad capability, Kiro and production validation remains partial.",
+      "evaluation_cases": [
+        "evaluations/cases/artifact-lifecycle/operations-learning-ai.md"
+      ],
+      "implemented_gap_workflows": [
+        {
+          "skill": "maintain-architecture-knowledge",
+          "status": "artifact-implemented-and-preliminary-evaluated"
+        }
+      ]
     }
   ]
 }

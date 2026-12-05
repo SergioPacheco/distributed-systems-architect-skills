@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reliable Event Publication Design"
+  short_description: "Design the boundary between a durable business update and do"
+  default_prompt: "Use $design-reliable-event-publication to build a traceable artifact from the supplied project evidence."

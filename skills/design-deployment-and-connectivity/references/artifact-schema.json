@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "design-deployment-and-connectivity",
+  "title": "Deployment and Connectivity Design",
+  "sections": [
+    {
+      "id": "units",
+      "title": "Deployment units",
+      "columns": [
+        "unit",
+        "environment",
+        "dependencies",
+        "failure_domain"
+      ]
+    },
+    {
+      "id": "connectivity",
+      "title": "Connectivity and identity matrix",
+      "columns": [
+        "from",
+        "to",
+        "protocol",
+        "identity_and_controls"
+      ]
+    },
+    {
+      "id": "readiness",
+      "title": "Operational readiness",
+      "columns": [
+        "condition",
+        "behavior",
+        "verification",
+        "owner"
+      ]
+    }
+  ]
+}

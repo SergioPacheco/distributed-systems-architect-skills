@@ -1,0 +1,4 @@
+interface:
+  display_name: "Business Capability and System Map"
+  short_description: "Relate business capabilities, processes, applications and ow"
+  default_prompt: "Use $map-business-capabilities to build a traceable artifact from the supplied project evidence."

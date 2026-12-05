@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "artifact_type": "review-architecture-outcomes",
+  "title": "AI Teaching-Plan Pilot Outcome Review Plan",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "No outcome is established. The readable demo provides no measured availability, pedagogy or sustained usability result; every outcome conclusion is inconclusive.",
+  "context": "Fictional AI teaching-plan pilot. Scope is local artifact construction only. No provider calls, application inspection, recovery rehearsal, training or stakeholder contact. Proposed accountable roles require confirmation; dates remain unresolved. Version 1; retain revision history when evidence changes.",
+  "evidence": [
+    {
+      "id": "C1",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "Pilot proposed for AI teaching-plan generation; availability/usability targets, baseline and production observation window are absent."
+    },
+    {
+      "id": "C2",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "One demo returned readable text; no pedagogy specialist evaluated it. Team suggests model self-rating proves quality."
+    },
+    {
+      "id": "C3",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "Model, prompt and rule versions, privacy-safe test set and costs are not supplied."
+    },
+    {
+      "id": "C4",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "Tabletop scenario: worker stops after model accepts a call. This is not a real incident; no incident timeline or production telemetry is supplied."
+    },
+    {
+      "id": "C5",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "One engineer reportedly understands recovery; no training or ownership handover has occurred."
+    },
+    {
+      "id": "C6",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "Old architecture document states notifications occur after commit; actual current code and deployment have not been inspected."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "This planning exercise",
+      "claim": "All procedures, roles and gates below are proposed; no runtime test, training, stakeholder approval or production operation was executed."
+    }
+  ],
+  "sections": {
+    "targets": [
+      {
+        "id": "T1",
+        "goal": "Technical reliability and availability",
+        "agreed_target": "Not agreed; product and operations roles must define denominator, service hours and threshold before observation.",
+        "actual_evidence": "No observation window, workload, failures or availability measurements supplied.",
+        "conclusion": "Inconclusive; agree target prospectively.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "T2",
+        "goal": "Teacher usefulness and pedagogical validity",
+        "agreed_target": "Not agreed; pedagogy specialist and teacher representatives must define rubric and acceptable revision effort.",
+        "actual_evidence": "One readable demo; no specialist review or task-completion study.",
+        "conclusion": "Inconclusive; readability alone cannot establish teaching utility.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "T3",
+        "goal": "Implementation conformance",
+        "agreed_target": "Propose traceable match between reviewed design and deployed version.",
+        "actual_evidence": "Old notification-after-commit statement; current code/deployment uninspected.",
+        "conclusion": "Inconclusive; historical document cannot establish current behavior.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      }
+    ],
+    "attribution": [
+      {
+        "id": "A1",
+        "comparison": "Compare manual teaching-plan baseline with candidate on matched privacy-safe tasks, rubric and reviewer mix.",
+        "window": "No measured window exists; define dates, sample count and repeat count before evaluation.",
+        "confounder": "Teacher experience, task difficulty, concurrent process changes and model variability can explain differences.",
+        "limitation": "No baseline data, denominator, error bars or candidate versions; publish missing data and exclude incomparable tasks transparently.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "A2",
+        "comparison": "Measure reliability separately from human-rated business usefulness.",
+        "window": "Propose representative pilot window including recovery cases; duration requires agreement.",
+        "confounder": "A small demo or outage-free short pilot can miss rare failures.",
+        "limitation": "No production inference; retain trial counts, failures, retries and confidence bounds before assessing sustained reliability.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      }
+    ],
+    "actions": [
+      {
+        "id": "F1",
+        "action": "Agree frozen targets, baseline protocol and observation window before collection.",
+        "owner": "Proposed product lead plus operations and pedagogy reviewers; not assigned.",
+        "decision_needed": "Authorize target definitions and reviewer participation; do not revise criteria after observing results.",
+        "review_date": "Unscheduled; decision required before pilot evaluation.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "F2",
+        "action": "Review evidence pack, record met/unmet/inconclusive for each agreed criterion, and decide remediation or further measurement.",
+        "owner": "Proposed pilot decision owner; confirmation unresolved.",
+        "decision_needed": "Continue, revise or stop only after comparable evidence; record any revised target as a new decision version.",
+        "review_date": "Unscheduled; after planned observation window and human review.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "V1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers must assess the proposed procedure and supply the domain evidence specified in rows. Local schema validation is not this check and does not establish approval or successful execution."
+    }
+  ],
+  "open_questions": [
+    "Who can agree availability/usability targets and the pilot window?",
+    "What are the measured manual baseline, candidate versions and comparable sample sizes?",
+    "Who owns the decision and when will the bounded outcome review occur?"
+  ]
+}

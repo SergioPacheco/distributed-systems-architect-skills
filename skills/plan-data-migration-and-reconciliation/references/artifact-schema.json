@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "plan-data-migration-and-reconciliation",
+  "title": "Data Migration and Reconciliation Plan",
+  "sections": [
+    {
+      "id": "phases",
+      "title": "Migration phases",
+      "columns": [
+        "phase",
+        "change",
+        "compatibility",
+        "rollback_limit"
+      ]
+    },
+    {
+      "id": "backfill",
+      "title": "Backfill and concurrent changes",
+      "columns": [
+        "key_range",
+        "checkpoint",
+        "concurrent_write_policy",
+        "load_control"
+      ]
+    },
+    {
+      "id": "reconciliation",
+      "title": "Cutover acceptance",
+      "columns": [
+        "invariant",
+        "comparison",
+        "owner",
+        "execution_status"
+      ]
+    }
+  ]
+}

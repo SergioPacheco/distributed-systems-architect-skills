@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "artifact_type": "map-business-capabilities",
+  "title": "Business Capability and System Map",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Partial candidate capability map of the supplied educational context, not an enterprise inventory. Curriculum validation overlap and all business ownership require confirmation.",
+  "context": "Fictional governance-solution case. Version 1 local proposal only; no decisions, authority assignments, stakeholder acceptance, runtime verification or implementation are asserted. Scope: one educational application, two reported validation implementations and a proposed vendor boundary; their precise relationship is unknown. All costs and workload metrics remain unknown. Proposed accountable roles must accept responsibilities before execution. Related local artifacts: assess-boundary-and-team-alignment.md, facilitate-architecture-decision.md, prioritize-architecture-debt.md, communicate-architecture.md, manage-architecture-exceptions.md, coordinate-cross-system-solution.md.",
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Sponsor requests Kafka, microservices, three-week delivery and no additional infrastructure budget."
+    },
+    {
+      "id": "E2",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Four developers maintain one educational application and report frequent shared changes to generation and approval rules; no history is supplied."
+    },
+    {
+      "id": "E3",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Operations reports no team has accepted on-call for a new runtime."
+    },
+    {
+      "id": "E4",
+      "kind": "observation",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Workload, costs and formal decision-rights policy are absent from the case."
+    },
+    {
+      "id": "E5",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Two applications reportedly contain curriculum validation; rule versions, actual duplication and ownership remain unverified."
+    },
+    {
+      "id": "E6",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Vendor integration is proposed; vendor has not accepted an interface or date."
+    },
+    {
+      "id": "E7",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Legacy screen may temporarily call persistence directly; delivery manager approved a milestone schedule, not an architecture exception or security risk."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "Local authored governance proposal; not case evidence",
+      "claim": "Prefer reversible internal contracts initially; all owners, gates, controls and sequencing in this package are proposals awaiting explicit acceptance."
+    }
+  ],
+  "sections": {
+    "capabilities": [
+      {
+        "capability": "Educational generation",
+        "outcome": "Produce educational outputs; precise business output unknown",
+        "process_owner": "Not identified; propose generation process steward",
+        "source_status": "Inferred capability from reported generation rules; terminology unconfirmed",
+        "id": "capabilities-1",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "capability": "Educational approval",
+        "outcome": "Apply approval rules; precise authorization/outcome unknown",
+        "process_owner": "Not identified; propose approval process steward",
+        "source_status": "Inferred capability from reported approval rules",
+        "id": "capabilities-2",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "capability": "Curriculum validation",
+        "outcome": "Assess curriculum against applicable versioned rules",
+        "process_owner": "Not identified in either application",
+        "source_status": "Reported in two applications; semantics and equivalence unverified",
+        "id": "capabilities-3",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      }
+    ],
+    "systems": [
+      {
+        "capability": "Generation and approval",
+        "application": "One educational application maintained by four developers",
+        "data": "Generation/approval rules and related records inferred; schema and authority unknown",
+        "owner": "Maintainers reported; business/data authority not supplied",
+        "id": "systems-1",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "capability": "Curriculum validation",
+        "application": "Reported application A (descriptive placeholder, actual name unknown)",
+        "data": "Rule catalog/version, effective dates and curriculum input unknown",
+        "owner": "Application representative and rule steward unverified",
+        "id": "systems-2",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "capability": "Curriculum validation",
+        "application": "Reported application B (descriptive placeholder, actual name unknown)",
+        "data": "Same conceptual area; actual duplicate data or policy not established",
+        "owner": "Business and technical ownership unverified",
+        "id": "systems-3",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "capability": "Vendor-supported process: capability not yet specified",
+        "application": "Proposed vendor integration; relation to validation/generation unconfirmed",
+        "data": "Payload, identity and data ownership unknown",
+        "owner": "Vendor and internal integration owners unaccepted",
+        "id": "systems-4",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      }
+    ],
+    "roadmap": [
+      {
+        "observation": "Shared generation/approval changes may reflect one business policy",
+        "option": "Coordinate rule stewardship and internal interfaces rather than force separate services",
+        "impact": "Preserves joint evolution; could constrain independent releases if later needed",
+        "validation": "Planned process-owner terminology review and representative change analysis",
+        "id": "roadmap-1",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "observation": "Two applications reportedly validate curriculum",
+        "option": "Compare catalogs, versions, outcomes and legitimate variants; coexist under shared governance first",
+        "impact": "Potential to reduce drift; actual savings and duplication unknown",
+        "validation": "Planned business scenario comparison; no assumption one application is authoritative",
+        "id": "roadmap-2",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "observation": "Consolidation is conditional, not a default",
+        "option": "Choose common module/service only for established equivalence and accepted ownership; preserve explicit variants otherwise",
+        "impact": "Common module coordinates releases; service adds runtime dependency; coexistence retains maintenance burden",
+        "validation": "Decision after owner identification, rule comparison, workload and support assessment",
+        "id": "roadmap-3",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "observation": "Vendor dependency not committed",
+        "option": "Bound roadmap: clarify business need \u2192 establish interface and ownership \u2192 rehearse \u2192 consider cutover",
+        "impact": "Avoids presenting unaccepted external work as part of firm delivery",
+        "validation": "Ask leadership which outcome is required and which dependencies may be deferred; requests prepared locally only",
+        "id": "roadmap-4",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "review-1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers must validate case claims, ownership and acceptance conditions; no meeting or technical execution has occurred. Structure-only validation is recorded separately in validation report and construction log."
+    },
+    {
+      "id": "review-2",
+      "result": "planned",
+      "evidence_ids": [
+        "E4",
+        "P1"
+      ],
+      "notes": "Obtain missing evidence and record decision/revision rationale before implementing any recommendation; revisit on new workload, rule, ownership or contract evidence."
+    }
+  ],
+  "open_questions": [
+    "What do generation and approval mean to process owners?",
+    "Are curriculum rules equivalent, intentionally different, or simply different versions?",
+    "Are the two validation applications related to the educational application, and what vendor capability is required?"
+  ]
+}

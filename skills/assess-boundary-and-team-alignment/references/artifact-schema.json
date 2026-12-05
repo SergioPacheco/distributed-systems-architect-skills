@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "assess-boundary-and-team-alignment",
+  "title": "System Boundaries and Team Ownership Assessment",
+  "sections": [
+    {
+      "id": "ownership",
+      "title": "Responsibility map",
+      "columns": [
+        "domain",
+        "module",
+        "data_owner",
+        "operational_owner"
+      ]
+    },
+    {
+      "id": "coupling",
+      "title": "Change and coordination evidence",
+      "columns": [
+        "boundary",
+        "observation",
+        "impact",
+        "alternative"
+      ]
+    },
+    {
+      "id": "decision",
+      "title": "Boundary recommendation",
+      "columns": [
+        "option",
+        "reason",
+        "reversibility",
+        "validation"
+      ]
+    }
+  ]
+}

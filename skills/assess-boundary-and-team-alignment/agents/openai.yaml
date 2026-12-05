@@ -1,0 +1,4 @@
+interface:
+  display_name: "System Boundaries and Team Ownership Assessment"
+  short_description: "Evaluate domain, data and deployment boundaries against actu"
+  default_prompt: "Use $assess-boundary-and-team-alignment to build a traceable artifact from the supplied project evidence."

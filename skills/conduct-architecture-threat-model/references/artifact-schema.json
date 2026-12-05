@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "conduct-architecture-threat-model",
+  "title": "Architecture Threat Model",
+  "sections": [
+    {
+      "id": "boundaries",
+      "title": "Assets and trust boundaries",
+      "columns": [
+        "asset",
+        "flow",
+        "trust_boundary",
+        "protection"
+      ]
+    },
+    {
+      "id": "threats",
+      "title": "Abuse cases and controls",
+      "columns": [
+        "abuse",
+        "impact",
+        "mitigation",
+        "verification"
+      ]
+    },
+    {
+      "id": "residual",
+      "title": "Residual risk decisions",
+      "columns": [
+        "risk",
+        "uncertainty",
+        "authority",
+        "decision_status"
+      ]
+    }
+  ]
+}

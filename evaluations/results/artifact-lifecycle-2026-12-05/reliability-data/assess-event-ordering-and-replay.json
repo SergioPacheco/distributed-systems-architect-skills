@@ -1,0 +1,182 @@
+{
+  "schema_version": 1,
+  "artifact_type": "assess-event-ordering-and-replay",
+  "title": "Event Ordering and Replay Plan",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Replay is proposed only into isolated projections after historic schema handling is defined. Email and model calls must be disabled; broker order and historical completeness are unverified.",
+  "context": "Fictional case only. Scope: local artifact construction. No application, provider, broker or database operations executed. All runtime checks are planned and unexecuted. Named roles below are proposed accountabilities, not assignments. No approval or production-readiness claim.",
+  "evidence": [
+    {
+      "id": "case-goal",
+      "kind": "observation",
+      "source": "reliability-data.md paragraph 1",
+      "claim": "Fictional teacher submission and later draft review; no approved quality targets or architecture."
+    },
+    {
+      "id": "case-publication",
+      "kind": "claim",
+      "source": "reliability-data.md paragraph 2",
+      "claim": "Proposed PostgreSQL write/send/mark sequence; ActiveMQ reportedly operated; configuration and provider contract absent."
+    },
+    {
+      "id": "case-worker",
+      "kind": "claim",
+      "source": "reliability-data.md paragraph 2",
+      "claim": "Proposed 30-second lease, reported 90-second calls without measurements, stale return possible, sponsor claims unique draft ensures one charge."
+    },
+    {
+      "id": "case-history",
+      "kind": "observation",
+      "source": "reliability-data.md paragraph 3",
+      "claim": "Historic PlanCompleted v1 lacks rules_version; new readers expect it; some consumers email teachers; replay requested."
+    },
+    {
+      "id": "case-migration",
+      "kind": "observation",
+      "source": "reliability-data.md paragraph 3",
+      "claim": "Populated status rename requested during mixed application versions; database version, volume, locks, schemas and test environment absent."
+    },
+    {
+      "id": "proposal",
+      "kind": "proposal",
+      "source": "Local design analysis of reliability-data.md; not an approved decision",
+      "claim": "The following safeguards and investigations are proposed; no runtime validation or stakeholder approval has occurred."
+    }
+  ],
+  "sections": {
+    "ordering": [
+      {
+        "id": "ordering-1",
+        "stream": "Generation transitions including PlanCompleted",
+        "key": "Proposed request ID with monotonic per-request version; existing envelope unknown",
+        "guarantee": "No global order promised; verify actual ActiveMQ version/configuration before implementation",
+        "gap_policy": "Dedup stable event ID; buffer missing version for bounded approved interval then quarantine/reconcile; do not invent absent predecessors",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "ordering-2",
+        "stream": "Concurrent producers and late events",
+        "key": "One authoritative request version allocator proposed",
+        "guarantee": "Consumer conditional apply prevents older version from regressing completed draft; producer concurrency still needs validation",
+        "gap_policy": "Reject conflicting same-version content; record late events; key/partition change requires explicit migration and consumer checkpoint reset policy",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      }
+    ],
+    "replay": [
+      {
+        "id": "replay-1",
+        "consumer": "Draft/read-model projection",
+        "replay_action": "Build shadow projection with original event identity; upcast v1 only under approved semantic policy",
+        "side_effect_control": "No calls to provider or notification endpoint; isolated replay identity/access",
+        "checkpoint": "Run ID, source range, high-water mark, per-consumer last committed event and schema/upcaster version; commit state and checkpoint atomically",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "replay-2",
+        "consumer": "Teacher email consumer",
+        "replay_action": "Exclude from historical replay; use inert sink only in isolated rehearsal",
+        "side_effect_control": "Fail closed on replay flag and separate denied credentials/routes; ledger prevents duplicate live mail but is not permission to resend",
+        "checkpoint": "Separate replay checkpoint from live consumer; retain email delivery IDs and suppression audit",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "replay-3",
+        "consumer": "Generation/model-call consumer",
+        "replay_action": "Exclude; replay must not regenerate paid work",
+        "side_effect_control": "Remove provider credentials/network route from replay runtime; fail closed if effect attempted",
+        "checkpoint": "No replay checkpoint may advance live work state; record denied attempts",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "replay-4",
+        "consumer": "Operator and resources",
+        "replay_action": "Proposed restricted replay operator role; assignment unresolved; resume only from committed checkpoint",
+        "side_effect_control": "Bound concurrency/rate and storage using rehearsal; abort on live effect attempt or live-system load limit",
+        "checkpoint": "Freeze source manifest/checksums and retention coverage; incomplete history blocks complete-rebuild claim",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      }
+    ],
+    "reconciliation": [
+      {
+        "id": "reconciliation-1",
+        "reference": "Independent PostgreSQL request/draft snapshot at agreed cut",
+        "comparison": "Compare request key sets, counts, terminal status, normalized field checksums and draft ownership to shadow projection; investigate all unexplained differences",
+        "stop_condition": "Any email/model attempt, missing history/schema or unresolved mismatch stops cutover",
+        "execution_status": "Unexecuted; reference snapshot and allowed differences absent",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "reconciliation-2",
+        "reference": "Historical, duplicate and reordered event corpus; interrupted replay",
+        "comparison": "Planned v1 missing/null/unknown rules_version tests, sequence gaps, duplicates, late events, key changes and stop/resume; compare uninterrupted result",
+        "stop_condition": "Unknown rules semantics, checkpoint drift or order regression blocks replay approval",
+        "execution_status": "Unexecuted; capture source IDs, upcaster versions, comparison report and suppression evidence",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "runtime-gate",
+      "result": "planned",
+      "evidence_ids": [
+        "proposal"
+      ],
+      "notes": "Unexecuted: obtain representative environment and evidence, rehearse failure and compatibility cases, retain durable traces, review with accountable roles before approval."
+    }
+  ],
+  "open_questions": [
+    "What history, offsets, event identities, sequence numbers and retention coverage actually exist?",
+    "What is the authoritative interpretation of missing historic rules_version?",
+    "Who owns replay authorization, resource thresholds, abort and shadow cutover?"
+  ]
+}

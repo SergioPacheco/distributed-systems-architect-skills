@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "design-worker-recovery",
+  "title": "Worker Recovery and Concurrency Protocol",
+  "sections": [
+    {
+      "id": "states",
+      "title": "Durable execution transitions",
+      "columns": [
+        "from_state",
+        "event",
+        "atomic_condition",
+        "to_state"
+      ]
+    },
+    {
+      "id": "ownership",
+      "title": "Lease and execution ownership",
+      "columns": [
+        "claim",
+        "expiry_policy",
+        "completion_guard",
+        "external_limit"
+      ]
+    },
+    {
+      "id": "recovery",
+      "title": "Recovery and retry cases",
+      "columns": [
+        "failure",
+        "action",
+        "budget",
+        "verification"
+      ]
+    }
+  ]
+}

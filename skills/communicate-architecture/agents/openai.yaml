@@ -1,0 +1,4 @@
+interface:
+  display_name: "Architecture Communication Package"
+  short_description: "Explain an architecture decision to business, engineering an"
+  default_prompt: "Use $communicate-architecture to build a traceable artifact from the supplied project evidence."

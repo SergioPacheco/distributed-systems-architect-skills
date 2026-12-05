@@ -1,0 +1,4 @@
+interface:
+  display_name: "Data Migration and Reconciliation Plan"
+  short_description: "Plan expand/backfill/cutover/contract data changes with expl"
+  default_prompt: "Use $plan-data-migration-and-reconciliation to build a traceable artifact from the supplied project evidence."

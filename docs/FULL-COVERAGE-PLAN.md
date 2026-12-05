@@ -1,6 +1,6 @@
 # Full-Lifecycle Architecture Skills — Delivery Plan
 
-Status: proposed implementation backlog. Planning date: 2026-12-05. Repository content remains in English. No new skills are created or installed by this plan.
+Status: implementation in progress; consult [current delivery status](IMPLEMENTATION-STATUS.md). The milestones below retain their original planning scope. Planning date: 2026-12-05. Repository content remains in English. No new skills are created or installed by this plan.
 
 ## 1. Product goal and bounded completeness
 

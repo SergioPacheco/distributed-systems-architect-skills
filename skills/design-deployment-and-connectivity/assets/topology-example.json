@@ -1,0 +1,64 @@
+{
+  "nodes": [
+    {
+      "id": "Teacher",
+      "label": "Teacher UI"
+    },
+    {
+      "id": "App",
+      "label": "Application"
+    },
+    {
+      "id": "DB",
+      "label": "PostgreSQL"
+    },
+    {
+      "id": "Broker",
+      "label": "Broker"
+    },
+    {
+      "id": "Worker",
+      "label": "Generation worker"
+    }
+  ],
+  "edges": [
+    {
+      "from": "Teacher",
+      "to": "App",
+      "label": "request and status",
+      "basis": "proposed",
+      "evidence_id": "P1"
+    },
+    {
+      "from": "App",
+      "to": "DB",
+      "label": "durable request and outbox",
+      "basis": "proposed",
+      "evidence_id": "P1"
+    },
+    {
+      "from": "App",
+      "to": "Broker",
+      "label": "publish after commit",
+      "basis": "proposed",
+      "evidence_id": "P1"
+    },
+    {
+      "from": "Broker",
+      "to": "Worker",
+      "label": "deliver work",
+      "basis": "proposed",
+      "evidence_id": "P1"
+    },
+    {
+      "from": "Worker",
+      "to": "DB",
+      "label": "claim and persist result",
+      "basis": "proposed",
+      "evidence_id": "P1"
+    }
+  ],
+  "evidence": {
+    "P1": "Fictional proposed teaching-plan topology, not an observed deployment. Provider interaction is outside this bounded view."
+  }
+}

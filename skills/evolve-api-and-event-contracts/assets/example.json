@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "artifact_type": "evolve-api-and-event-contracts",
+  "title": "API and Event Contract Evolution Plan \u2014 fictional teaching-plan case",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Evolve producer/consumer contracts with explicit compatibility direction, schema semantics and retirement evidence.",
+  "context": "Synthetic teaching-plan generation example. All rows are proposals or scenario assumptions; no runtime test, approval or organizational assignment occurred.",
+  "evidence": [
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "Repository-authored fictional exercise",
+      "claim": "Illustrative architecture proposal for a teaching-plan generation system; not an observation or approved design."
+    }
+  ],
+  "sections": {
+    "changes": [
+      {
+        "id": "ROW-1",
+        "contract": "PlanCompleted event",
+        "change": "Add optional rules_version",
+        "semantic_risk": "Old consumers may ignore it; new consumers must handle old events",
+        "strategy": "Keep field optional during compatibility window",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ],
+    "matrix": [
+      {
+        "id": "ROW-2",
+        "producer_version": "v1",
+        "consumer_version": "v2",
+        "expected_behavior": "Missing rules_version uses explicitly documented fallback",
+        "test_status": "Planned compatibility test; not executed",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ],
+    "retirement": [
+      {
+        "id": "ROW-3",
+        "old_version": "v1",
+        "usage_evidence": "Usage telemetry not supplied",
+        "exit_condition": "Retire only after approved consumer migration and retained-event policy",
+        "rollback": "Keep readers able to handle v1 events during rollback",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "CHECK-1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers must validate domain-specific assumptions; no application or infrastructure experiment was executed."
+    }
+  ],
+  "open_questions": [
+    "Confirm actual requirements, decision authority, system version and workload before accepting the proposal."
+  ]
+}

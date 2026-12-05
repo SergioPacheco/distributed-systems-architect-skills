@@ -1,0 +1,220 @@
+{
+  "schema_version": 1,
+  "artifact_type": "maintain-architecture-knowledge",
+  "title": "AI Pilot Architecture Document Maintenance Plan",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "The historical statement that notifications occur after commit remains an unverified claim about current behavior. Maintain provenance and reconcile against authorized code/deployment evidence before describing the system as current.",
+  "context": "Fictional AI teaching-plan pilot. Scope is local artifact construction only. No provider calls, application inspection, recovery rehearsal, training or stakeholder contact. Proposed accountable roles require confirmation; dates remain unresolved. Version 1; retain revision history when evidence changes.",
+  "evidence": [
+    {
+      "id": "C1",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "Pilot proposed for AI teaching-plan generation; availability/usability targets, baseline and production observation window are absent."
+    },
+    {
+      "id": "C2",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "One demo returned readable text; no pedagogy specialist evaluated it. Team suggests model self-rating proves quality."
+    },
+    {
+      "id": "C3",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "Model, prompt and rule versions, privacy-safe test set and costs are not supplied."
+    },
+    {
+      "id": "C4",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "Tabletop scenario: worker stops after model accepts a call. This is not a real incident; no incident timeline or production telemetry is supplied."
+    },
+    {
+      "id": "C5",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "One engineer reportedly understands recovery; no training or ownership handover has occurred."
+    },
+    {
+      "id": "C6",
+      "kind": "claim",
+      "source": "operations-learning-ai.md (fictional supplied case; no production evidence)",
+      "claim": "Old architecture document states notifications occur after commit; actual current code and deployment have not been inspected."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "This planning exercise",
+      "claim": "All procedures, roles and gates below are proposed; no runtime test, training, stakeholder approval or production operation was executed."
+    }
+  ],
+  "sections": {
+    "inventory": [
+      {
+        "id": "I1",
+        "artifact": "Old architecture document: notification ordering; audience is implementers and operations. Actual location/title and linked decisions not supplied.",
+        "source_revision": "Historical revision, author date and relevant deployment are unknown.",
+        "owner": "Proposed architecture/document owner; not assigned.",
+        "review_trigger": "Worker or transaction boundary changes, notification failures, deployment change or discovery of contradictory evidence.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "I2",
+        "artifact": "Proposed recovery runbook and tabletop: ambiguous model-call outcomes; audience is responders and learners.",
+        "source_revision": "This output set is planning revision 1; runtime/source revision not inspected.",
+        "owner": "Proposed worker owner with recovery lead; not assigned.",
+        "review_trigger": "Provider semantics, retries, persistence, alerting or ownership change; incident or rehearsal finding.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "I3",
+        "artifact": "AI protocol and outcome/autonomy plans: human quality gates, targets and teach-back responsibilities",
+        "source_revision": "This output set is planning revision 1; candidate model/prompt/rule and dataset revisions absent.",
+        "owner": "Proposed evaluation lead with pedagogy reviewer and team lead; confirmation unresolved.",
+        "review_trigger": "Any model/prompt/rule/dataset change, new human review, target decision, privacy finding or ownership handover.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      }
+    ],
+    "drift": [
+      {
+        "id": "D1",
+        "claim": "Notifications occur after commit.",
+        "source_comparison": "No actual source or deployment inspected; no production observation or current sequence diagram supplied.",
+        "drift_status": "Undetermined; do not mark as false or current. After-commit alone does not establish atomicity with provider or notification effect.",
+        "action": "P0 annotate as historical/unverified; later compare exact commit and deployed configuration, transaction callback and notification dispatch evidence.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "D2",
+        "claim": "Reported recovery understanding implies team readiness.",
+        "source_comparison": "Only reported single-engineer knowledge; no teach-back or accepted handover.",
+        "drift_status": "Team readiness unestablished; this is a learning gap, not proof of individual inability.",
+        "action": "P1 link autonomy plan; update capability claims only with recorded demonstrations and explicit ownership acceptance.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "D3",
+        "claim": "Readable demo or self-rating proves AI teaching-plan quality.",
+        "source_comparison": "No pedagogy evaluation, baseline, versioned dataset or cost measurements.",
+        "drift_status": "Unsupported quality inference; keep demo observation bounded to readability.",
+        "action": "P0 link evaluation protocol and outcome plan; retain open quality conclusion until human-reviewed comparative evidence exists.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      }
+    ],
+    "maintenance": [
+      {
+        "id": "M1",
+        "action": "Capture artifact identifiers, source commit, deployment version, reviewers and claim-to-evidence links after authorized inspection; reconcile observed sequence with historical rationale.",
+        "owner": "Proposed architecture owner and worker reviewer; not assigned.",
+        "verification": "Planned review record must cite inspected evidence and unresolved contradictions; link checks and timestamps alone do not prove semantic accuracy.",
+        "retention": "Preserve historical document/ADR as dated rationale. Supersede with explicit old/new links and reason; avoid silent overwrite.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "M2",
+        "action": "On trigger, update current-state diagrams/runbooks and check links to evaluation, outcome and autonomy artifacts.",
+        "owner": "Proposed document owner; assign backup and acceptance before pilot.",
+        "verification": "Planned semantic peer review plus link integrity check; record scope, date, exact revisions and approval separately. Review frequency remains unresolved.",
+        "retention": "Archive obsolete operational instructions with prominent obsolete status; preserve provenance and decisions under an agreed access/retention policy.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      },
+      {
+        "id": "M3",
+        "action": "Carry tabletop findings and human evaluation limitations into risks, runbooks and future decisions; do not label planning records as incidents or successful tests.",
+        "owner": "Proposed recovery and evaluation owners with document maintainer; unresolved.",
+        "verification": "Planned evidence of accepted change and reviewer confirmation; next verification is owner review of this inventory and authorized evidence-gathering plan.",
+        "retention": "Keep revision history and unresolved questions. Restrict/redact evaluation records and define deletion policy for personal/sensitive data before collection.",
+        "evidence_ids": [
+          "C1",
+          "C2",
+          "C3",
+          "C4",
+          "C5",
+          "C6",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "V1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers must assess the proposed procedure and supply the domain evidence specified in rows. Local schema validation is not this check and does not establish approval or successful execution."
+    }
+  ],
+  "open_questions": [
+    "Where is the historical document and which source/deployment versions should it describe?",
+    "Who accepts document ownership and trigger-based review responsibility?",
+    "What authorized inspection evidence, review cadence and retention/access policy will maintain current-state claims?"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "verify-java-architecture-rules",
+  "title": "Java Architecture Rule Verification Plan",
+  "sections": [
+    {
+      "id": "rules",
+      "title": "Architecture rule catalog",
+      "columns": [
+        "rule_id",
+        "invariant",
+        "scope",
+        "verification"
+      ]
+    },
+    {
+      "id": "fixtures",
+      "title": "Positive and negative fixtures",
+      "columns": [
+        "rule_id",
+        "conforming",
+        "violating",
+        "execution_status"
+      ]
+    },
+    {
+      "id": "exceptions",
+      "title": "Legacy exception controls",
+      "columns": [
+        "rule_id",
+        "exception",
+        "owner",
+        "expiry_or_exit"
+      ]
+    }
+  ]
+}

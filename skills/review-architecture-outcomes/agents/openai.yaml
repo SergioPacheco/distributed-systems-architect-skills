@@ -1,0 +1,4 @@
+interface:
+  display_name: "Architecture Outcome Review"
+  short_description: "Compare delivered behavior with agreed business and quality"
+  default_prompt: "Use $review-architecture-outcomes to build a traceable artifact from the supplied project evidence."

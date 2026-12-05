@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "artifact_type": "design-worker-recovery",
+  "title": "Worker Recovery and Concurrency Protocol",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Propose durable job state, fenced attempts and bounded recovery. The lease/call mismatch is a risk hypothesis from unmeasured reports. Fencing a draft cannot prevent duplicate external charges.",
+  "context": "Fictional case only. Scope: local artifact construction. No application, provider, broker or database operations executed. All runtime checks are planned and unexecuted. Named roles below are proposed accountabilities, not assignments. No approval or production-readiness claim.",
+  "evidence": [
+    {
+      "id": "case-goal",
+      "kind": "observation",
+      "source": "reliability-data.md paragraph 1",
+      "claim": "Fictional teacher submission and later draft review; no approved quality targets or architecture."
+    },
+    {
+      "id": "case-publication",
+      "kind": "claim",
+      "source": "reliability-data.md paragraph 2",
+      "claim": "Proposed PostgreSQL write/send/mark sequence; ActiveMQ reportedly operated; configuration and provider contract absent."
+    },
+    {
+      "id": "case-worker",
+      "kind": "claim",
+      "source": "reliability-data.md paragraph 2",
+      "claim": "Proposed 30-second lease, reported 90-second calls without measurements, stale return possible, sponsor claims unique draft ensures one charge."
+    },
+    {
+      "id": "case-history",
+      "kind": "observation",
+      "source": "reliability-data.md paragraph 3",
+      "claim": "Historic PlanCompleted v1 lacks rules_version; new readers expect it; some consumers email teachers; replay requested."
+    },
+    {
+      "id": "case-migration",
+      "kind": "observation",
+      "source": "reliability-data.md paragraph 3",
+      "claim": "Populated status rename requested during mixed application versions; database version, volume, locks, schemas and test environment absent."
+    },
+    {
+      "id": "proposal",
+      "kind": "proposal",
+      "source": "Local design analysis of reliability-data.md; not an approved decision",
+      "claim": "The following safeguards and investigations are proposed; no runtime validation or stakeholder approval has occurred."
+    }
+  ],
+  "sections": {
+    "states": [
+      {
+        "id": "states-1",
+        "from_state": "Absent",
+        "event": "Accept submission",
+        "atomic_condition": "Single transaction inserts request and job using stable client submission key",
+        "to_state": "Ready; durable acceptance distinct from broker receipt",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "states-2",
+        "from_state": "Ready or retry_due",
+        "event": "Claim",
+        "atomic_condition": "Atomic compare-and-update eligible status, deadline and next_attempt; increment monotonic token and persisted attempt count",
+        "to_state": "Running with owner token and lease expiry",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "states-3",
+        "from_state": "Running",
+        "event": "Heartbeat",
+        "atomic_condition": "Update only if token matches and lease still live; use database time",
+        "to_state": "Running; expiry extended according to measured policy",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "states-4",
+        "from_state": "Running",
+        "event": "Complete",
+        "atomic_condition": "Single DB transaction checks current token, nonexpired lease and nonterminal state before inserting unique draft and setting completion",
+        "to_state": "Completed; stale completion rejected without overwriting winner",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "states-5",
+        "from_state": "Running expired",
+        "event": "Reclaim",
+        "atomic_condition": "Sweeper atomically invalidates token before scheduling retry; evaluate ambiguous external call first",
+        "to_state": "Retry_wait or quarantined; old result cannot commit",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "states-6",
+        "from_state": "Retry_wait",
+        "event": "Budget/deadline exhausted or permanent invalid input",
+        "atomic_condition": "Persist classification and terminal transition; never reset attempts at restart",
+        "to_state": "Failed or quarantined; explicit authorized redrive only",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      }
+    ],
+    "ownership": [
+      {
+        "id": "ownership-1",
+        "claim": "Atomic PostgreSQL claim; exact SQL awaits schema/version",
+        "expiry_policy": "Do not approve 30 seconds; measure tails, pauses and provider timeout; derive lease with safety margin and heartbeat; stopped heartbeat allows recovery",
+        "completion_guard": "Completion and heartbeat require live current token; unique request draft remains secondary invariant",
+        "external_limit": "Timeout caps local wait, not provider execution; provider cancellation/idempotency unknown",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "ownership-2",
+        "claim": "Broker delivery is wake-up signal, job is source of truth",
+        "expiry_policy": "Acknowledge after durable completion or durable retry/quarantine handoff; sweep missed notifications",
+        "completion_guard": "Duplicate message checks completed state before external call",
+        "external_limit": "Inspect provider stable idempotency key semantics, lifetime, billing and retrieve-result API before promising charge behavior",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      }
+    ],
+    "recovery": [
+      {
+        "id": "recovery-1",
+        "failure": "Claim race",
+        "action": "Only one token wins atomic predicate; losing worker performs no call",
+        "budget": "Persisted total attempt/deadline caps; numeric values require product cost and latency agreement",
+        "verification": "Planned concurrent claim test with token and call ledger; unexecuted",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "recovery-2",
+        "failure": "Expiry while provider runs and old worker returns",
+        "action": "Fence old token; do not equate reclaim with cancellation; quarantine ambiguous call or use verified provider lookup before retry",
+        "budget": "No unbounded reclaim loop; retry only under explicit cost policy",
+        "verification": "Planned delayed response through lease expiry, heartbeat loss and stale commit; unexecuted",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "recovery-3",
+        "failure": "Lost provider response",
+        "action": "Record ambiguous attempt; query provider if supported; otherwise require cost-aware recovery decision",
+        "budget": "Durable finite attempt budget includes ambiguous calls; values unresolved",
+        "verification": "Planned lost-response test and billing reconciliation; unexecuted",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      },
+      {
+        "id": "recovery-4",
+        "failure": "Commit before ack; restart with scheduled retry; poison input",
+        "action": "Dedup terminal state; sweep stranded due jobs; isolate permanent malformed work with audit",
+        "budget": "Persist next_attempt, attempts, deadline and failure reason; operations redrive authority unresolved",
+        "verification": "Planned crashes before/after commit and ack; prove no extra call for completed state; unexecuted",
+        "evidence_ids": [
+          "proposal",
+          "case-publication",
+          "case-worker",
+          "case-history",
+          "case-migration"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "runtime-gate",
+      "result": "planned",
+      "evidence_ids": [
+        "proposal"
+      ],
+      "notes": "Unexecuted: obtain representative environment and evidence, rehearse failure and compatibility cases, retain durable traces, review with accountable roles before approval."
+    }
+  ],
+  "open_questions": [
+    "What latency distributions, provider limits and heartbeat failure modes apply?",
+    "What finite retry, total deadline and duplicate-charge budget is acceptable?",
+    "Who may reclaim ambiguous attempts, issue refunds or redrive quarantine?"
+  ]
+}

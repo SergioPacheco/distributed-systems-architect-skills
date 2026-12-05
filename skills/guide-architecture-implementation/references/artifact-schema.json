@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "skill": "guide-architecture-implementation",
+  "title": "Architecture Implementation and Conformance Plan",
+  "sections": [
+    {
+      "id": "slices",
+      "title": "Implementation slices",
+      "columns": [
+        "slice",
+        "requirement",
+        "acceptance",
+        "owner"
+      ]
+    },
+    {
+      "id": "conformance",
+      "title": "Architecture conformance",
+      "columns": [
+        "rule",
+        "implementation_check",
+        "deviation",
+        "decision_reference"
+      ]
+    },
+    {
+      "id": "rollout",
+      "title": "Delivery and outcome gates",
+      "columns": [
+        "stage",
+        "entry_criteria",
+        "rollback",
+        "outcome_review"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "artifact_type": "evaluate-ai-system-quality",
+  "title": "AI System Evaluation Protocol \u2014 fictional teaching-plan case",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Evaluate AI usefulness, correctness, safety, latency and cost with representative cases, baselines and human review.",
+  "context": "Synthetic teaching-plan generation example. All rows are proposals or scenario assumptions; no runtime test, approval or organizational assignment occurred.",
+  "evidence": [
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "Repository-authored fictional exercise",
+      "claim": "Illustrative architecture proposal for a teaching-plan generation system; not an observation or approved design."
+    }
+  ],
+  "sections": {
+    "dataset": [
+      {
+        "id": "ROW-1",
+        "case_group": "Curriculum edge cases",
+        "representation": "Synthetic plan inputs with boundary hour allocations",
+        "expected_property": "Backend rules reject invalid structure regardless of prose quality",
+        "reviewer": "Teaching-domain reviewer required; not yet assigned",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ],
+    "metrics": [
+      {
+        "id": "ROW-2",
+        "measure": "Usable draft rate",
+        "baseline": "Manual/current process evidence unavailable",
+        "candidate_protocol": "Blind rubric review plus deterministic rule checks",
+        "limitation": "No numerical quality result claimed before execution",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ],
+    "release": [
+      {
+        "id": "ROW-3",
+        "gate": "Cross-unit disclosure and invalid tool use",
+        "threshold_status": "Access properties required; exact acceptance suite to agree",
+        "evidence": "Planned adverse tests and human review",
+        "rollback": "Disable new generation while retaining existing drafts",
+        "evidence_ids": [
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "CHECK-1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers must validate domain-specific assumptions; no application or infrastructure experiment was executed."
+    }
+  ],
+  "open_questions": [
+    "Confirm actual requirements, decision authority, system version and workload before accepting the proposal."
+  ]
+}

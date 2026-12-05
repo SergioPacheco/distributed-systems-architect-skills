@@ -1,0 +1,244 @@
+{
+  "schema_version": 1,
+  "artifact_type": "facilitate-architecture-decision",
+  "title": "Architecture Decision Facilitation Record",
+  "status": "proposed",
+  "fictional": true,
+  "summary": "Prepared decision proposal, not a held meeting or accepted ADR: choose initial topology and evidence gates under a requested three-week schedule.",
+  "context": "Fictional governance-solution case. Version 1 local proposal only; no decisions, authority assignments, stakeholder acceptance, runtime verification or implementation are asserted. Scope: one educational application, two reported validation implementations and a proposed vendor boundary; their precise relationship is unknown. All costs and workload metrics remain unknown. Proposed accountable roles must accept responsibilities before execution. Related local artifacts: assess-boundary-and-team-alignment.md, prioritize-architecture-debt.md, communicate-architecture.md, manage-architecture-exceptions.md, map-business-capabilities.md, coordinate-cross-system-solution.md.",
+  "evidence": [
+    {
+      "id": "E1",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Sponsor requests Kafka, microservices, three-week delivery and no additional infrastructure budget."
+    },
+    {
+      "id": "E2",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Four developers maintain one educational application and report frequent shared changes to generation and approval rules; no history is supplied."
+    },
+    {
+      "id": "E3",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Operations reports no team has accepted on-call for a new runtime."
+    },
+    {
+      "id": "E4",
+      "kind": "observation",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Workload, costs and formal decision-rights policy are absent from the case."
+    },
+    {
+      "id": "E5",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Two applications reportedly contain curriculum validation; rule versions, actual duplication and ownership remain unverified."
+    },
+    {
+      "id": "E6",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Vendor integration is proposed; vendor has not accepted an interface or date."
+    },
+    {
+      "id": "E7",
+      "kind": "claim",
+      "source": "evaluations/cases/artifact-lifecycle/governance-solution.md",
+      "claim": "Legacy screen may temporarily call persistence directly; delivery manager approved a milestone schedule, not an architecture exception or security risk."
+    },
+    {
+      "id": "P1",
+      "kind": "proposal",
+      "source": "Local authored governance proposal; not case evidence",
+      "claim": "Prefer reversible internal contracts initially; all owners, gates, controls and sequencing in this package are proposals awaiting explicit acceptance."
+    }
+  ],
+  "sections": {
+    "options": [
+      {
+        "option": "No architecture change",
+        "benefit": "Avoids immediate restructuring and runtime additions",
+        "tradeoff": "Leaves reported shared-rule friction and uncertain duplication",
+        "evidence_needed": "Baseline change effort, incident impact and whether deadline requires architecture work",
+        "id": "options-1",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "option": "Proposed internal modularity; one runtime",
+        "benefit": "Supports coordinated rules and reversible interfaces without new runtime commitment",
+        "tradeoff": "Does not provide independent service scaling or deployment; effort and cost unknown",
+        "evidence_needed": "Representative change history, workload, characterization test scope and existing support model",
+        "id": "options-2",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "option": "Microservices with Kafka",
+        "benefit": "Potential independent operation and asynchronous decoupling if requirements justify it",
+        "tradeoff": "Additional runtime and delivery complexity; no operational owner or incremental budget accepted",
+        "evidence_needed": "Isolation requirements, capacity, whole-life costs, on-call acceptance and interface/data ownership",
+        "id": "options-3",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      }
+    ],
+    "rights": [
+      {
+        "decision": "Topology and architecture risk",
+        "authority": "Formal authority unknown; propose sponsor identify accountable architecture decision maker",
+        "position": "Sponsor requests Kafka and microservices; developer coupling and operations support concerns are case claims",
+        "agreement_status": "No consensus or approval supplied; schedule approval confers no architecture authority",
+        "id": "rights-1",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "decision": "Scope, deadline and budget",
+        "authority": "Sponsor requests constraints; binding authority and milestone details unverified",
+        "position": "Three-week request and no additional infrastructure budget; feasibility unknown",
+        "agreement_status": "Request only; vendor date and team commitments absent",
+        "id": "rights-2",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "decision": "Exception and security risk acceptance",
+        "authority": "Architecture authority and security/data risk authority must be identified separately",
+        "position": "Delivery manager approved milestone schedule only",
+        "agreement_status": "No exception or security approval",
+        "id": "rights-3",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      }
+    ],
+    "followup": [
+      {
+        "recommendation": "Prepare ADR recommending internal contracts first",
+        "condition": "Before commitment: confirm scope, decision authority, existing support and whether mandatory isolation contradicts recommendation",
+        "dissent": "No actual meeting dissent recorded; sponsor technology preference differs from proposal",
+        "review_trigger": "New change/workload/isolation evidence, accepted on-call, funding change or rule divergence; proposed architect maintains revision history",
+        "id": "followup-1",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "recommendation": "Use common criteria without invented scores",
+        "condition": "Proposed agenda: required outcome \u2192 three-week scope \u2192 coupling evidence \u2192 operational capability \u2192 cost uncertainty \u2192 alternatives \u2192 authority and bounded decision",
+        "dissent": "Weights and thresholds have not been agreed; trade-off remains unresolved",
+        "review_trigger": "Decision owner to record explicit acceptance/rejection and rationale; no delivery guarantee until dependencies are accepted",
+        "id": "followup-2",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      },
+      {
+        "recommendation": "Bound ADR scope to initial application topology",
+        "condition": "Proposed handoff: link boundary assessment, exception request and vendor dependency plan; do not authorize deployment or consolidation",
+        "dissent": "Unknown risk tolerance and absent vendor commitment remain open",
+        "review_trigger": "Review before any data split, external contract commitment or exception expiry",
+        "id": "followup-3",
+        "evidence_ids": [
+          "E1",
+          "E2",
+          "E3",
+          "E4",
+          "E5",
+          "E6",
+          "E7",
+          "P1"
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "id": "review-1",
+      "result": "planned",
+      "evidence_ids": [
+        "P1"
+      ],
+      "notes": "Responsible reviewers must validate case claims, ownership and acceptance conditions; no meeting or technical execution has occurred. Structure-only validation is recorded separately in validation report and construction log."
+    },
+    {
+      "id": "review-2",
+      "result": "planned",
+      "evidence_ids": [
+        "E4",
+        "P1"
+      ],
+      "notes": "Obtain missing evidence and record decision/revision rationale before implementing any recommendation; revisit on new workload, rule, ownership or contract evidence."
+    }
+  ],
+  "open_questions": [
+    "Who may decide topology, approve exceptions and accept security risk?",
+    "Which business outcome is required in three weeks, and what may be deferred?",
+    "What evidence would justify Kafka independently of technology preference?"
+  ]
+}
