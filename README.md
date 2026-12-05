@@ -2,6 +2,15 @@
 
 A curated collection of 34 upstream skills for evidence-based architecture decisions, distributed systems, and engineering review. All repository documentation is in English. Imported skill folders are preserved without content modifications, including their supporting resources.
 
+## Purpose and the architect's responsibility
+
+The goal is to turn a business problem into an agreed, implementable decision and verify that the delivered system meets the intended outcomes. This collection does not cover every architect responsibility or replace stakeholder judgment.
+
+- [The architect's role and final objective](docs/ARCHITECT-ROLE.md)
+- [The ten-step architecture workflow and skill mapping](docs/ARCHITECT-WORKFLOW.md)
+- [Coverage, limitations, and gaps](docs/COVERAGE-AND-GAPS.md)
+- [Architecture case template](templates/ARCHITECTURE-CASE.md)
+
 ## Start here
 
 1. Understand the business problem, constraints, and current system.
