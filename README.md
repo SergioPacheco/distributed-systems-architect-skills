@@ -11,6 +11,10 @@ The goal is to turn a business problem into an agreed, implementable decision an
 - [Coverage, limitations, and gaps](docs/COVERAGE-AND-GAPS.md)
 - [Architecture case template](templates/ARCHITECTURE-CASE.md)
 
+## Roadmap
+
+See the [full-lifecycle coverage and delivery plan](docs/FULL-COVERAGE-PLAN.md): capability map, copy/adapt/create criteria, delivery waves, Kiro integration, evaluation, and release gates. This is a plan, not completed coverage.
+
 ## Start here
 
 1. Understand the business problem, constraints, and current system.
